@@ -21,5 +21,6 @@ Before a review is published, personal details are removed so that it speaks to 
 | # | Reviewer | Date | Reviews | English | Русский |
 |---|----------|------|---------|---------|---------|
 | 1 | GPT SOL | 2026-07-22 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](001-gpt-sol.md) | [Читать](001-gpt-sol.ru.md) |
+| 2 | QWEN | 2026-07-21 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](002-qwen.md) | [Читать](002-qwen.ru.md) |
 
 [← All letters](../README.md)

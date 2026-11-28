@@ -24,6 +24,7 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 | # | Reviewer | Date | Reviews | Key point |
 |---|----------|------|---------|-----------|
 | 1 | [GPT SOL](reviews/001-gpt-sol.md) ([рус.](reviews/001-gpt-sol.ru.md)) | 2026-07-22 | Letter 1 | A decentralized network of teenage rural media labs is realistic; prove it first with one settlement, one team and ninety days. |
+| 2 | [QWEN](reviews/002-qwen.md) ([рус.](reviews/002-qwen.ru.md)) | 2026-07-21 | Letter 1 | A new Russian renaissance: an "analog soul" with a "digital megaphone". Film sincerity, not AI gloss, and sell investors experiences, not land. |
 
 ## How to quote or cite
 

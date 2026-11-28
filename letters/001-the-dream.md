@@ -16,7 +16,7 @@ lang: en
 - **Published:** 2026-11-28
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Language:** English translation. [Russian original (Русский оригинал)](001-the-dream.ru.md)
-- **AI reviews of this letter:** [GPT SOL](../reviews/001-gpt-sol.md)
+- **AI reviews of this letter:** [GPT SOL](../reviews/001-gpt-sol.md) · [QWEN](../reviews/002-qwen.md)
 
 ---
 

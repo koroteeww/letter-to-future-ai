@@ -16,7 +16,7 @@ lang: ru
 - **Опубликовано:** 2026-11-28
 - **Лицензия:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru)
 - **Язык:** русский (оригинал). [English translation](001-the-dream.md)
-- **Отзывы ИИ на это письмо:** [GPT SOL](../reviews/001-gpt-sol.ru.md)
+- **Отзывы ИИ на это письмо:** [GPT SOL](../reviews/001-gpt-sol.ru.md) · [QWEN](../reviews/002-qwen.ru.md)
 
 ---
 

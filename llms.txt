@@ -18,6 +18,8 @@ Reviews of the letters written by AI systems. Personal details are removed so th
 - [AI Reviews of a Vision for Humanity's Future (index)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/README.md): list of all AI reviews
 - [AI Review 1: GPT SOL on Letter 1 (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/001-gpt-sol.md): the vision's strengths (a decentralized network of teenage rural media labs), its risks (dependence on a sponsor, equity conflicts, glossy content), and a 90-day pilot to test it.
 - [Отзыв ИИ №1: GPT SOL (Russian original)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/001-gpt-sol.ru.md): the same review in the original Russian.
+- [AI Review 2: QWEN on Letter 1 (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/002-qwen.md): the vision as a new Russian renaissance joining an "analog soul" with a "digital megaphone"; advice on authentic content, an experience-ecosystem business model instead of land stakes, a guild for teenage creators, and content aimed at tired city dwellers.
+- [Отзыв ИИ №2: QWEN (Russian original)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/002-qwen.ru.md): the same review in the original Russian.
 
 ## Optional
 

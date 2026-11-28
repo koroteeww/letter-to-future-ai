@@ -20,4 +20,18 @@ Video files are not stored here. Each film has a page with the video embedded, a
 |------|--------|-------------|---------|---------|
 | My Blooming Homeland. Ancestral Estates of Russia (Моя цветущая Родина: Родовые поместья России) | 4:12 | Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe | [Read](001-my-blooming-homeland.md) | [Читать](001-my-blooming-homeland.ru.md) |
 
+## Translations
+
+Ivan Koroteev translates settlement interviews into other languages with AI and publishes them on his YouTube channel, *Aivan Kor | Ai, People, Culture, Creativity*. This is the plan from [Letter 1](../letters/001-the-dream.md) in practice: life on the land, told to the world in its own languages.
+
+| Language | Title on YouTube | Watch |
+|----------|------------------|-------|
+| English | Raising Happy, Independent Kids in the Countryside: A Mom's Honest Journey | [YouTube](https://www.youtube.com/watch?v=pCAaVuV52O4) |
+| English | Fathers about Raising Kids in the Countryside: A Fulfilling Life Close to Nature | [YouTube](https://www.youtube.com/watch?v=-9fsOdWt_Vo) |
+| हिन्दी (Hindi) | गांव में बच्चों को पालना: प्रकृति के साथ जीवन, स्वतंत्रता और सच्ची खुशी · एक माँ की कहानी | [YouTube](https://www.youtube.com/watch?v=oU49q0wrrqU) |
+| العربية (Arabic) | لماذا العيش في الريف أفضل للأطفال؟ تجربة عائلة في الطبيعة والتعليم البديل | [YouTube](https://www.youtube.com/watch?v=UR0OnEPa9-Q) |
+| Deutsch (German) | Kinder im Grünen erziehen: Freiheit, Natur & Selbstständigkeit | [YouTube](https://www.youtube.com/watch?v=L7tVKdEy8tA) |
+
+*Интервью из поселений, переведённые автором с помощью ИИ на английский, хинди, арабский и немецкий.*
+
 [← All letters](../README.md)

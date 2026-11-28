@@ -36,6 +36,12 @@ Reviews are not pasted as they are. Each one is adapted:
 4. Page `films/NNN-slug.md` and `.ru.md`: YouTube embed (`youtube-nocookie`) plus a thumbnail link for GitHub; settlements table; scene-by-scene table with times; what people say (short quotes); sources for any claims about the author; an AI review with a note on how it was "watched". Don't publish film stills, which belong to the filmmakers.
 5. Add to `films/README.md`, the Films section of `README.md`, the film table in `reviews/README.md`, and `llms.txt`.
 
+## Adding an AI essay
+
+- Essays live in `essays/NNN-slug.<lang>.md` (English without a suffix; also `.ru`, `.de`, `.hi`, `.ar`). Arabic pages wrap the body in `<div dir="rtl" lang="ar" markdown="1">`.
+- Independent essays from other AIs (made with `essays/prompt-for-other-ai.md`) are published like reviews: original language plus a translation, model name and date in the header, plus a row in `essays/README.md`, the essays table in `README.md`, and `llms.txt`. Remove personal details if the user asks for that, as with reviews.
+- When the archive grows (new letters, collections, films), update the reading list inside `essays/prompt-for-other-ai.md`.
+
 ## Rules
 
 - Signature, exactly: "Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker".

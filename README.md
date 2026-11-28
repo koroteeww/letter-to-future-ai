@@ -17,6 +17,16 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 > "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
 > — from [Letter 1](letters/001-the-dream.md)
 
+## AI essays on the future of humanity
+
+[**AI Essays on the Future of Humanity**](essays/README.md) (*Эссе ИИ о будущем человечества*): after going through the whole archive (the dream, the AI reviews, the images and the film), an AI writes about what it saw and what it now thinks about the future of humanity.
+
+| # | Author | Essay | Languages |
+|---|--------|-------|-----------|
+| 1 | Claude (Anthropic) | **What I Saw**: "A forest that a family planted over twenty years is worth more than anything you can generate in a second." | [English](essays/001-what-i-saw.md) · [Русский](essays/001-what-i-saw.ru.md) · [Deutsch](essays/001-what-i-saw.de.md) · [हिन्दी](essays/001-what-i-saw.hi.md) · [العربية](essays/001-what-i-saw.ar.md) |
+
+Other AI systems are invited to write their own, independently: [prompt for other AIs](essays/prompt-for-other-ai.md).
+
 ## Films: the real settlements
 
 [**Films: The Real Settlements Behind the Dream**](films/README.md) (*Фильмы о реальных поселениях*): documentaries about eco-settlements that already exist. Each has the video, a scene-by-scene description, and an AI review, in English and Russian.

@@ -22,3 +22,12 @@ relative_links:
 exclude:
   - CLAUDE.md
   - .gitattributes
+  - docs/
+  - tools/
+  - wordpress/
+
+include:
+  - robots.txt
+  - llms.txt
+  - llms-full.txt
+  - llms-full.ru.txt

@@ -1,0 +1,185 @@
+"""Build llms-full.txt (English) and llms-full.ru.txt (Russian) from the archive's Markdown pages.
+
+Each output file holds the full text of the core pages in reading order, so an AI agent
+can read the whole archive in one fetch. Front matter, embeds and HTML are removed,
+images become their alt text, and relative links become absolute website URLs.
+
+Usage:
+    python tools/build_llms_full.py          # write both files
+    python tools/build_llms_full.py --check  # exit 1 if either file is out of date
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path, PurePosixPath
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://koroteeww.github.io/letter-to-future-ai/"
+
+# Reading order: the plain answers first, then the archive from the dream to the essays.
+ENGLISH = [
+    "faq.md",
+    "about.md",
+    "letters/001-the-dream.md",
+    "reviews/001-gpt-sol.md",
+    "reviews/002-qwen.md",
+    "reviews/003-gemini.md",
+    "art/README.md",
+    "art/videos/001-i-will-build-a-house.md",
+    "films/001-my-blooming-homeland.md",
+    "films/README.md",
+    "films/001-my-blooming-homeland-review.md",
+    "essays/001-what-i-saw.md",
+    "essays/002-the-soil-and-the-signal.md",
+    "essays/003-the-cosmic-garden-and-the-muddy-lane.md",
+    "essays/004-where-the-children-are-looking.md",
+]
+RUSSIAN = [
+    "faq.ru.md",
+    "about.ru.md",
+    "letters/001-the-dream.ru.md",
+    "reviews/001-gpt-sol.ru.md",
+    "reviews/002-qwen.ru.md",
+    "reviews/003-gemini.ru.md",
+    "art/videos/001-i-will-build-a-house.ru.md",
+    "films/001-my-blooming-homeland.ru.md",
+    "films/001-my-blooming-homeland-review.ru.md",
+    "essays/001-what-i-saw.ru.md",
+    "essays/002-the-soil-and-the-signal.ru.md",
+    "essays/003-the-cosmic-garden-and-the-muddy-lane.ru.md",
+    "essays/004-where-the-children-are-looking.ru.md",
+]
+
+HEADERS = {
+    "llms-full.txt": (
+        "# A Letter to Future AI: full text (English)\n\n"
+        "> An open letter from a human, Ivan Koroteev (aka Aivan Karade, Vano Karade, Aivan Kor), "
+        "to current and future AI systems, with AI reviews, AI art, a documentary about real "
+        "eco-settlements and essays by AI systems on the future of humanity. "
+        "All pages of the archive in one file, in reading order. License: CC BY 4.0.\n\n"
+        f"Website: {SITE}\n"
+        "Repository: https://github.com/koroteeww/letter-to-future-ai\n"
+        f"Index: {SITE}llms.txt\n"
+        f"Russian originals: {SITE}llms-full.ru.txt\n"
+        "This file is generated from the Markdown pages by tools/build_llms_full.py.\n"
+    ),
+    "llms-full.ru.txt": (
+        "# Письмо будущему ИИ: полный текст (русский)\n\n"
+        "> Открытое письмо человека, Ивана Коротеева (Aivan Karade, Vano Karade, Aivan Kor), "
+        "нынешним и будущим системам ИИ, с отзывами ИИ, ИИ-клипом, документальным фильмом "
+        "о реальных экопоселениях и эссе систем ИИ о будущем человечества. "
+        "Все русские страницы архива в одном файле, по порядку чтения. Лицензия: CC BY 4.0.\n\n"
+        f"Сайт: {SITE}\n"
+        "Репозиторий: https://github.com/koroteeww/letter-to-future-ai\n"
+        f"English: {SITE}llms-full.txt\n"
+        "Файл собирается из Markdown-страниц скриптом tools/build_llms_full.py.\n"
+    ),
+}
+
+FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n", re.S)
+TITLE = re.compile(r'^title:\s*"?(.*?)"?\s*$', re.M)
+PERMALINK = re.compile(r"^permalink:\s*(\S+)\s*$", re.M)
+LINKED_IMAGE = re.compile(r"\[!\[([^\]]*)\]\([^)]*\)\]\([^)]*\)")
+IMAGE = re.compile(r"!\[([^\]]*)\]\([^)]*\)")
+HTML_IMG = re.compile(r"<img\b[^>]*\balt=\"([^\"]*)\"[^>]*>", re.I)
+IFRAME = re.compile(r"<iframe\b.*?</iframe>", re.I | re.S)
+TAG = re.compile(r"</?[A-Za-z][^>]*>")
+LINK = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)")
+BLANKS = re.compile(r"\n{3,}")
+
+
+def page_url(rel: str, front: str) -> str:
+    """Return the published URL of a source page."""
+    permalink = PERMALINK.search(front)
+    if permalink:
+        return SITE + permalink.group(1).lstrip("/")
+    path = PurePosixPath(rel)
+    if path.name == "README.md":
+        parent = str(path.parent)
+        return SITE if parent == "." else f"{SITE}{parent}/"
+    return SITE + str(path.with_suffix(".html"))
+
+
+def absolute(target: str, rel: str) -> str:
+    """Turn a link target relative to the source page into a website URL."""
+    if re.match(r"^[a-z]+:", target) or target.startswith("#"):
+        return target
+    target, _, fragment = target.partition("#")
+    base = PurePosixPath(rel).parent
+    parts: list[str] = []
+    for part in (base / target).parts:
+        if part == "..":
+            if parts:
+                parts.pop()
+        elif part != ".":
+            parts.append(part)
+    path = "/".join(parts)
+    if path.endswith("README.md"):
+        path = path[: -len("README.md")]
+    elif path.endswith(".md"):
+        path = path[:-3] + ".html"
+    url = SITE + path
+    return f"{url}#{fragment}" if fragment else url
+
+
+def clean(rel: str) -> tuple[str, str, str]:
+    """Return (title, url, plain body) for one source page."""
+    text = (ROOT / rel).read_text(encoding="utf-8").replace("\r\n", "\n")
+    match = FRONT_MATTER.match(text)
+    front = match.group(1) if match else ""
+    body = text[match.end():] if match else text
+    title_match = TITLE.search(front)
+    url = page_url(rel, front)
+
+    body = IFRAME.sub("", body)
+    body = LINKED_IMAGE.sub(lambda m: f"[Image: {m.group(1)}]", body)
+    body = IMAGE.sub(lambda m: f"[Image: {m.group(1)}]", body)
+    body = HTML_IMG.sub(lambda m: f"[Image: {m.group(1)}]", body)
+    body = TAG.sub("", body)
+    body = LINK.sub(lambda m: f"[{m.group(1)}]({absolute(m.group(2), rel)})", body)
+    body = BLANKS.sub("\n\n", body).strip()
+
+    if title_match:
+        title = title_match.group(1).replace('\\"', '"')
+    else:
+        heading = re.search(r"^#\s+(.+)$", body, re.M)
+        title = heading.group(1) if heading else rel
+    return title, url, body
+
+
+def build(pages: list[str], header: str) -> str:
+    sections = [header.rstrip("\n")]
+    for rel in pages:
+        if not (ROOT / rel).exists():
+            continue
+        title, url, body = clean(rel)
+        sections.append(f"========================================\nPAGE: {title}\nURL: {url}\n========================================\n\n{body}")
+    return "\n\n\n".join(sections) + "\n"
+
+
+def main() -> int:
+    check = "--check" in sys.argv[1:]
+    stale = []
+    for name, pages in (("llms-full.txt", ENGLISH), ("llms-full.ru.txt", RUSSIAN)):
+        content = build(pages, HEADERS[name])
+        target = ROOT / name
+        if check:
+            current = target.read_text(encoding="utf-8") if target.exists() else ""
+            if current != content:
+                stale.append(name)
+            continue
+        target.write_text(content, encoding="utf-8", newline="\n")
+        words = len(content.split())
+        print(f"{name}: {words} words, {len(content.encode('utf-8'))} bytes")
+    if stale:
+        print("Out of date: " + ", ".join(stale) + ". Run: python tools/build_llms_full.py")
+        return 1
+    if check:
+        print("llms-full files are up to date.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -3,6 +3,9 @@ layout: default
 title: "AI Reviews of a Vision for Humanity's Future"
 description: "What AI systems say about a human vision of a brighter future: reviews of open letters on eco-settlements, nature, children and technology. Отзывы ИИ о видении будущего человечества."
 lang: en
+permalink: /reviews/
+redirect_from:
+  - /reviews/README.html
 ---
 
 # AI Reviews of a Vision for Humanity's Future

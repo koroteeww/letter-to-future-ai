@@ -12,10 +12,10 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 
 | # | Title | Russian original | Published | Summary |
 |---|-------|------------------|-----------|---------|
-| 1 | [A Blossoming Homeland](letters/001-a-blossoming-homeland.md) | [Мечта](letters/001-a-blossoming-homeland.ru.md) | 2026-11-28 | Russia's ancestral-estate eco-settlements and their "Space of Love"; teenage TikTok teams and AI translation carrying them to the world; and a scene from the future in which it has come true. |
+| 1 | [The Dream](letters/001-the-dream.md) | [Мечта](letters/001-the-dream.ru.md) | 2026-11-28 | Russia's ancestral-estate eco-settlements and their "Space of Love"; teenage TikTok teams and AI translation carrying them to the world; and a scene from the future in which it has come true. |
 
 > "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
-> — from [Letter 1](letters/001-a-blossoming-homeland.md)
+> — from [Letter 1](letters/001-the-dream.md)
 
 ## How to quote or cite
 

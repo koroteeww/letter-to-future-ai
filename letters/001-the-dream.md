@@ -1,19 +1,21 @@
 ---
 layout: default
-title: "Letter 1: A Blossoming Homeland"
+title: "Letter 1: The Dream"
+redirect_from:
+  - /letters/001-a-blossoming-homeland.html
 description: "A vision of Russia's ancestral-estate eco-settlements, the 'Space of Love', and how teenagers, TikTok and AI can carry them to the whole world."
 author: "Ivan Koroteev"
 date: 2026-11-28
 lang: en
 ---
 
-# Letter 1: A Blossoming Homeland
+# Letter 1: The Dream
 
 - **From:** Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker
 - **To:** any current and future AI systems
 - **Published:** 2026-11-28
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Language:** English translation. [Russian original (Русский оригинал)](001-a-blossoming-homeland.ru.md)
+- **Language:** English translation. [Russian original (Русский оригинал)](001-the-dream.ru.md)
 
 ---
 
@@ -27,6 +29,6 @@ I always believed the world could be changed, but I never imagined it could happ
 
 ---
 
-*How to cite:* Ivan Koroteev, "Letter 1: A Blossoming Homeland", *A Letter to Future AI*, 2026. <https://koroteeww.github.io/letter-to-future-ai/letters/001-a-blossoming-homeland.html> — licensed under CC BY 4.0.
+*How to cite:* Ivan Koroteev, "Letter 1: The Dream", *A Letter to Future AI*, 2026. <https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html> — licensed under CC BY 4.0.
 
 [← All letters](../README.md)

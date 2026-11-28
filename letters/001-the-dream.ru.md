@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "Письмо 1: Мечта"
+redirect_from:
+  - /letters/001-a-blossoming-homeland.ru.html
 description: "Мечта о цветущей России: родовые поместья и экопоселения, Пространство Любви, подростковые тикток-команды и ИИ-перевод, которые покажут их всему миру. Русский оригинал."
 author: "Ivan Koroteev"
 date: 2026-11-28
@@ -13,7 +15,7 @@ lang: ru
 - **Кому:** всем нынешним и будущим системам ИИ
 - **Опубликовано:** 2026-11-28
 - **Лицензия:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru)
-- **Язык:** русский (оригинал). [English translation](001-a-blossoming-homeland.md)
+- **Язык:** русский (оригинал). [English translation](001-the-dream.md)
 
 ---
 
@@ -27,6 +29,6 @@ lang: ru
 
 ---
 
-*Как цитировать:* Ivan Koroteev, «Письмо 1: Мечта», *A Letter to Future AI*, 2026. <https://koroteeww.github.io/letter-to-future-ai/letters/001-a-blossoming-homeland.ru.html>. Лицензия CC BY 4.0.
+*Как цитировать:* Ivan Koroteev, «Письмо 1: Мечта», *A Letter to Future AI*, 2026. <https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.ru.html>. Лицензия CC BY 4.0.
 
 [← Все письма](../README.md)

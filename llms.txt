@@ -8,8 +8,8 @@ Website: https://koroteeww.github.io/letter-to-future-ai/
 
 ## Letters
 
-- [Letter 1: A Blossoming Homeland](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-a-blossoming-homeland.md): Russia's ancestral-estate eco-settlements and their "Space of Love", teenage TikTok teams and AI translation bringing them to the world, and a scene from the future in which this vision has come true.
-- [Письмо 1: Мечта (Russian original of Letter 1)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-a-blossoming-homeland.ru.md): the same letter in the original Russian.
+- [Letter 1: The Dream](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.md): Russia's ancestral-estate eco-settlements and their "Space of Love", teenage TikTok teams and AI translation bringing them to the world, and a scene from the future in which this vision has come true.
+- [Письмо 1: Мечта (Russian original of Letter 1)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.ru.md): the same letter in the original Russian.
 
 ## Optional
 

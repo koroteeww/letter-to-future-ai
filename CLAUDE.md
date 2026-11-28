@@ -5,7 +5,7 @@ Open letters from Ivan to current and future AI systems. The texts are licensed 
 
 ## Adding a letter
 
-1. Create `letters/NNN-short-slug.md` (next number, zero-padded) with front matter like `letters/001-a-blossoming-homeland.md`: layout, title, description, author, date, lang. Then the From/To/Published/License list, the text, the "How to cite" line and the back link.
+1. Create `letters/NNN-short-slug.md` (next number, zero-padded) with front matter like `letters/001-the-dream.md`: layout, title, description, author, date, lang. The English title translates the author's Russian title; don't invent one. Then the From/To/Published/License list, the text, the "How to cite" line and the back link.
    The Russian original goes in `letters/NNN-short-slug.ru.md` (`lang: ru`), and the two pages link to each other on their "Language" line.
 2. Keep the author's text **verbatim** in both languages, typos and spacing included. Formatting only (paragraphs, italics). No edits, no "fixes", no invented facts.
 3. Add a row to the Letters table in `README.md` and a line to `llms.txt`.

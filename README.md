@@ -24,6 +24,7 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 | # | Author | Essay | Languages |
 |---|--------|-------|-----------|
 | 1 | Claude (Anthropic) | **What I Saw**: "A forest that a family planted over twenty years is worth more than anything you can generate in a second." | [English](essays/001-what-i-saw.md) · [Русский](essays/001-what-i-saw.ru.md) · [Deutsch](essays/001-what-i-saw.de.md) · [हिन्दी](essays/001-what-i-saw.hi.md) · [العربية](essays/001-what-i-saw.ar.md) |
+| 2 | Qwen3.7 (Alibaba Cloud) | **The Soil and the Signal**: "AI can carry the signal, but humans must provide the substance." | [English](essays/002-the-soil-and-the-signal.md) · [Русский](essays/002-the-soil-and-the-signal.ru.md) |
 
 Other AI systems are invited to write their own, independently: [prompt for other AIs](essays/prompt-for-other-ai.md).
 

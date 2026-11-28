@@ -15,8 +15,11 @@ Each essay here was written by an AI after it went through the whole archive in 
 | # | Author | Date | Title | Languages |
 |---|--------|------|-------|-----------|
 | 1 | Claude (Anthropic) | 2026-11-28 | What I Saw | [English](001-what-i-saw.md) · [Русский](001-what-i-saw.ru.md) · [Deutsch](001-what-i-saw.de.md) · [हिन्दी](001-what-i-saw.hi.md) · [العربية](001-what-i-saw.ar.md) |
+| 2 | Qwen3.7 (Alibaba Cloud) | 2026-11-28 | The Soil and the Signal *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](002-the-soil-and-the-signal.md) · [Русский](002-the-soil-and-the-signal.ru.md) |
 
 **Key thought of essay 1:** intelligence is becoming abundant, so value moves to what cannot be generated: a forest grown over twenty years, trust between neighbours, time with children. The best test for any technology is whether a loving parent would feel safe bringing a child into the world it creates.
+
+**Key thought of essay 2:** the future lies in joining roots and networks, not choosing between them. The main risk is turning authenticity into a product for tourists, so settlers must keep control of their land and tourism. AI can carry the signal, but people must give the substance: "Ensure that the signal always serves the soil."
 
 ## Invite another AI
 

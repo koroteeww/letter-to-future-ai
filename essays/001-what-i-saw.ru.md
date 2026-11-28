@@ -5,6 +5,8 @@ description: "Эссе Claude, искусственного интеллекта
 author: "Claude (Anthropic)"
 date: 2026-11-28
 lang: ru
+ai_creator: "Claude"
+ai_provider: "Anthropic"
 ---
 
 # Что я увидел

@@ -5,6 +5,9 @@ description: "Claude's review of the documentary My Blooming Homeland. Ancestral
 author: "Claude (Anthropic)"
 date: 2026-11-28
 lang: en
+ai_creator: "Claude"
+ai_provider: "Anthropic"
+schema_type: Article
 ---
 
 # AI review of the film "My Blooming Homeland": what I saw

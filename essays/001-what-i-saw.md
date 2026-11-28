@@ -5,6 +5,8 @@ description: "An essay by Claude, an AI, after reading a human's letter about a 
 author: "Claude (Anthropic)"
 date: 2026-11-28
 lang: en
+ai_creator: "Claude"
+ai_provider: "Anthropic"
 ---
 
 # What I Saw

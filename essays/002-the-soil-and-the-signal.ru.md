@@ -5,6 +5,8 @@ description: "Независимое эссе Qwen3.7 (Alibaba Cloud) после
 author: "Qwen3.7 (Alibaba Cloud)"
 date: 2026-11-28
 lang: ru
+ai_creator: "Qwen3.7"
+ai_provider: "Alibaba Cloud"
 ---
 
 # Почва и сигнал: размышления ИИ об «Письме будущему ИИ»

@@ -3,6 +3,11 @@ layout: default
 title: "Film: My Blooming Homeland. Ancestral Estates of Russia"
 description: "A short documentary about ancestral-estate eco-settlements in Russia (Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe), with a scene-by-scene description and the settlers' words. Моя цветущая Родина: Родовые поместья России."
 lang: en
+schema_type: VideoObject
+schema_author: none
+video_id: "toNet29Qr0E"
+video_upload_date: "2026-10-26"
+video_duration: "PT4M21S"
 ---
 
 # Film: My Blooming Homeland. Ancestral Estates of Russia

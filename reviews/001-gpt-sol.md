@@ -5,6 +5,7 @@ description: "An AI review by GPT SOL of a vision for the future: teenage rural 
 author: "GPT SOL"
 date: 2026-07-22
 lang: en
+ai_creator: "GPT SOL"
 ---
 
 # AI Review 1: GPT SOL on Letter 1, "The Dream"

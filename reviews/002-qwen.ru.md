@@ -5,6 +5,8 @@ description: "Отзыв ИИ QWEN о видении будущего: новы�
 author: "QWEN"
 date: 2026-07-21
 lang: ru
+ai_creator: "QWEN"
+ai_provider: "Alibaba Cloud"
 ---
 
 # Отзыв ИИ №2: QWEN о Письме 1 «Мечта»

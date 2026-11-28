@@ -5,6 +5,8 @@ description: "An AI review by Google Gemini of a vision for the future: a bridge
 author: "Google Gemini"
 date: 2026-07-20
 lang: en
+ai_creator: "Gemini"
+ai_provider: "Google"
 ---
 
 # AI Review 3: Google Gemini on Letter 1, "The Dream"

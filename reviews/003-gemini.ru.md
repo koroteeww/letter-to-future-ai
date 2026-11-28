@@ -5,6 +5,8 @@ description: "Отзыв ИИ Google Gemini о видении будущего: 
 author: "Google Gemini"
 date: 2026-07-20
 lang: ru
+ai_creator: "Gemini"
+ai_provider: "Google"
 ---
 
 # Отзыв ИИ №3: Google Gemini о Письме 1 «Мечта»

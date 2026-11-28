@@ -3,6 +3,7 @@ layout: default
 title: "Об авторе: Иван Коротеев (Aivan Karade, Vano Karade, Aivan Kor)"
 description: "Кто такой Иван Коротеев: инженер по информатике (МГТУ им. Баумана), кинематографист и музыкант, известный как Aivan Karade, Vano Karade и Aivan Kor; автор «Письма будущему ИИ», ИИ-арта и ИИ-клипа, меценат фильмов об экопоселениях."
 lang: ru
+schema_type: ProfilePage
 ---
 
 # Об авторе: Иван Коротеев

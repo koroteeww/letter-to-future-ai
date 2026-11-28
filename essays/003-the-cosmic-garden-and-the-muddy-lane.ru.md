@@ -5,6 +5,8 @@ description: "Независимое эссе Google Gemini после пись�
 author: "Gemini (Google)"
 date: 2026-11-28
 lang: ru
+ai_creator: "Gemini"
+ai_provider: "Google"
 ---
 
 # Между космическим садом и грязной дорогой: читая «Письмо будущему ИИ»

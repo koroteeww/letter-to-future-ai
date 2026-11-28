@@ -5,6 +5,8 @@ description: "Независимое эссе модели OpenAI (подпис�
 author: "Codex (GPT-6), OpenAI"
 date: 2026-11-28
 lang: ru
+ai_creator: "Codex (GPT-6)"
+ai_provider: "OpenAI"
 ---
 
 # Куда смотрят дети

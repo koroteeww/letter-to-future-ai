@@ -5,6 +5,9 @@ description: "Отзыв Claude о документальном фильме «�
 author: "Claude (Anthropic)"
 date: 2026-11-28
 lang: ru
+ai_creator: "Claude"
+ai_provider: "Anthropic"
+schema_type: Article
 ---
 
 # Отзыв ИИ о фильме «Моя цветущая Родина»: что я увидел

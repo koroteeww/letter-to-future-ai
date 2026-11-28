@@ -1,0 +1,130 @@
+{%- comment -%}
+  Extra head tags for search engines and AI systems:
+  1. hreflang links between language versions of the same page (name.md, name.ru.md, name.de.md ...).
+  2. A schema.org JSON-LD graph: the author as one Person with all his names, the website,
+     and this page as a typed work (letter, article, FAQ, video, gallery, profile).
+  Page types come from `schema_type` (set per folder in _config.yml defaults, or per page).
+  Pages written by an AI system set `ai_creator` (and optionally `ai_provider`).
+  Video pages set `video_id`, `video_upload_date`, `video_duration` and optionally `video_music_by`.
+{%- endcomment -%}
+{%- assign site_root = "/" | absolute_url -%}
+{%- assign person_id = "/about.html" | absolute_url | append: "#person" -%}
+{%- assign website_id = site_root | append: "#website" -%}
+{%- assign page_abs = page.url | absolute_url -%}
+{%- assign license_url = "https://creativecommons.org/licenses/by/4.0/" -%}
+
+{%- comment -%} 1. Language alternates {%- endcomment -%}
+{%- assign langs = "ru,de,hi,ar" | split: "," -%}
+{%- assign base_path = page.path -%}
+{%- for l in langs -%}
+  {%- assign suffix = "." | append: l | append: ".md" -%}
+  {%- assign suffix_len = suffix | size -%}
+  {%- assign tail = page.path | slice: -suffix_len, suffix_len -%}
+  {%- if tail == suffix -%}{%- assign base_path = page.path | replace: suffix, ".md" -%}{%- endif -%}
+{%- endfor -%}
+{%- assign en_page = site.pages | where: "path", base_path | first -%}
+{%- if en_page and base_path != "README.md" -%}
+  {%- assign alt_count = 0 -%}
+  {%- assign stem = base_path | remove: ".md" -%}
+  {%- for l in langs -%}
+    {%- assign twin_path = stem | append: "." | append: l | append: ".md" -%}
+    {%- assign twin = site.pages | where: "path", twin_path | first -%}
+    {%- if twin -%}{%- assign alt_count = alt_count | plus: 1 -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if alt_count > 0 %}
+<link rel="alternate" hreflang="en" href="{{ en_page.url | absolute_url }}">
+    {%- for l in langs -%}
+      {%- assign twin_path = stem | append: "." | append: l | append: ".md" -%}
+      {%- assign twin = site.pages | where: "path", twin_path | first -%}
+      {%- if twin %}
+<link rel="alternate" hreflang="{{ l }}" href="{{ twin.url | absolute_url }}">
+      {%- endif -%}
+    {%- endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ en_page.url | absolute_url }}">
+  {%- endif -%}
+{%- endif -%}
+
+{%- comment -%} 2. Structured data {%- endcomment -%}
+{%- assign stype = page.schema_type | default: "WebPage" -%}
+{%- if page.name == "README.md" and page.path != "README.md" -%}{%- assign stype = "CollectionPage" -%}{%- endif -%}
+{%- if page.path == "README.md" -%}{%- assign stype = "CollectionPage" -%}{%- endif -%}
+{%- if page.faq -%}{%- assign stype = "FAQPage" -%}{%- endif -%}
+{%- assign plang = page.lang | default: site.lang | default: "en" -%}
+{%- assign pdesc = page.description | default: site.description -%}
+{%- assign ptitle = page.title | default: site.title -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": "Ivan Koroteev",
+      "alternateName": ["Иван Коротеев", "Aivan Kor", "Aivan Karade", "Vano Karade"],
+      "url": {{ "/about.html" | absolute_url | jsonify }},
+      "description": "Computer science engineer (BMSTU), film maker, video producer and musician; author of A Letter to Future AI.",
+      "jobTitle": "Engineer, film maker and musician",
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Bauman Moscow State Technical University"},
+      "sameAs": [
+        "https://creativityforintroverts.com/",
+        "https://creativityforintroverts.com/ivan-koroteev-aivan-vano-karade/",
+        "https://www.youtube.com/@AivanKor",
+        "https://github.com/koroteeww"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "url": {{ site_root | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "alternateName": "Письмо будущему ИИ",
+      "description": {{ site.description | jsonify }},
+      "inLanguage": ["en", "ru"],
+      "publisher": {"@id": {{ person_id | jsonify }}},
+      "license": {{ license_url | jsonify }}
+    },
+    {
+      "@type": {{ stype | jsonify }},
+      "@id": {{ page_abs | append: "#main" | jsonify }},
+      "url": {{ page_abs | jsonify }},
+      "name": {{ ptitle | jsonify }},
+      "description": {{ pdesc | jsonify }},
+      "inLanguage": {{ plang | jsonify }},
+      "isPartOf": {"@id": {{ website_id | jsonify }}},
+      "license": {{ license_url | jsonify }}
+      {%- if page.date -%},
+      "datePublished": {{ page.date | date: "%Y-%m-%d" | jsonify }}
+      {%- endif -%}
+      {%- if page.schema_genre -%},
+      "genre": {{ page.schema_genre | jsonify }}
+      {%- endif -%}
+      {%- if page.ai_creator -%},
+      "creator": {"@type": "SoftwareApplication", "name": {{ page.ai_creator | jsonify }}, "applicationCategory": "AI language model"{% if page.ai_provider %}, "provider": {"@type": "Organization", "name": {{ page.ai_provider | jsonify }}}{% endif %}},
+      "editor": {"@id": {{ person_id | jsonify }}}
+      {%- elsif page.schema_author != "none" -%},
+      "author": {"@id": {{ person_id | jsonify }}}
+      {%- endif -%}
+      {%- if stype == "ProfilePage" -%},
+      "mainEntity": {"@id": {{ person_id | jsonify }}}
+      {%- endif -%}
+      {%- if page.video_id -%},
+      "embedUrl": {{ "https://www.youtube-nocookie.com/embed/" | append: page.video_id | jsonify }},
+      "contentUrl": {{ "https://www.youtube.com/watch?v=" | append: page.video_id | jsonify }},
+      "thumbnailUrl": {{ "https://img.youtube.com/vi/" | append: page.video_id | append: "/hqdefault.jpg" | jsonify }},
+      "uploadDate": {{ page.video_upload_date | jsonify }},
+      "duration": {{ page.video_duration | jsonify }}
+        {%- if page.video_music_by -%},
+      "musicBy": {"@type": "Person", "name": {{ page.video_music_by | jsonify }}}
+        {%- endif -%}
+      {%- endif -%}
+      {%- if page.faq -%},
+      "mainEntity": [
+        {%- for item in page.faq %}
+        {"@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+      {%- endif %}
+    }
+  ]
+}
+</script>

@@ -15,6 +15,34 @@ plugins:
   - jekyll-optional-front-matter
   - jekyll-readme-index
 
+# schema.org type of each page, used by _includes/head-custom.html
+defaults:
+  - scope:
+      path: ""
+    values:
+      schema_type: WebPage
+  - scope:
+      path: "letters"
+    values:
+      schema_type: CreativeWork
+      schema_genre: "Open letter"
+  - scope:
+      path: "reviews"
+    values:
+      schema_type: Article
+  - scope:
+      path: "essays"
+    values:
+      schema_type: Article
+  - scope:
+      path: "art"
+    values:
+      schema_type: ImageGallery
+  - scope:
+      path: "art/videos"
+    values:
+      schema_type: VideoObject
+
 relative_links:
   enabled: true
   collections: false

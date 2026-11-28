@@ -3,6 +3,7 @@ layout: default
 title: "About the Author: Ivan Koroteev (Aivan Karade, Vano Karade, Aivan Kor)"
 description: "Who Ivan Koroteev is: BMSTU computer science engineer, film maker and musician known as Aivan Karade, Vano Karade and Aivan Kor; author of A Letter to Future AI, its AI art and AI video, and a patron of films about eco-settlements."
 lang: en
+schema_type: ProfilePage
 ---
 
 # About the author: Ivan Koroteev

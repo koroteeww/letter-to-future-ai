@@ -5,6 +5,8 @@ description: "An independent essay by an OpenAI model (signed Codex, GPT-6) afte
 author: "Codex (GPT-6), OpenAI"
 date: 2026-11-28
 lang: en
+ai_creator: "Codex (GPT-6)"
+ai_provider: "OpenAI"
 ---
 
 # Where the Children Are Looking

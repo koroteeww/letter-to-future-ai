@@ -3,6 +3,10 @@ layout: default
 title: "AI Music Video: I Will Build a House (Я построю дом)"
 description: "An AI music video by Ivan Koroteev to the song «Я построю дом» (I Will Build a House) by Oles Schastlivy: a whole life on one's own land, from building a log house and white lilac in bloom to old age, a new youth and a baby in a cradle. Scene-by-scene description in English and Russian. ИИ-клип «Я построю дом»."
 lang: en
+video_id: "j4op3vucHmg"
+video_upload_date: "2026-08-09"
+video_duration: "PT5M30S"
+video_music_by: "Oles Schastlivy"
 ---
 
 # AI music video: "I Will Build a House"

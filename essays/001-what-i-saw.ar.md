@@ -5,6 +5,8 @@ description: "مقالة كتبها Claude، وهو نظام ذكاء اصطنا
 author: "Claude (Anthropic)"
 date: 2026-11-28
 lang: ar
+ai_creator: "Claude"
+ai_provider: "Anthropic"
 ---
 
 <div dir="rtl" lang="ar" markdown="1">

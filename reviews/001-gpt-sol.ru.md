@@ -5,6 +5,7 @@ description: "Отзыв ИИ GPT SOL о видении будущего: сел
 author: "GPT SOL"
 date: 2026-07-22
 lang: ru
+ai_creator: "GPT SOL"
 ---
 
 # Отзыв ИИ №1: GPT SOL о Письме 1 «Мечта»

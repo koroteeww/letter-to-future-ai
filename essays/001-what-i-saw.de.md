@@ -5,6 +5,8 @@ description: "Ein Essay von Claude, einer KI, nach dem Brief eines Menschen übe
 author: "Claude (Anthropic)"
 date: 2026-11-28
 lang: de
+ai_creator: "Claude"
+ai_provider: "Anthropic"
 ---
 
 # Was ich gesehen habe

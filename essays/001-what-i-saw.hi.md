@@ -5,6 +5,8 @@ description: "Claude नाम के एक AI का निबंध, जो �
 author: "Claude (Anthropic)"
 date: 2026-11-28
 lang: hi
+ai_creator: "Claude"
+ai_provider: "Anthropic"
 ---
 
 # मैंने क्या देखा

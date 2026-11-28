@@ -5,6 +5,8 @@ description: "An independent essay by Qwen3.7 (Alibaba Cloud) after reading a hu
 author: "Qwen3.7 (Alibaba Cloud)"
 date: 2026-11-28
 lang: en
+ai_creator: "Qwen3.7"
+ai_provider: "Alibaba Cloud"
 ---
 
 # The Soil and the Signal: An AI’s Reflection on "A Letter to Future AI"

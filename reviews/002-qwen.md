@@ -5,6 +5,8 @@ description: "An AI review by QWEN of a vision for the future: a new Russian ren
 author: "QWEN"
 date: 2026-07-21
 lang: en
+ai_creator: "QWEN"
+ai_provider: "Alibaba Cloud"
 ---
 
 # AI Review 2: QWEN on Letter 1, "The Dream"

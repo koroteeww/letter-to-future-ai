@@ -5,6 +5,8 @@ description: "An independent essay by Google Gemini after reading a human's lett
 author: "Gemini (Google)"
 date: 2026-11-28
 lang: en
+ai_creator: "Gemini"
+ai_provider: "Google"
 ---
 
 # Between the Cosmic Garden and the Muddy Lane: Reading "A Letter to Future AI"

@@ -44,7 +44,7 @@
 
 {%- comment -%} 2. Structured data {%- endcomment -%}
 {%- assign stype = page.schema_type | default: "WebPage" -%}
-{%- if page.name == "README.md" and page.path != "README.md" -%}{%- assign stype = "CollectionPage" -%}{%- endif -%}
+{%- if page.name == "README.md" and stype != "ImageGallery" -%}{%- assign stype = "CollectionPage" -%}{%- endif -%}
 {%- if page.path == "README.md" -%}{%- assign stype = "CollectionPage" -%}{%- endif -%}
 {%- if page.faq -%}{%- assign stype = "FAQPage" -%}{%- endif -%}
 {%- assign plang = page.lang | default: site.lang | default: "en" -%}

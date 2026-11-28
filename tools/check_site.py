@@ -15,6 +15,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import ssl
 import sys
 import urllib.error
 import urllib.request
@@ -23,6 +24,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://koroteeww.github.io/letter-to-future-ai/"
 UA = {"User-Agent": "letter-to-future-ai-site-check/1.0"}
+
+# Verify against certifi's CA bundle when it is installed. On Windows, urllib otherwise
+# reads the system store, and a stale intermediate there (such as the ISRG Root X2
+# cross-signature that expired in September 2025) makes valid sites fail as "expired".
+try:
+    import certifi
+
+    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    SSL_CONTEXT = ssl.create_default_context()
 
 failures: list[str] = []
 
@@ -35,7 +46,7 @@ def fail(msg: str) -> None:
 def fetch(url: str) -> tuple[int, str]:
     req = urllib.request.Request(url, headers=UA)
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
+        with urllib.request.urlopen(req, timeout=30, context=SSL_CONTEXT) as r:
             return r.status, r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         return e.code, ""
@@ -46,7 +57,7 @@ def fetch(url: str) -> tuple[int, str]:
 def status(url: str) -> int:
     req = urllib.request.Request(url, headers=UA, method="HEAD")
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
+        with urllib.request.urlopen(req, timeout=30, context=SSL_CONTEXT) as r:
             return r.status
     except urllib.error.HTTPError as e:
         if e.code in (403, 405):  # some hosts refuse HEAD

@@ -1,0 +1,36 @@
+# Draft robots.txt for https://creativityforintroverts.com/
+# How to use: in WordPress, open your SEO plugin's robots.txt editor (Yoast: Tools > File editor;
+# Rank Math: General Settings > Edit robots.txt) and replace the content with this file.
+# The first block and the sitemap lines are exactly what the site serves today (checked 28 Nov 2026).
+# The named blocks below welcome search, answer and AI training crawlers. Each named block repeats
+# the wp-admin rules, because a crawler that finds its own name follows only that block.
+
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# AI search and answer engines
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Allow: /
+
+# AI training crawlers
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Allow: /
+
+Sitemap: https://creativityforintroverts.com/wp-sitemap.xml
+Sitemap: https://creativityforintroverts.com/sitemap.xml
+Sitemap: https://creativityforintroverts.com/sitemap.html

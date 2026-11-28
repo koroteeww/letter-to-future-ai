@@ -50,6 +50,7 @@ Reviews are not pasted as they are. Each one is adapted:
 - When a new kind of content arrives, add a question to `faq.md` and `faq.ru.md`, both in the `faq:` front matter and as a `##` heading with the same text. The first paragraph answers it on its own in 40-60 words.
 - After pushing, run `D:\ai_code\conda\python.exe -I tools/check_site.py` (live checks: files, JSON-LD, hreflang, links).
 - The AEO/GEO plan is `docs/plans/2026-11-28-1111-feat-aeo-geo-discoverability-plan.md`. `docs/`, `tools/` and `wordpress/` are excluded from the published site.
+- `wordpress/` holds the kit for the future WordPress site: migration guide, AI prompts, and draft `robots.txt` and `llms.txt` for creativityforintroverts.com. Keep it in step when the archive's structure changes.
 
 ## Rules
 

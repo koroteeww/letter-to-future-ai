@@ -1,0 +1,50 @@
+# Creativity For Introverts
+
+> The personal website and blog of Ivan Koroteev (Aivan Kor; music names Aivan Karade and Vano Karade): an engineer, TEDx speaker, video producer and AI musician writing about creativity, AI, public speaking, video and music, mainly in English, with some pages in Russian, Chinese, Arabic and Hindi.
+
+Author: Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker.
+Also by the author: A Letter to Future AI, an open letter to current and future AI systems with AI art, a documentary and essays by AI systems: https://koroteeww.github.io/letter-to-future-ai/ (full text in one file: https://koroteeww.github.io/letter-to-future-ai/llms-full.txt)
+
+## About the author
+
+- [About](https://creativityforintroverts.com/about/): who Ivan Koroteev is and what he works on: AI, public speaking, video and music.
+- [Ivan Koroteev, Aivan, Vano Karade](https://creativityforintroverts.com/ivan-koroteev-aivan-vano-karade/): his names and how they relate.
+- [Koroteev Aivan](https://creativityforintroverts.com/koroteev-aivan/): a profile page under his online name.
+- [Achievements](https://creativityforintroverts.com/ivan-topp-achievements/): a list of his achievements.
+- [IT experience](https://creativityforintroverts.com/it-experience/): his background in software and IT.
+
+## A Letter to Future AI
+
+- [A Letter to Future AI](https://koroteeww.github.io/letter-to-future-ai/): his open letter to current and future AI systems about ancestral-estate eco-settlements, children and nature, with AI reviews, about 150 AI images, an AI music video, a documentary and essays by four AI systems.
+- [FAQ](https://koroteeww.github.io/letter-to-future-ai/faq.html): short answers about that archive and about ancestral estates.
+
+## Music made with AI
+
+- [Vano Karade, the AI musician](https://creativityforintroverts.com/vano-karade-the-ai-musician/): his music project made with AI.
+- [Who is Vano Karade, the AI musician](https://creativityforintroverts.com/who-is-vano-karade-the-ai-musician/): an introduction to the project.
+- [Featured in Khaleej Times: AI music for Abu Dhabi](https://creativityforintroverts.com/featured-in-khaleej-times-ai-music-abu-dhabi-22-songs-15-languages/): press coverage of his album tribute to Abu Dhabi, 22 songs in 15 languages.
+- [From silicon to song: a music album by AI in 15 languages](https://creativityforintroverts.com/from-silicon-to-song-music-album-by-ai-in-15-languages/): how the multilingual album was made.
+- [Aivan Karade: Hindi music](https://creativityforintroverts.com/aivan-karade-hindi-music/): his songs in Hindi.
+- [The song Sattu Power](https://creativityforintroverts.com/the-song-sattu-power/): a song about an Indian staple food.
+- [AI for regenerative imagination: music video](https://creativityforintroverts.com/ai-for-regenerative-imagination-music-video-future-cities-and-human-flourishing/): a music video about future cities and human flourishing.
+
+## AI video and filmmaking
+
+- [AI video dubbing case study](https://creativityforintroverts.com/ai-video-dubbing-case-study-90-minute-documentary-translated-and-dubbed-for-3-27/): translating and dubbing a 90-minute documentary with AI.
+- [From TikTok marketing to AI video education](https://creativityforintroverts.com/from-tiktok-marketing-to-ai-video-education-faberlic-ibs-training/): training work on short video and AI video.
+- [How video helps me to be creative](https://creativityforintroverts.com/how-video-helps-me-to-be-creative/): a personal essay on video and creativity.
+
+## Public speaking and TEDx
+
+- [Public speaking training for software engineers and IT teams](https://creativityforintroverts.com/public-speaking-training-for-software-engineers-and-it-teams/): his workshop offer.
+- [My TEDx talk published](https://creativityforintroverts.com/my-tedx-talk-published/): his TEDx talk.
+- [From introvert developer to TEDx speaker](https://creativityforintroverts.com/from-introvert-developer-to-tedx-speaker/): his path to the TEDx stage.
+- [How you can become a TEDx speaker: a practical guide](https://creativityforintroverts.com/how-you-can-become-a-tedx-speaker-practical-guide/): steps for others.
+- [Podcast](https://creativityforintroverts.com/podcast/): his podcast.
+
+## Optional
+
+- [My Chinese roots](https://creativityforintroverts.com/my-chinese-roots/): a family story ([Chinese version](https://creativityforintroverts.com/my-chinese-roots-zh/)).
+- [What 40 computer science lessons taught me](https://creativityforintroverts.com/what-40-computer-science-lessons-taught-me/): what he took from 40 computer science lessons.
+- [Who owns your attention: TikTok algorithms and human agency](https://creativityforintroverts.com/who-owns-your-attention-tiktok-algorithms-human-agency/): an essay on attention and algorithms.
+- [Sitemap](https://creativityforintroverts.com/sitemap.html): every page on the site.

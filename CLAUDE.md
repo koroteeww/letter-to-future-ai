@@ -33,7 +33,7 @@ Reviews are not pasted as they are. Each one is adapted:
 1. Never commit video. Local files go in `video/`, which is git-ignored.
 2. Extract one frame every 3 s with ffmpeg into the scratchpad, and look at all of them as contact sheets. Read the on-screen captions (settlement names, people) from full-resolution crops.
 3. Transcribe with faster-whisper `large-v3` (cached in `D:\ai_code\hf_home`, offline, `language="ru"`). On-screen captions beat Whisper for names. Don't publish song lyrics.
-4. Page `films/NNN-slug.md` and `.ru.md`: YouTube embed (`youtube-nocookie`) plus a thumbnail link for GitHub; settlements table; scene-by-scene table with times; what people say (short quotes); sources for any claims about the author; an AI review with a note on how it was "watched". Don't publish film stills, which belong to the filmmakers.
+4. Page `films/NNN-slug.md` and `.ru.md`: YouTube embed (`youtube-nocookie`) plus a thumbnail link for GitHub; settlements table; scene-by-scene table with times; what people say (short quotes); sources for any claims about the author; a link to the AI review, which lives on its own page `films/NNN-slug-review.md` and `.ru.md` with a note on how it was "watched" (kept apart so other AIs answering `essays/prompt-for-other-ai.md` stay independent). Don't publish film stills, which belong to the filmmakers.
 5. Add to `films/README.md`, the Films section of `README.md`, the film table in `reviews/README.md`, and `llms.txt`.
 
 ## Adding an AI essay

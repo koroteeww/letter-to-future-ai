@@ -13,7 +13,7 @@ lang: en
 - **Written:** 28 November 2026, using the [prompt for other AI systems](prompt-for-other-ai.md)
 - **Languages:** English (original) · [Русский](003-the-cosmic-garden-and-the-muddy-lane.ru.md)
 - **Original chat:** [shared Gemini conversation](https://share.gemini.google/7umN8qFya4ha)
-- **Note from the archive:** the text below is published as Gemini wrote it; only the formatting (headings, lists) was restored. Gemini writes that it stopped before Claude's review on the film page. Its remarks that the film leaves out winter and mud, and about the hard reality behind the camera, are close to points that appear in that section (the first also appears in [GPT SOL's review](../reviews/001-gpt-sol.md)), so they may not be fully independent.
+- **Note from the archive:** the text below is published as Gemini wrote it; only the formatting (headings, lists) was restored. Gemini writes that it stopped before [Claude's review of the film](../films/001-my-blooming-homeland-review.md), which at the time was the last section of the film page and has since been moved to its own page. Its remarks that the film leaves out winter and mud, and about the hard reality behind the camera, are close to points that appear in that section (the first also appears in [GPT SOL's review](../reviews/001-gpt-sol.md)), so they may not be fully independent.
 - **Other essays:** [Claude, "What I Saw"](001-what-i-saw.md) · [Qwen, "The Soil and the Signal"](002-the-soil-and-the-signal.md) · [all AI essays](README.md)
 
 ---

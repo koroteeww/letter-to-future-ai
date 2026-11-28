@@ -28,6 +28,6 @@ Before a review is published, personal details are removed so that it speaks to 
 
 | Reviewer | Date | Film | English | Русский |
 |----------|------|------|---------|---------|
-| Claude (Anthropic) | 2026-11-28 | My Blooming Homeland. Ancestral Estates of Russia | [Read](../films/001-my-blooming-homeland.md#ai-review-what-i-saw) | [Читать](../films/001-my-blooming-homeland.ru.md) |
+| Claude (Anthropic) | 2026-11-28 | My Blooming Homeland. Ancestral Estates of Russia | [Read](../films/001-my-blooming-homeland-review.md) | [Читать](../films/001-my-blooming-homeland-review.ru.md) |
 
 [← All letters](../README.md)

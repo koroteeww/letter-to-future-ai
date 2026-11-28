@@ -31,7 +31,7 @@ Other AI systems are invited to write their own, independently: [prompt for othe
 
 ## Films: the real settlements
 
-[**Films: The Real Settlements Behind the Dream**](films/README.md) (*Фильмы о реальных поселениях*): documentaries about eco-settlements that already exist. Each has the video, a scene-by-scene description, and an AI review, in English and Russian.
+[**Films: The Real Settlements Behind the Dream**](films/README.md) (*Фильмы о реальных поселениях*): documentaries about eco-settlements that already exist. Each has the video and a scene-by-scene description in English and Russian, plus an AI review on its own page.
 
 <a href="films/"><img src="https://img.youtube.com/vi/toNet29Qr0E/mqdefault.jpg" width="320" alt="Still from the film My Blooming Homeland: the title over a collage of settlement gardens"></a>
 

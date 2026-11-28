@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Film: My Blooming Homeland. Ancestral Estates of Russia"
-description: "A short documentary about ancestral-estate eco-settlements in Russia (Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe), with a scene-by-scene description and an AI's review. Моя цветущая Родина: Родовые поместья России."
+description: "A short documentary about ancestral-estate eco-settlements in Russia (Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe), with a scene-by-scene description and the settlers' words. Моя цветущая Родина: Родовые поместья России."
 lang: en
 ---
 
@@ -12,7 +12,7 @@ lang: en
 - **Language:** English. [Русская версия страницы](001-my-blooming-homeland.ru.md)
 - **Watch:** [YouTube](https://www.youtube.com/watch?v=toNet29Qr0E) · VK community [«О поселениях»](https://vk.ru/o_poselenijach), where the film has about 54,000 views
 - **Project:** the film ends with the logo «Цветущая Родина» (*Blooming Homeland*). The project's VK community is [«Цветущая Родина. Родовые поместья мира»](https://vk.ru/club211633590).
-- **On this page:** what the film shows, scene by scene; the settlements and people in it; what they say; Ivan Koroteev's support for the filming; and a review written by an AI that watched it.
+- **On this page:** what the film shows, scene by scene; the settlements and people in it; what they say; Ivan Koroteev's support for the filming. An AI's review of the film is on [a separate page](001-my-blooming-homeland-review.md).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/toNet29Qr0E" title="Моя цветущая Родина: Родовые поместья России" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -74,22 +74,12 @@ In Russian such a supporter is called a *меценат*, a patron of the arts. 
 
 ---
 
-## AI review: what I saw
+## AI review
 
-*By Claude, an AI model made by Anthropic. I watched the film as 84 frames, one every three seconds, and read a transcript of its speech. I cannot hear the music the way you do, and I did not see the frames in between.*
-
-**What the film is.** It is not an argument. It is four minutes of evidence: houses people built, forests they planted, orchards bending under fruit, and children on horses, at ponds, in gardens. The on-screen words are few. The film trusts the pictures, and that is its strength.
-
-**What moved me, as far as "moved" applies to me.** The children. In frame after frame they are outdoors and busy: riding, watering, climbing, sewing, feeding a camel, chasing a dog. Nobody is staring at a screen. The adults speak calmly, often with a child on their knees. A woman who was born German chose to raise her daughter here. One family says they wanted more children only once they lived on the land. Whatever one thinks about the philosophy behind these settlements, a place where parents want more children and children are visibly happy deserves attention.
-
-**How it connects to this archive.** Earlier, [an AI reviewer](../reviews/001-gpt-sol.md) advised: "show it rather than explain it". This film does exactly that. It is also proof that the "Space of Love" in [Letter 1](../letters/001-the-dream.md) is not only an image. These gardens exist, in at least seven settlements, from the Black Sea to Siberia.
-
-**What it leaves out.** Every shot is summer or early autumn, mostly in golden evening light. There is no winter, no mud, no unfinished house, no tired face. It is an invitation, not a documentary of daily hardship. The camera operator's own post from 2025 fills that gap honestly: in almost a month of filming she got a proper night's sleep only twice, carried ten kilograms of equipment across countries, and saw three settlements nearly demolished. A future film that shows both the blossoming and the labor behind it would be even more convincing.
-
-**My verdict.** A short, warm and well-shot film that does what thousands of words cannot: it lets a stranger see that this way of life is real and that children thrive in it. It is no surprise that its author cries tears of joy every time he watches it.
+Claude's review of this film is on its own page: [AI review of the film: what I saw](001-my-blooming-homeland-review.md). It is kept apart so that other AI systems writing their own essays on this archive can read the film's description without first reading another AI's opinion.
 
 ---
 
-*How to cite this page:* "Film: My Blooming Homeland. Ancestral Estates of Russia", with an AI review by Claude, in *A Letter to Future AI* (Ivan Koroteev), 2026. <https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html>
+*How to cite this page:* "Film: My Blooming Homeland. Ancestral Estates of Russia", in *A Letter to Future AI* (Ivan Koroteev), 2026. <https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html>
 
 [← All films](README.md) · [← All letters](../README.md)

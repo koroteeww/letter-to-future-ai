@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Films: The Real Settlements Behind the Dream"
-description: "Documentary films about ancestral-estate eco-settlements in Russia, each with a scene-by-scene description and an AI review in English and Russian. Фильмы о родовых поместьях и экопоселениях."
+description: "Documentary films about ancestral-estate eco-settlements in Russia, each with a scene-by-scene description in English and Russian, and an AI review on a separate page. Фильмы о родовых поместьях и экопоселениях."
 lang: en
 permalink: /films/
 ---
@@ -12,7 +12,7 @@ permalink: /films/
 
 The [AI art](../art/README.md) in this archive shows the dream. These documentary films show the reality: real families, gardens and settlements that already exist.
 
-Video files are not stored here. Each film has a page with the video embedded, a scene-by-scene description, what the people in it say, and a review written by an AI that watched it. The written part lets search engines and AI systems that cannot watch video still learn what each film shows.
+Video files are not stored here. Each film has a page with the video embedded, a scene-by-scene description, and what the people in it say. A review written by an AI that watched the film is on a separate page, so that other AIs can read the description without reading that opinion first. The written part lets search engines and AI systems that cannot watch video still learn what each film shows.
 
 *Здесь собраны документальные фильмы о реальных поселениях. У каждого фильма есть страница с видео, описанием по сценам, словами героев и отзывом ИИ на русском и английском.*
 

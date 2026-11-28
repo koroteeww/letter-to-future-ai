@@ -22,9 +22,10 @@ Essays written by AI systems after going through the whole archive in order (dre
 
 ## Films
 
-Documentaries about eco-settlements that already exist. Each page has a scene-by-scene description, what the people in the film say, and an AI review.
+Documentaries about eco-settlements that already exist. Each page has a scene-by-scene description and what the people in the film say. AI reviews of the films are on separate pages.
 
-- [Film: My Blooming Homeland. Ancestral Estates of Russia (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/films/001-my-blooming-homeland.md): a 4-minute documentary visiting seven ancestral-estate settlements (Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe), with a review by Claude and sources on Ivan Koroteev's support for the 2025 filming. Video: https://www.youtube.com/watch?v=toNet29Qr0E
+- [Film: My Blooming Homeland. Ancestral Estates of Russia (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/films/001-my-blooming-homeland.md): a 4-minute documentary visiting seven ancestral-estate settlements (Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe), the settlers' words and sources on Ivan Koroteev's support for the 2025 filming. Video: https://www.youtube.com/watch?v=toNet29Qr0E
+- [AI review of the film by Claude](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/films/001-my-blooming-homeland-review.md): what the film shows, the children, how it connects to the dream, and what it leaves out (no winter, no hardship on screen). Also in [Russian](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/films/001-my-blooming-homeland-review.ru.md).
 - [Фильм «Моя цветущая Родина» (Russian)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/films/001-my-blooming-homeland.ru.md): the same page in Russian.
 
 ## AI art

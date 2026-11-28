@@ -18,9 +18,7 @@
 {%- assign base_path = page.path -%}
 {%- for l in langs -%}
   {%- assign suffix = "." | append: l | append: ".md" -%}
-  {%- assign suffix_len = suffix | size -%}
-  {%- assign tail = page.path | slice: -suffix_len, suffix_len -%}
-  {%- if tail == suffix -%}{%- assign base_path = page.path | replace: suffix, ".md" -%}{%- endif -%}
+  {%- if page.path contains suffix -%}{%- assign base_path = page.path | replace: suffix, ".md" -%}{%- endif -%}
 {%- endfor -%}
 {%- assign en_page = site.pages | where: "path", base_path | first -%}
 {%- if en_page and base_path != "README.md" -%}

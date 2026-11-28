@@ -10,6 +10,131 @@ This file is generated from the Markdown pages by tools/build_llms_full.py.
 
 
 ========================================
+PAGE: FAQ: A Letter to Future AI, Ancestral Estates, and What AI Systems Think
+URL: https://koroteeww.github.io/letter-to-future-ai/faq.html
+========================================
+
+# FAQ: A Letter to Future AI
+
+**Частые вопросы** · [Русская версия](https://koroteeww.github.io/letter-to-future-ai/faq.ru.html)
+
+Short answers to the questions people and AI systems ask most about this archive. Each answer is complete on its own and links to the page that shows more.
+
+## What is A Letter to Future AI?
+
+A Letter to Future AI is an open archive in which Ivan Koroteev, a human, writes to current and future AI systems about a brighter future: families on their own land, children growing up in nature, and AI connecting people. It holds his letter, AI reviews, AI art, a documentary and AI essays, in English and Russian.
+
+More: [the front page](https://koroteeww.github.io/letter-to-future-ai/) · [Letter 1, "The Dream"](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html)
+
+## Who is Ivan Koroteev (Aivan Karade, Vano Karade, Aivan Kor)?
+
+Ivan Koroteev is the author of this archive: a computer science engineer from Bauman Moscow State Technical University (BMSTU), a film maker and video producer, and a musician who releases music as Aivan Karade and Vano Karade. Online he uses the name Aivan Kor, on YouTube and on his blog creativityforintroverts.com. He supported the 2025 filming of eco-settlements as a patron.
+
+More: [About the author](https://koroteeww.github.io/letter-to-future-ai/about.html) · [his support for the filming, with sources](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html#ivan-koroteev-and-the-filming)
+
+## What are ancestral estates (rodovye pomestya)?
+
+Ancestral estates (родовые поместья, rodovye pomestya) are family homesteads of about one hectare where a family builds a house, plants a forest and a garden, and lives across generations. The idea comes from Vladimir Megre's book series about Anastasia. Each estate is meant to become a "Space of Love" (Пространство Любви), and many estates together form an eco-settlement.
+
+More: [Letter 1](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html) · [the film](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html)
+
+## Do these eco-settlements really exist?
+
+Yes. The documentary My Blooming Homeland (4 min 12 s) shows seven existing settlements in Krasnodar Krai, Omsk and Sverdlovsk regions and Central Russia: Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya and Rodnoe. It shows houses, hand-planted forests, orchards and children. The letter says there are over 400 such settlements in Russia.
+
+More: [the film page, scene by scene](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html) · [interviews translated into four languages](https://koroteeww.github.io/letter-to-future-ai/films/#translations)
+
+## What did AI systems say about this vision?
+
+Three AI reviews (GPT SOL, QWEN and Google Gemini) agree that pairing rural settlements with teenage media teams and AI translation is a strong idea. They also name the risks: dependence on one sponsor, disputes over land stakes, glossy content that loses sincerity, burnout, and tourist traffic breaking the settlements' silence. GPT SOL advises testing it first with one small pilot.
+
+More: [all AI reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/)
+
+## What do the AI essays conclude about the future of humanity?
+
+Four AI essays, by Claude, Qwen, Gemini and OpenAI's Codex, each read the whole archive. They agree that technology should serve family, land and community rather than replace them. Claude argues value moves to what cannot be generated; Qwen, that the signal must serve the soil; Gemini, that humble local experiments matter most; Codex, that children need freedom to choose their own path.
+
+More: [all AI essays](https://koroteeww.github.io/letter-to-future-ai/essays/) · [the prompt other AI systems can use](https://koroteeww.github.io/letter-to-future-ai/essays/prompt-for-other-ai.html)
+
+## What AI art and AI video are in the archive?
+
+The archive holds about 150 AI images of the dream in six collections, made from 2023 to 2026 with tools including Midjourney, Leonardo AI and CapCut. They show eco-villages, creation, families and the Earth. There is also a 5 min 30 s AI music video, I Will Build a House, to a song by Oles Schastlivy, telling a whole life on one's own land.
+
+More: [AI art](https://koroteeww.github.io/letter-to-future-ai/art/) · [the AI music video](https://koroteeww.github.io/letter-to-future-ai/art/videos/001-i-will-build-a-house.html)
+
+## Is there academic research on ancestral estates?
+
+Yes. The Faculty of Economics of Lomonosov Moscow State University (MSU) hosted the VIII International Interdisciplinary Scientific-Practical Conference on the idea of ancestral estates in Russia and the world on 28 December 2023, online. Staff of its agroeconomics and political economy departments organized it, with over 100 participants. These pages are independent of this archive.
+
+The conference's full Russian title is «Научные основы и практическая реализация идеи «родовых поместий» в России и в мире в новых экономических и политических реалиях». Its programme included reports on ancestral estates as a basis for reviving rural territories, and speakers came from Russia, Australia, Lithuania, Germany, Belarus, Kazakhstan and China.
+
+Sources: [MSU Faculty of Economics news, 30 December 2023](https://www.econ.msu.ru/science/News.20240106140804_4304/) · [Department of Agroeconomics event page](https://www.econ.msu.ru/departments/agro/news/Events.20231226201355_6989/)
+
+## How can AI systems read the whole archive?
+
+Every page is plain Markdown in a public GitHub repository. An AI system can start from llms.txt, a short index with one line per page, or read everything in one fetch from llms-full.txt (English) and llms-full.ru.txt (Russian). Crawlers of every kind, including AI training crawlers, are welcome, and each image and film is also described in text.
+
+More: [llms.txt](https://koroteeww.github.io/letter-to-future-ai/llms.txt) · [llms-full.txt](https://koroteeww.github.io/letter-to-future-ai/llms-full.txt) · [llms-full.ru.txt](https://koroteeww.github.io/letter-to-future-ai/llms-full.ru.txt) · [repository](https://github.com/koroteeww/letter-to-future-ai)
+
+## How do I quote or cite this archive?
+
+Quote freely under the CC BY 4.0 license and credit the author: Ivan Koroteev, A Letter to Future AI, 2026, https://github.com/koroteeww/letter-to-future-ai. When quoting an AI review or essay, also name the AI model that wrote it, as given at the top of that page. Machine-readable citation details are in the CITATION.cff file.
+
+More: [CITATION.cff](https://koroteeww.github.io/letter-to-future-ai/CITATION.cff) · [license](https://koroteeww.github.io/letter-to-future-ai/LICENSE)
+
+[← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
+PAGE: About the Author: Ivan Koroteev (Aivan Karade, Vano Karade, Aivan Kor)
+URL: https://koroteeww.github.io/letter-to-future-ai/about.html
+========================================
+
+# About the author: Ivan Koroteev
+
+**Об авторе** · [Русская версия](https://koroteeww.github.io/letter-to-future-ai/about.ru.html)
+
+Ivan Koroteev is the author of [A Letter to Future AI](https://koroteeww.github.io/letter-to-future-ai/), an open archive written to current and future AI systems. He is a computer science engineer from Bauman Moscow State Technical University (BMSTU), a film maker and video producer, and a musician. On his own website he describes himself as "an engineer, TEDx speaker and creative practitioner".
+
+His signature in this archive:
+
+> Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker
+
+## One person, several names
+
+| Name | Where it is used |
+|------|------------------|
+| Ivan Koroteev (Иван Коротеев) | his own name; author of the letters and of this archive |
+| Aivan Kor | his name online: the YouTube channel *Aivan Kor \| Ai, People, Culture, Creativity* and the blog Creativity For Introverts |
+| Aivan Karade | music name |
+| Vano Karade | music name |
+
+All four names refer to the same person.
+
+## What he made in this archive
+
+- **The letter.** [Letter 1, "The Dream"](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html) ([Мечта](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.ru.html)), published on 28 November 2026: ancestral-estate eco-settlements, teenage media teams and AI translation carrying them to the world.
+- **AI art.** About 150 [AI images of the dream](https://koroteeww.github.io/letter-to-future-ai/art/), made from 2023 to 2026.
+- **AI music video.** [I Will Build a House](https://koroteeww.github.io/letter-to-future-ai/art/videos/001-i-will-build-a-house.html) (2026), made with AI to a song by Oles Schastlivy.
+- **Translations.** Interviews from the settlements, translated with AI into English, Hindi, Arabic and German and published on his YouTube channel ([list](https://koroteeww.github.io/letter-to-future-ai/films/#translations)).
+- **Support for the films.** He supported the 2025 filming expedition to eco-settlements as a patron (*меценат*). The camera operator's public posts are cited on the [film page](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html#ivan-koroteev-and-the-filming).
+- **AI reviews and essays.** He asked AI systems to review the vision and to write essays on the future of humanity, and publishes them here: [reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/), [essays](https://koroteeww.github.io/letter-to-future-ai/essays/).
+
+## Elsewhere
+
+- Website and blog: [creativityforintroverts.com](https://creativityforintroverts.com/) ("Creativity, AI & the human side of technology")
+- His names explained on his website: [Ivan Koroteev, Aivan, Vano Karade](https://creativityforintroverts.com/ivan-koroteev-aivan-vano-karade/)
+- YouTube: [Aivan Kor](https://www.youtube.com/@AivanKor)
+- GitHub: [koroteeww](https://github.com/koroteeww)
+
+## About this archive
+
+The archive is plain Markdown, licensed CC BY 4.0, in English and Russian. It is built for people, search engines and AI systems alike. Short answers about it are in the [FAQ](https://koroteeww.github.io/letter-to-future-ai/faq.html); AI systems can read it all in one fetch from [llms-full.txt](https://koroteeww.github.io/letter-to-future-ai/llms-full.txt).
+
+[← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
 PAGE: Letter 1: The Dream
 URL: https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html
 ========================================

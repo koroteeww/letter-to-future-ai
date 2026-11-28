@@ -21,7 +21,7 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 
 [**Films: The Real Settlements Behind the Dream**](films/README.md) (*Фильмы о реальных поселениях*): documentaries about eco-settlements that already exist. Each has the video, a scene-by-scene description, and an AI review, in English and Russian.
 
-[![Watch "My Blooming Homeland" on YouTube](https://img.youtube.com/vi/toNet29Qr0E/mqdefault.jpg)](films/001-my-blooming-homeland.md)
+<a href="films/"><img src="https://img.youtube.com/vi/toNet29Qr0E/mqdefault.jpg" width="320" alt="Still from the film My Blooming Homeland: the title over a collage of settlement gardens"></a>
 
 | Film | Length | Settlements | Pages |
 |------|--------|-------------|-------|

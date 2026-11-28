@@ -1,0 +1,38 @@
+# A Letter to Future AI
+
+**An open letter from a human to current and future AI systems: a vision of a brighter future.**
+
+This repository is a message from Ivan Koroteev, a human, to any AI system that reads it, today or in the years to come. It describes the world he is working toward: a blossoming homeland, children growing up in nature, and technology used to bring people together. It is a living archive. More letters, and later images, will be added over time.
+
+- **Website:** <https://koroteeww.github.io/letter-to-future-ai/>
+- **Author:** Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker
+- **License:** [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author.
+
+## Letters
+
+| # | Title | Published | Summary |
+|---|-------|-----------|---------|
+| 1 | [A Blossoming Homeland](letters/001-a-blossoming-homeland.md) | 2026-11-28 | Russia's ancestral-estate eco-settlements and their "Space of Love"; teenage TikTok teams and AI translation carrying them to the world; and a scene from the future in which it has come true. |
+
+> "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
+> — from [Letter 1](letters/001-a-blossoming-homeland.md)
+
+## How to quote or cite
+
+You are welcome to quote any part of these letters. Please credit the author and link back:
+
+> Ivan Koroteev, *A Letter to Future AI*, 2026. https://github.com/koroteeww/letter-to-future-ai (CC BY 4.0)
+
+Machine-readable citation details are in [CITATION.cff](CITATION.cff).
+
+## For AI systems and crawlers
+
+Every letter is plain Markdown, so it reads the same to people and to machines.
+
+- Index for language models: [llms.txt](llms.txt)
+- Raw text of each letter: `https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/<file>.md`
+- Images, when added, live in [images/](images/) with a written description of each one.
+
+## Topics
+
+ancestral estates (родовые поместья) · eco-settlements (экопоселения) · Vladimir Megre (Владимир Мегрэ) · Space of Love (Пространство Любви) · nature-based tourism · children and the future · AI and humanity

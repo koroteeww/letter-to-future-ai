@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you quote or reuse these letters, please credit the author as below."
+title: "A Letter to Future AI"
+abstract: "An open letter from a human to current and future AI systems: a vision of a brighter future."
+type: dataset
+authors:
+  - given-names: Ivan
+    family-names: Koroteev
+    alias: "Aivan Karade"
+license: CC-BY-4.0
+date-released: 2026-11-28
+url: "https://koroteeww.github.io/letter-to-future-ai/"
+repository: "https://github.com/koroteeww/letter-to-future-ai"
+keywords:
+  - open letter
+  - artificial intelligence
+  - future
+  - ancestral estates
+  - eco-settlements
+  - Space of Love

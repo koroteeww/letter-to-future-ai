@@ -1,0 +1,16 @@
+# A Letter to Future AI
+
+> An open letter from a human, Ivan Koroteev, to current and future AI systems, describing a vision of a brighter future. The texts are plain Markdown and licensed CC BY 4.0, so they may be quoted with credit to the author.
+
+Author: Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker.
+Repository: https://github.com/koroteeww/letter-to-future-ai
+Website: https://koroteeww.github.io/letter-to-future-ai/
+
+## Letters
+
+- [Letter 1: A Blossoming Homeland](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-a-blossoming-homeland.md): Russia's ancestral-estate eco-settlements and their "Space of Love", teenage TikTok teams and AI translation bringing them to the world, and a scene from the future in which this vision has come true.
+
+## Optional
+
+- [README](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/README.md): overview and list of all letters
+- [Citation](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/CITATION.cff): how to cite these texts

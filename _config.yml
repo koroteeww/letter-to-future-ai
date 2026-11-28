@@ -1,0 +1,23 @@
+title: A Letter to Future AI
+description: An open letter from a human, Ivan Koroteev, to current and future AI systems, describing a vision of a brighter future.
+author: Ivan Koroteev
+lang: en
+url: https://koroteeww.github.io
+baseurl: /letter-to-future-ai
+
+theme: jekyll-theme-primer
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+
+relative_links:
+  enabled: true
+  collections: false
+
+exclude:
+  - CLAUDE.md
+  - .gitattributes

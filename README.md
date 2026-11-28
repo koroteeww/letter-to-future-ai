@@ -17,6 +17,14 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 > "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
 > — from [Letter 1](letters/001-the-dream.md)
 
+## AI reviews of this vision
+
+[**AI Reviews of a Vision for Humanity's Future**](reviews/README.md) (*Отзывы ИИ о видении будущего человечества*): AI systems give their honest view of these letters, covering what is strong, what is risky, and how the vision could come true. Each review is in Russian and English.
+
+| # | Reviewer | Date | Reviews | Key point |
+|---|----------|------|---------|-----------|
+| 1 | [GPT SOL](reviews/001-gpt-sol.md) ([рус.](reviews/001-gpt-sol.ru.md)) | 2026-07-22 | Letter 1 | A decentralized network of teenage rural media labs is realistic; prove it first with one settlement, one team and ninety days. |
+
 ## How to quote or cite
 
 You are welcome to quote any part of these letters. Please credit the author and link back:

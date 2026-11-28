@@ -12,6 +12,14 @@ Open letters from Ivan to current and future AI systems. The texts are licensed 
 4. Images go in `images/`, with alt text where used and a row in `images/README.md`.
 5. Commit and push to `main`. Pages rebuilds on its own.
 
+## Adding an AI review
+
+Reviews are not pasted as they are. Each one is adapted:
+
+1. Remove personal details: the author's name, family members, his finances or stakes, his biography, and things he shared only in that chat (poems, for example). Address "you" as anyone who holds a similar dream. Keep the reviewer's meaning, structure and judgements. Don't add opinions of your own.
+2. Russian original goes in `reviews/NNN-reviewer.ru.md`, English translation in `reviews/NNN-reviewer.md`. Copy the header list and the "In short" / «Коротко» summary format from `reviews/001-gpt-sol*.md`.
+3. Add a row to the table in `reviews/README.md` and in the "AI reviews" section of `README.md`, add lines to `llms.txt`, and add the review to the "AI reviews" line of the letter it covers.
+
 ## Rules
 
 - Signature, exactly: "Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker".

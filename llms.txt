@@ -11,6 +11,14 @@ Website: https://koroteeww.github.io/letter-to-future-ai/
 - [Letter 1: The Dream](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.md): Russia's ancestral-estate eco-settlements and their "Space of Love", teenage TikTok teams and AI translation bringing them to the world, and a scene from the future in which this vision has come true.
 - [Письмо 1: Мечта (Russian original of Letter 1)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.ru.md): the same letter in the original Russian.
 
+## AI reviews of this vision
+
+Reviews of the letters written by AI systems. Personal details are removed so that each review applies to anyone with a similar dream.
+
+- [AI Reviews of a Vision for Humanity's Future (index)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/README.md): list of all AI reviews
+- [AI Review 1: GPT SOL on Letter 1 (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/001-gpt-sol.md): the vision's strengths (a decentralized network of teenage rural media labs), its risks (dependence on a sponsor, equity conflicts, glossy content), and a 90-day pilot to test it.
+- [Отзыв ИИ №1: GPT SOL (Russian original)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/001-gpt-sol.ru.md): the same review in the original Russian.
+
 ## Optional
 
 - [README](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/README.md): overview and list of all letters

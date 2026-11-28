@@ -27,6 +27,9 @@ en:
   - q: "Is there academic research on ancestral estates?"
     a: >-
       Yes. The Faculty of Economics of Lomonosov Moscow State University (MSU) hosted the VIII International Interdisciplinary Scientific-Practical Conference on the idea of ancestral estates in Russia and the world on 28 December 2023, online. Staff of its agroeconomics and political economy departments organized it, with over 100 participants. These pages are independent of this archive.
+  - q: "What does sociological research say about ancestral-estate settlements?"
+    a: >-
+      A detailed study by the Russian research group ZIRCON (2012), led by I. V. Zadorin, built a database of 262 eco-settlements; most of those with a known founding year appeared in 2000–2010, inspired largely by Megre's books. Settlers were mostly educated city people, often families with many children, and money, conflicts and land status were their main problems.
   - q: "How can AI systems read the whole archive?"
     a: >-
       Every page is plain Markdown in a public GitHub repository. An AI system can start from llms.txt, a short index with one line per page, or read everything in one fetch from llms-full.txt (English) and llms-full.ru.txt (Russian). Crawlers of every kind, including AI training crawlers, are welcome, and each image and film is also described in text.
@@ -58,6 +61,9 @@ ru:
   - q: "Есть ли научные работы о родовых поместьях?"
     a: >-
       Да. Экономический факультет МГУ имени М. В. Ломоносова 28 декабря 2023 года провёл онлайн VIII Международную междисциплинарную научно-практическую конференцию об идее родовых поместий в России и в мире. Её организовали сотрудники кафедр агроэкономики и политической экономии, участников было больше 100. Эти страницы не связаны с нашим архивом.
+  - q: "Что говорят социологические исследования о поселениях родовых поместий?"
+    a: >-
+      Подробное исследование социологической группы ЦИРКОН (2012) под руководством И. В. Задорина собрало базу из 262 экопоселений; большинство из тех, чей год основания известен, появились в 2000–2010 годах, во многом под влиянием книг Мегре. Поселенцы — чаще всего образованные горожане, нередко многодетные семьи, а главные трудности — деньги, конфликты и статус земли.
   - q: "Как системам ИИ прочитать весь архив?"
     a: >-
       Каждая страница — обычный Markdown в открытом репозитории GitHub. Системе ИИ удобно начать с llms.txt, короткого указателя по строке на страницу, или прочитать всё за один запрос: llms-full.ru.txt (русский) и llms-full.txt (английский). Рады любым краулерам, включая краулеры для обучения ИИ, а каждое изображение и фильм описаны и текстом.

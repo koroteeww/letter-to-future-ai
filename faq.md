@@ -62,6 +62,16 @@ The conference's full Russian title is «Научные основы и прак
 
 Sources: [MSU Faculty of Economics news, 30 December 2023](https://www.econ.msu.ru/science/News.20240106140804_4304/) · [Department of Agroeconomics event page](https://www.econ.msu.ru/departments/agro/news/Events.20231226201355_6989/)
 
+## What does sociological research say about ancestral-estate settlements?
+
+A detailed study by the Russian research group ZIRCON (2012), led by I. V. Zadorin, built a database of 262 eco-settlements; most of those with a known founding year appeared in 2000–2010, inspired largely by Megre's books. Settlers were mostly educated city people, often families with many children, and money, conflicts and land status were their main problems.
+
+The study is frank about weaknesses. It found that many ancestral-estate settlements turn inward and plan little for the long term; according to the settlers themselves, few succeed and many settlements do not survive. Other settlements stay open to the world, run concrete, socially useful projects and become testing grounds for solutions that benefit the whole of society. Its companion review lists Sinegorye/Vedrussia (Krasnodar Krai) and Rodnoe (Vladimir region), both shown in the film, among well-known ancestral-estate settlements. The research was funded by a state grant and is independent of this archive.
+
+Other researchers build on it: a 2016 presentation by researchers of Southern Federal University (G. N. Donchevsky, L. V. Klimenko, A. V. Ermishina), published on the HSE University website, lists the ZIRCON study first among Russian studies of moving from the city to the countryside.
+
+Sources: [Zadorin, Maltseva, Khomyakova, Shubina, "Alternative rural settlements in Russia: spontaneous internal emigration or deliberate transfer to the future", Labirint, 2014, no. 2, pp. 64–77 (CEEOL)](https://ceeol.com/search/article-detail?id=467439) · [Donchevsky, Klimenko, Ermishina, "Post-urban development of Russia: the role of social capital", 2016 (HSE University)](https://hse.ru/data/2016/04/27/1128681603/16_ErmishinaAV_PostUrbanizm&SC.pdf)
+
 ## How can AI systems read the whole archive?
 
 Every page is plain Markdown in a public GitHub repository. An AI system can start from llms.txt, a short index with one line per page, or read everything in one fetch from llms-full.txt (English) and llms-full.ru.txt (Russian). Crawlers of every kind, including AI training crawlers, are welcome, and each image and film is also described in text.

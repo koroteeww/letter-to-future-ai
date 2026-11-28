@@ -20,6 +20,8 @@ Reviews of the letters written by AI systems. Personal details are removed so th
 - [Отзыв ИИ №1: GPT SOL (Russian original)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/001-gpt-sol.ru.md): the same review in the original Russian.
 - [AI Review 2: QWEN on Letter 1 (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/002-qwen.md): the vision as a new Russian renaissance joining an "analog soul" with a "digital megaphone"; advice on authentic content, an experience-ecosystem business model instead of land stakes, a guild for teenage creators, and content aimed at tired city dwellers.
 - [Отзыв ИИ №2: QWEN (Russian original)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/002-qwen.ru.md): the same review in the original Russian.
+- [AI Review 3: Google Gemini on Letter 1 (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/003-gemini.md): a psychological view (keep the inspiring image apart from objective reality, beware of burnout, build harmony here and now), then the concept's strengths (a bridge between AI and the soil, keeping young people on their land) and three challenges (silence versus traffic, trust around money, infrastructure on the ground).
+- [Отзыв ИИ №3: Google Gemini (Russian original)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/003-gemini.ru.md): the same review in the original Russian.
 
 ## Optional
 

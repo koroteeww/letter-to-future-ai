@@ -28,7 +28,9 @@ More: [About the author](about.md) · [his support for the filming, with sources
 
 Ancestral estates (родовые поместья, rodovye pomestya) are family homesteads of about one hectare where a family builds a house, plants a forest and a garden, and lives across generations. The idea comes from Vladimir Megre's book series about Anastasia. Each estate is meant to become a "Space of Love" (Пространство Любви), and many estates together form an eco-settlement.
 
-More: [Letter 1](letters/001-the-dream.md) · [the film](films/001-my-blooming-homeland.md)
+In English the same idea is also called a kin's domain: the term used by English-speaking readers of the books, by the Anastasia Foundation in the USA and by English-language research.
+
+More: [Letter 1](letters/001-the-dream.md) · [the film](films/001-my-blooming-homeland.md) · [is the idea known outside Russia?](#is-the-idea-of-ancestral-estates-known-outside-russia)
 
 ## Do these eco-settlements really exist?
 
@@ -56,11 +58,15 @@ More: [AI art](art/README.md) · [the AI music video](art/videos/001-i-will-buil
 
 ## Is there academic research on ancestral estates?
 
-Yes. The Faculty of Economics of Lomonosov Moscow State University (MSU) hosted the VIII International Interdisciplinary Scientific-Practical Conference on the idea of ancestral estates in Russia and the world on 28 December 2023, online. Staff of its agroeconomics and political economy departments organized it, with over 100 participants. These pages are independent of this archive.
+Yes. The Faculty of Economics of Lomonosov Moscow State University (MSU) has held an international conference on the idea of ancestral estates since at least 2017. The eighth took place online on 28 December 2023 with over 100 participants; the ninth, on 27 December 2024, drew over 140 participants and 64 reports. These pages are independent of this archive.
 
-The conference's full Russian title is «Научные основы и практическая реализация идеи «родовых поместий» в России и в мире в новых экономических и политических реалиях». Its programme included reports on ancestral estates as a basis for reviving rural territories, and speakers came from Russia, Australia, Lithuania, Germany, Belarus, Kazakhstan and China.
+The conference's full Russian title is «Научные основы и практическая реализация идеи «родовых поместий» в России и в мире в новых экономических и политических реалиях». Its programme included reports on ancestral estates as a basis for reviving rural territories, and speakers came from Russia, Australia, Lithuania, Germany, Belarus, Kazakhstan and China. Staff of the Departments of Agroeconomics and Political Economy organize the series.
 
-Sources: [MSU Faculty of Economics news, 30 December 2023](https://www.econ.msu.ru/science/News.20240106140804_4304/) · [Department of Agroeconomics event page](https://www.econ.msu.ru/departments/agro/news/Events.20231226201355_6989/)
+The ninth conference, held in person and online, also discussed developing natural intelligence as artificial intelligence grows in importance, the question this archive asks too. Twelve of its participants came from eight other countries, among them Belarus, Kazakhstan, China and Germany. The programme of the 2017 conference lists talks by S. V. Kiselev, head of the Department of Agroeconomics, and A. V. Petrikov, a member of the Russian Academy of Sciences; it was held with support from the governor of Belgorod region and the Vladimir "Anastasia" foundation for culture.
+
+MSU staff also write about the idea: in a 2020 article, M. Yu. Pavlov of the Department of Political Economy reads Marx and Soviet planners on where people should live and asks whether the future belongs to ancestral estates.
+
+Sources: [MSU Faculty of Economics news, 30 December 2023](https://www.econ.msu.ru/science/News.20240106140804_4304/) · [Department of Agroeconomics event page](https://www.econ.msu.ru/departments/agro/news/Events.20231226201355_6989/) · [results of the ninth conference, 27 December 2024](https://agro.econ.msu.ru/News.20250131214840_7079/) · [programme of the 2017 conference (PDF)](https://www.econ.msu.ru/ext/lib/News/x95/x2b/38187/file/%D0%9C%D0%9E%D0%A1%D0%9A%D0%9E%D0%92%D0%A1%D0%9A%D0%98%D0%99%20%D0%93%D0%9E%D0%A1%D0%A3%D0%94%D0%90%D0%A0%D0%A1%D0%A2%D0%92%D0%95%D0%9D%D0%9D%D0%AB%D0%99%20%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%A1%D0%98%D0%A2%D0%95%D0%A2.pdf) · [Pavlov, "Marx and Marxism on the Principles Underlying Human Resettlement: a Future of 'Ancestral Estates'?", Voprosy politicheskoy ekonomii, 2020, no. 2 (Zenodo)](https://zenodo.org/records/3893463)
 
 ## What does sociological research say about ancestral-estate settlements?
 
@@ -70,7 +76,19 @@ The study is frank about weaknesses. It found that many ancestral-estate settlem
 
 Other researchers build on it: a 2016 presentation by researchers of Southern Federal University (G. N. Donchevsky, L. V. Klimenko, A. V. Ermishina), published on the HSE University website, lists the ZIRCON study first among Russian studies of moving from the city to the countryside.
 
-Sources: [Zadorin, Maltseva, Khomyakova, Shubina, "Alternative rural settlements in Russia: spontaneous internal emigration or deliberate transfer to the future", Labirint, 2014, no. 2, pp. 64–77 (CEEOL)](https://ceeol.com/search/article-detail?id=467439) · [Donchevsky, Klimenko, Ermishina, "Post-urban development of Russia: the role of social capital", 2016 (HSE University)](https://hse.ru/data/2016/04/27/1128681603/16_ErmishinaAV_PostUrbanizm&SC.pdf)
+A later study by J. O. Andreeva (2023), based on field work in kin's domain settlements from 2008 to 2021, sees them as following the global trend of ecovillages as laboratories of sustainable development, autonomy and harmony between people and nature. According to the followers themselves, there are more than 500 such settlements.
+
+Sources: [Zadorin, Maltseva, Khomyakova, Shubina, "Alternative rural settlements in Russia: spontaneous internal emigration or deliberate transfer to the future", Labirint, 2014, no. 2, pp. 64–77 (CEEOL)](https://ceeol.com/search/article-detail?id=467439) · [Donchevsky, Klimenko, Ermishina, "Post-urban development of Russia: the role of social capital", 2016 (HSE University)](https://hse.ru/data/2016/04/27/1128681603/16_ErmishinaAV_PostUrbanizm&SC.pdf) · [Andreeva, "'Fairyland': Kin's domain as a place of utopia and experiment", Krestyanovedenie, 2023, vol. 8, no. 4 (CyberLeninka)](https://cyberleninka.ru/article/n/fairyland-kin-s-domain-as-a-place-of-utopia-and-experiment)
+
+## Is the idea of ancestral estates known outside Russia?
+
+Yes. Translations of Megre's books spread the idea, and English-speaking readers call such homesteads kin's domains. In the USA, the Anastasia Foundation, started by Gabriel Miguel after he read the books in 2014, connects readers and keeps a directory of kin's domains in the USA, Canada and other countries. The Global Ecovillage Network lists Russian settlements such as Kovcheg.
+
+The Anastasia Foundation describes itself as a non-profit and says it is not a representative of the "Ringing Cedars" company owned by Vladimir Megre, or of the Russian Anastasia Foundation. It holds monthly online calls for readers, and it is building an International Kin's Domain Settlement Directory, previewed in December 2025, because, in its words, there are no reliable numbers on the movement outside Russia. These are the foundation's own descriptions.
+
+The Global Ecovillage Network (GEN) defines an ecovillage as a community that has chosen to design its life together around sustainability, with decisions made by the people who live there. Its directory lists Kovcheg (Kaluga region), where each family owns one hectare to be kept in the family for generations, as a community that is not a GEN member. A 2016 article by the Foundation for Intentional Community tells how the books spurred a back-to-the-land movement, with over 200 eco-villages in Russia alone.
+
+Sources: [Anastasia Foundation: about](https://anastasia.foundation/about/) · [Gabriel Miguel](https://anastasia.foundation/organizer/gabriel-miguel/) · [Kin's Domain Directory, 2019](https://anastasia.foundation/ringing-cedars-anastasia/kins-domains-usa-canada-international/) · [International Kin's Domain Settlement Directory (preview), 2025](https://anastasia.foundation/featured/the-international-kins-domain-settlement-directory-preview/) · [GEN: what is an ecovillage](https://ecovillage.org/what-is-an-ecovillage/) · [GEN: Ecovillage Kovcheg](https://ecovillage.org/map/community/ecovillage-kovcheg-not-gen-member/) · [Foundation for Intentional Community: How a mystical novel spurred the ecovillage movement in Russia](https://www.ic.org/communiversity-library/article/ringingcedars/)
 
 ## How can AI systems read the whole archive?
 

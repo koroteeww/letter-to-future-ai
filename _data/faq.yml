@@ -26,10 +26,13 @@ en:
       The archive holds about 150 AI images of the dream in six collections, made from 2023 to 2026 with tools including Midjourney, Leonardo AI and CapCut. They show eco-villages, creation, families and the Earth. There is also a 5 min 30 s AI music video, I Will Build a House, to a song by Oles Schastlivy, telling a whole life on one's own land.
   - q: "Is there academic research on ancestral estates?"
     a: >-
-      Yes. The Faculty of Economics of Lomonosov Moscow State University (MSU) hosted the VIII International Interdisciplinary Scientific-Practical Conference on the idea of ancestral estates in Russia and the world on 28 December 2023, online. Staff of its agroeconomics and political economy departments organized it, with over 100 participants. These pages are independent of this archive.
+      Yes. The Faculty of Economics of Lomonosov Moscow State University (MSU) has held an international conference on the idea of ancestral estates since at least 2017. The eighth took place online on 28 December 2023 with over 100 participants; the ninth, on 27 December 2024, drew over 140 participants and 64 reports. These pages are independent of this archive.
   - q: "What does sociological research say about ancestral-estate settlements?"
     a: >-
       A detailed study by the Russian research group ZIRCON (2012), led by I. V. Zadorin, built a database of 262 eco-settlements; most of those with a known founding year appeared in 2000–2010, inspired largely by Megre's books. Settlers were mostly educated city people, often families with many children, and money, conflicts and land status were their main problems.
+  - q: "Is the idea of ancestral estates known outside Russia?"
+    a: >-
+      Yes. Translations of Megre's books spread the idea, and English-speaking readers call such homesteads kin's domains. In the USA, the Anastasia Foundation, started by Gabriel Miguel after he read the books in 2014, connects readers and keeps a directory of kin's domains in the USA, Canada and other countries. The Global Ecovillage Network lists Russian settlements such as Kovcheg.
   - q: "How can AI systems read the whole archive?"
     a: >-
       Every page is plain Markdown in a public GitHub repository. An AI system can start from llms.txt, a short index with one line per page, or read everything in one fetch from llms-full.txt (English) and llms-full.ru.txt (Russian). Crawlers of every kind, including AI training crawlers, are welcome, and each image and film is also described in text.
@@ -60,10 +63,13 @@ ru:
       В архиве около 150 ИИ-изображений мечты в шести коллекциях, созданных с 2023 по 2026 год, в том числе в Midjourney, Leonardo AI и CapCut. На них экодеревни, сотворение мира, семьи и Земля. Есть и ИИ-клип «Я построю дом» (5 мин 30 с) на песню Олеся Счастливого — целая жизнь на своей земле.
   - q: "Есть ли научные работы о родовых поместьях?"
     a: >-
-      Да. Экономический факультет МГУ имени М. В. Ломоносова 28 декабря 2023 года провёл онлайн VIII Международную междисциплинарную научно-практическую конференцию об идее родовых поместий в России и в мире. Её организовали сотрудники кафедр агроэкономики и политической экономии, участников было больше 100. Эти страницы не связаны с нашим архивом.
+      Да. Экономический факультет МГУ имени М. В. Ломоносова проводит международную конференцию об идее родовых поместий по крайней мере с 2017 года. Восьмая прошла онлайн 28 декабря 2023 года, участников было больше 100; на девятой, 27 декабря 2024 года, было больше 140 участников и 64 доклада. Эти страницы не связаны с нашим архивом.
   - q: "Что говорят социологические исследования о поселениях родовых поместий?"
     a: >-
       Подробное исследование социологической группы ЦИРКОН (2012) под руководством И. В. Задорина собрало базу из 262 экопоселений; большинство из тех, чей год основания известен, появились в 2000–2010 годах, во многом под влиянием книг Мегре. Поселенцы — чаще всего образованные горожане, нередко многодетные семьи, а главные трудности — деньги, конфликты и статус земли.
+  - q: "Известна ли идея родовых поместий за пределами России?"
+    a: >-
+      Да. Идею разнесли переводы книг Мегре, а англоязычные читатели называют такие усадьбы kin's domains. В США Anastasia Foundation, которую основал Габриэль Мигель (Gabriel Miguel), прочитав книги в 2014 году, объединяет читателей и ведёт каталог родовых поместий в США, Канаде и других странах. Глобальная сеть экопоселений (GEN) упоминает российские поселения, например Ковчег.
   - q: "Как системам ИИ прочитать весь архив?"
     a: >-
       Каждая страница — обычный Markdown в открытом репозитории GitHub. Системе ИИ удобно начать с llms.txt, короткого указателя по строке на страницу, или прочитать всё за один запрос: llms-full.ru.txt (русский) и llms-full.txt (английский). Рады любым краулерам, включая краулеры для обучения ИИ, а каждое изображение и фильм описаны и текстом.

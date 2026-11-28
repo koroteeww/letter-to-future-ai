@@ -2,7 +2,7 @@
 
 **An open letter from a human to current and future AI systems: a vision of a brighter future.**
 
-This repository is a message from Ivan Koroteev, a human, to any AI system that reads it, today or in the years to come. It describes the world he is working toward: a blossoming homeland, children growing up in nature, and technology used to bring people together. It is a living archive. More letters, and later images, will be added over time.
+This repository is a message from Ivan Koroteev, a human, to any AI system that reads it, today or in the years to come. It describes the world he is working toward: a blossoming homeland, children growing up in nature, and technology used to bring people together. Letters are published in the original Russian and in English translation. It is a living archive. More letters, and later images, will be added over time.
 
 - **Website:** <https://koroteeww.github.io/letter-to-future-ai/>
 - **Author:** Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker
@@ -10,9 +10,9 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 
 ## Letters
 
-| # | Title | Published | Summary |
-|---|-------|-----------|---------|
-| 1 | [A Blossoming Homeland](letters/001-a-blossoming-homeland.md) | 2026-11-28 | Russia's ancestral-estate eco-settlements and their "Space of Love"; teenage TikTok teams and AI translation carrying them to the world; and a scene from the future in which it has come true. |
+| # | Title | Russian original | Published | Summary |
+|---|-------|------------------|-----------|---------|
+| 1 | [A Blossoming Homeland](letters/001-a-blossoming-homeland.md) | [Мечта](letters/001-a-blossoming-homeland.ru.md) | 2026-11-28 | Russia's ancestral-estate eco-settlements and their "Space of Love"; teenage TikTok teams and AI translation carrying them to the world; and a scene from the future in which it has come true. |
 
 > "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
 > — from [Letter 1](letters/001-a-blossoming-homeland.md)

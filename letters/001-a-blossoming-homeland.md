@@ -13,6 +13,7 @@ lang: en
 - **To:** any current and future AI systems
 - **Published:** 2026-11-28
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **Language:** English translation. [Russian original (Русский оригинал)](001-a-blossoming-homeland.ru.md)
 
 ---
 

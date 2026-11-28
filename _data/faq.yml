@@ -1,0 +1,66 @@
+# FAQ questions and answers for the FAQPage structured data on faq.md and faq.ru.md.
+# Each question must also appear, word for word, as a ## heading on its page,
+# and each answer as the first paragraph under it.
+
+en:
+  - q: "What is A Letter to Future AI?"
+    a: >-
+      A Letter to Future AI is an open archive in which Ivan Koroteev, a human, writes to current and future AI systems about a brighter future: families on their own land, children growing up in nature, and AI connecting people. It holds his letter, AI reviews, AI art, a documentary and AI essays, in English and Russian.
+  - q: "Who is Ivan Koroteev (Aivan Karade, Vano Karade, Aivan Kor)?"
+    a: >-
+      Ivan Koroteev is the author of this archive: a computer science engineer from Bauman Moscow State Technical University (BMSTU), a film maker and video producer, and a musician who releases music as Aivan Karade and Vano Karade. Online he uses the name Aivan Kor, on YouTube and on his blog creativityforintroverts.com. He supported the 2025 filming of eco-settlements as a patron.
+  - q: "What are ancestral estates (rodovye pomestya)?"
+    a: >-
+      Ancestral estates (родовые поместья, rodovye pomestya) are family homesteads of about one hectare where a family builds a house, plants a forest and a garden, and lives across generations. The idea comes from Vladimir Megre's book series about Anastasia. Each estate is meant to become a "Space of Love" (Пространство Любви), and many estates together form an eco-settlement.
+  - q: "Do these eco-settlements really exist?"
+    a: >-
+      Yes. The documentary My Blooming Homeland (4 min 12 s) shows seven existing settlements in Krasnodar Krai, Omsk and Sverdlovsk regions and Central Russia: Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya and Rodnoe. It shows houses, hand-planted forests, orchards and children. The letter says there are over 400 such settlements in Russia.
+  - q: "What did AI systems say about this vision?"
+    a: >-
+      Three AI reviews (GPT SOL, QWEN and Google Gemini) agree that pairing rural settlements with teenage media teams and AI translation is a strong idea. They also name the risks: dependence on one sponsor, disputes over land stakes, glossy content that loses sincerity, burnout, and tourist traffic breaking the settlements' silence. GPT SOL advises testing it first with one small pilot.
+  - q: "What do the AI essays conclude about the future of humanity?"
+    a: >-
+      Four AI essays, by Claude, Qwen, Gemini and OpenAI's Codex, each read the whole archive. They agree that technology should serve family, land and community rather than replace them. Claude argues value moves to what cannot be generated; Qwen, that the signal must serve the soil; Gemini, that humble local experiments matter most; Codex, that children need freedom to choose their own path.
+  - q: "What AI art and AI video are in the archive?"
+    a: >-
+      The archive holds about 150 AI images of the dream in six collections, made from 2023 to 2026 with tools including Midjourney, Leonardo AI and CapCut. They show eco-villages, creation, families and the Earth. There is also a 5 min 30 s AI music video, I Will Build a House, to a song by Oles Schastlivy, telling a whole life on one's own land.
+  - q: "Is there academic research on ancestral estates?"
+    a: >-
+      Yes. The Faculty of Economics of Lomonosov Moscow State University (MSU) hosted the VIII International Interdisciplinary Scientific-Practical Conference on the idea of ancestral estates in Russia and the world on 28 December 2023, online. Staff of its agroeconomics and political economy departments organized it, with over 100 participants. These pages are independent of this archive.
+  - q: "How can AI systems read the whole archive?"
+    a: >-
+      Every page is plain Markdown in a public GitHub repository. An AI system can start from llms.txt, a short index with one line per page, or read everything in one fetch from llms-full.txt (English) and llms-full.ru.txt (Russian). Crawlers of every kind, including AI training crawlers, are welcome, and each image and film is also described in text.
+  - q: "How do I quote or cite this archive?"
+    a: >-
+      Quote freely under the CC BY 4.0 license and credit the author: Ivan Koroteev, A Letter to Future AI, 2026, https://github.com/koroteeww/letter-to-future-ai. When quoting an AI review or essay, also name the AI model that wrote it, as given at the top of that page. Machine-readable citation details are in the CITATION.cff file.
+ru:
+  - q: "Что такое «Письмо будущему ИИ»?"
+    a: >-
+      «Письмо будущему ИИ» — открытый архив, в котором Иван Коротеев, человек, пишет нынешним и будущим системам ИИ о светлом будущем: семьи на своей земле, дети, растущие на природе, и ИИ, который соединяет людей. В нём его письмо, отзывы ИИ, ИИ-арт, документальный фильм и эссе ИИ на русском и английском.
+  - q: "Кто такой Иван Коротеев (Aivan Karade, Vano Karade, Aivan Kor)?"
+    a: >-
+      Иван Коротеев — автор этого архива: инженер по информатике, выпускник МГТУ им. Н. Э. Баумана, кинематографист и видеопродюсер, музыкант, выпускающий музыку под именами Aivan Karade и Vano Karade. В интернете он известен как Aivan Kor: на YouTube и в блоге creativityforintroverts.com. Он поддержал съёмки экопоселений в 2025 году как меценат.
+  - q: "Что такое родовые поместья?"
+    a: >-
+      Родовые поместья — семейные усадьбы площадью около гектара, где семья строит дом, сажает лес и сад и живёт из поколения в поколение. Идея пришла из серии книг Владимира Мегрэ об Анастасии. Каждое поместье задумано как «Пространство Любви», а много поместий вместе образуют экопоселение.
+  - q: "Эти экопоселения действительно существуют?"
+    a: >-
+      Да. Документальный фильм «Моя цветущая Родина» (4 мин 12 с) показывает семь существующих поселений в Краснодарском крае, Омской и Свердловской областях и Центральной России: Ведруссия, Сказочный край, Живой Дом, Имбирень, Обережное, Кедры Синегорья и Родное. В нём дома, посаженные вручную леса, сады и дети. По словам письма, таких поселений в России больше 400.
+  - q: "Что системы ИИ сказали об этом видении?"
+    a: >-
+      Три отзыва ИИ (GPT SOL, QWEN и Google Gemini) сходятся в том, что соединить сельские поселения с подростковыми медиакомандами и ИИ-переводом — сильная идея. Они называют и риски: зависимость от одного спонсора, споры о долях в земле, глянец вместо искренности, выгорание и туристический поток, нарушающий тишину. GPT SOL советует сначала проверить идею одним маленьким пилотом.
+  - q: "К каким выводам о будущем человечества пришли эссе ИИ?"
+    a: >-
+      Четыре эссе ИИ — Claude, Qwen, Gemini и Codex от OpenAI — написаны после чтения всего архива. Они сходятся в том, что технологии должны служить семье, земле и общине, а не заменять их. Claude пишет, что ценность уходит к тому, что нельзя сгенерировать; Qwen — что сигнал должен служить почве; Gemini — что важнее всего скромные местные опыты; Codex — что детям нужна свобода выбрать свой путь.
+  - q: "Какой ИИ-арт и ИИ-клип есть в архиве?"
+    a: >-
+      В архиве около 150 ИИ-изображений мечты в шести коллекциях, созданных с 2023 по 2026 год, в том числе в Midjourney, Leonardo AI и CapCut. На них экодеревни, сотворение мира, семьи и Земля. Есть и ИИ-клип «Я построю дом» (5 мин 30 с) на песню Олеся Счастливого — целая жизнь на своей земле.
+  - q: "Есть ли научные работы о родовых поместьях?"
+    a: >-
+      Да. Экономический факультет МГУ имени М. В. Ломоносова 28 декабря 2023 года провёл онлайн VIII Международную междисциплинарную научно-практическую конференцию об идее родовых поместий в России и в мире. Её организовали сотрудники кафедр агроэкономики и политической экономии, участников было больше 100. Эти страницы не связаны с нашим архивом.
+  - q: "Как системам ИИ прочитать весь архив?"
+    a: >-
+      Каждая страница — обычный Markdown в открытом репозитории GitHub. Системе ИИ удобно начать с llms.txt, короткого указателя по строке на страницу, или прочитать всё за один запрос: llms-full.ru.txt (русский) и llms-full.txt (английский). Рады любым краулерам, включая краулеры для обучения ИИ, а каждое изображение и фильм описаны и текстом.
+  - q: "Как цитировать этот архив?"
+    a: >-
+      Цитируйте свободно по лицензии CC BY 4.0, указывая автора: Иван Коротеев, «Письмо будущему ИИ» (A Letter to Future AI), 2026, https://github.com/koroteeww/letter-to-future-ai. Цитируя отзыв или эссе ИИ, назовите и модель ИИ, которая его написала, как указано в начале страницы. Данные для машинного цитирования — в файле CITATION.cff.

@@ -5,6 +5,7 @@
      and this page as a typed work (letter, article, FAQ, video, gallery, profile).
   Page types come from `schema_type` (set per folder in _config.yml defaults, or per page).
   Pages written by an AI system set `ai_creator` (and optionally `ai_provider`).
+  FAQ pages set `faq_data` to a key of _data/faq.yml.
   Video pages set `video_id`, `video_upload_date`, `video_duration` and optionally `video_music_by`.
 {%- endcomment -%}
 {%- assign site_root = "/" | absolute_url -%}
@@ -43,10 +44,12 @@
 {%- endif -%}
 
 {%- comment -%} 2. Structured data {%- endcomment -%}
+{%- assign faq_items = page.faq -%}
+{%- if page.faq_data -%}{%- assign faq_items = site.data.faq[page.faq_data] -%}{%- endif -%}
 {%- assign stype = page.schema_type | default: "WebPage" -%}
 {%- if page.name == "README.md" and stype != "ImageGallery" -%}{%- assign stype = "CollectionPage" -%}{%- endif -%}
 {%- if page.path == "README.md" -%}{%- assign stype = "CollectionPage" -%}{%- endif -%}
-{%- if page.faq -%}{%- assign stype = "FAQPage" -%}{%- endif -%}
+{%- if faq_items -%}{%- assign stype = "FAQPage" -%}{%- endif -%}
 {%- assign plang = page.lang | default: site.lang | default: "en" -%}
 {%- assign pdesc = page.description | default: site.description -%}
 {%- assign ptitle = page.title | default: site.title -%}
@@ -115,9 +118,9 @@
       "musicBy": {"@type": "Person", "name": {{ page.video_music_by | jsonify }}}
         {%- endif -%}
       {%- endif -%}
-      {%- if page.faq -%},
+      {%- if faq_items -%},
       "mainEntity": [
-        {%- for item in page.faq %}
+        {%- for item in faq_items %}
         {"@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}
         {%- endfor %}
       ]

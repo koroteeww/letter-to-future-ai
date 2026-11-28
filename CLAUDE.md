@@ -27,6 +27,7 @@ Reviews are not pasted as they are. Each one is adapted:
 3. Collection page `art/<collection>/README.md` with `permalink: /art/<collection>/`: group by theme, and give each image a heading, alt text, and a one-line description in English and in Russian. Describe only what is visible.
 4. Add the collection to `art/README.md`, the "AI art" table in `README.md`, and `llms.txt`.
 5. When the author explains how the images were made (tools, prompts), add it to the collection page and to each image.
+6. AI videos get a page `art/videos/NNN-slug.md` and `.ru.md`: YouTube embed, scene-by-scene table from frames every 3 s, credits for the song. Never copy song lyrics. Use YouTube's own preview frames (`img.youtube.com/vi/<id>/mq1.jpg` etc.) instead of committing stills. List the video in `art/README.md`, the AI art section of `README.md`, `llms.txt` and the prompt's STEP 3.
 
 ## Adding a film
 

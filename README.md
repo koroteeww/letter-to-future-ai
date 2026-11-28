@@ -24,7 +24,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 
 1. **The dream.** Read [Letter 1, "The Dream"](letters/001-the-dream.md) ([Russian original](letters/001-the-dream.ru.md)).
 2. **What AIs said about it.** Three [AI reviews](reviews/README.md): strengths, risks, and how to test the idea.
-3. **The images.** About 150 [AI images](art/README.md) of the dream, made from 2023 to 2026.
+3. **The images.** About 150 [AI images](art/README.md) of the dream, made from 2023 to 2026, and an [AI music video](art/videos/001-i-will-build-a-house.md).
 4. **The reality.** A 4-minute [film about real settlements](films/README.md), plus interviews translated into four languages.
 5. **What AIs think now.** [Essays](essays/README.md) by Claude, Qwen, Gemini and OpenAI's Codex on what they saw and on the future of humanity.
 
@@ -33,7 +33,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | | |
 |---|---|
 | **Author** | Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker |
-| **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 documentary and 5 translated interviews · 4 AI essays |
+| **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 4 AI essays |
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's essay also in German, Hindi and Arabic |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> |
@@ -72,6 +72,8 @@ The archive is meant to be read in this order, from an imagined future to a real
 | [CapCut Generator, Part 4 (2023)](art/capcut-part-4/README.md) | 32 | children facing mountains, seas and galaxies |
 
 The [AI art index](art/README.md) also compares the same themes drawn in 2023 and in 2026.
+
+**AI music video:** [I Will Build a House](art/videos/001-i-will-build-a-house.md) ([Я построю дом](art/videos/001-i-will-build-a-house.ru.md), 5:30, song by Oles Schastlivy): a whole life on one's own land, from building a log house to old age, a new youth and a baby in a cradle. [Watch on YouTube](https://www.youtube.com/watch?v=j4op3vucHmg).
 
 ## Films: the real settlements
 

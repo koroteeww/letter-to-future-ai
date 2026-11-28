@@ -39,6 +39,7 @@ Images made with AI that show the same vision. Each collection page gives every 
 - [AI Art: Midjourney Sessions, Part 2](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/midjourney-part-2/README.md): a human facing the cosmos, parents and children under the stars, the Earth held by mothers and children.
 - [AI Art: Part 3](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/part-3/README.md): solarpunk eco-villages, the creator and creation, beings of light and energy.
 - [AI Art: CapCut Generator, Part 4 (2023)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/capcut-part-4/README.md): children facing mountains, seas and galaxies; eagles over wildflowers.
+- [AI music video: I Will Build a House (Я построю дом)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/videos/001-i-will-build-a-house.md): a 5:30 video made by Ivan Koroteev with AI to a song by Oles Schastlivy, described scene by scene: building a log house, white lilac, birds' nests, children, a feast with friends, old age, a new youth and a baby in a cradle. Video: https://www.youtube.com/watch?v=j4op3vucHmg. Also in [Russian](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/videos/001-i-will-build-a-house.ru.md).
 - [AI art index with a 2023 → 2026 comparison](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/README.md): all collections, and how the same themes look in 2023 and in 2026.
 
 ## AI reviews of this vision

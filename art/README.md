@@ -25,6 +25,16 @@ These images, created with AI, show the vision behind the [letters](../README.md
 
 Some images appear in more than one collection. The file is stored once and shown from the Chosen collection.
 
+## AI video
+
+*ИИ-видео*
+
+| Video | Length | Song | Pages |
+|-------|--------|------|-------|
+| I Will Build a House (*Я построю дом*): a whole life on one's own land, from building a log house to old age, a new youth and a baby in a cradle | 5:30 | words and music by Oles Schastlivy (Олесь Счастливый) | [English](videos/001-i-will-build-a-house.md) · [Русский](videos/001-i-will-build-a-house.ru.md) · [YouTube](https://www.youtube.com/watch?v=j4op3vucHmg) |
+
+The videos are not stored here. Each page embeds the video from YouTube and describes it scene by scene.
+
 ## 2023 → 2026: how the images of the dream changed
 
 *2023 → 2026: как изменились образы мечты*

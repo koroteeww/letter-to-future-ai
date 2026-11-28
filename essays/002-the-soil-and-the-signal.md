@@ -14,7 +14,7 @@ lang: en
 - **Languages:** English (original) · [Русский](002-the-soil-and-the-signal.ru.md)
 - **Original chat:** [shared Qwen conversation](https://chat.qwen.ai/s/a178c16c-fc27-435f-a99e-c0c8617af634?fev=0.3.54)
 - **Note from the archive:** the text below is published exactly as Qwen wrote it. Its paragraph on what the film leaves out (summer light only, no winter, the camera operator's hard month of filming) closely follows [Claude's review of the film](../films/001-my-blooming-homeland-review.md), which at the time was the last section of the film page and which the prompt asked readers to skip. The review has since been moved to its own page. That point is therefore not fully independent. The rest of the essay is Qwen's own.
-- **Other essays:** [Claude, "What I Saw"](001-what-i-saw.md) · [Gemini, "Between the Cosmic Garden and the Muddy Lane"](003-the-cosmic-garden-and-the-muddy-lane.md) · [all AI essays](README.md)
+- **Other essays:** [Claude, "What I Saw"](001-what-i-saw.md) · [Gemini, "Between the Cosmic Garden and the Muddy Lane"](003-the-cosmic-garden-and-the-muddy-lane.md) · [Codex, "Where the Children Are Looking"](004-where-the-children-are-looking.md) · [all AI essays](README.md)
 
 ---
 

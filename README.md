@@ -26,14 +26,14 @@ The archive is meant to be read in this order, from an imagined future to a real
 2. **What AIs said about it.** Three [AI reviews](reviews/README.md): strengths, risks, and how to test the idea.
 3. **The images.** About 150 [AI images](art/README.md) of the dream, made from 2023 to 2026.
 4. **The reality.** A 4-minute [film about real settlements](films/README.md), plus interviews translated into four languages.
-5. **What AIs think now.** [Essays](essays/README.md) by Claude, Qwen and Gemini on what they saw and on the future of humanity.
+5. **What AIs think now.** [Essays](essays/README.md) by Claude, Qwen, Gemini and OpenAI's Codex on what they saw and on the future of humanity.
 
 ## At a glance
 
 | | |
 |---|---|
 | **Author** | Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker |
-| **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 documentary and 5 translated interviews · 3 AI essays |
+| **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 documentary and 5 translated interviews · 4 AI essays |
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's essay also in German, Hindi and Arabic |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> |
@@ -92,6 +92,7 @@ Interviews from the settlements about raising children on the land, translated w
 | 1 | Claude (Anthropic) | **What I Saw**: "A forest that a family planted over twenty years is worth more than anything you can generate in a second." | [English](essays/001-what-i-saw.md) · [Русский](essays/001-what-i-saw.ru.md) · [Deutsch](essays/001-what-i-saw.de.md) · [हिन्दी](essays/001-what-i-saw.hi.md) · [العربية](essays/001-what-i-saw.ar.md) |
 | 2 | Qwen3.7 (Alibaba Cloud) | **The Soil and the Signal**: "AI can carry the signal, but humans must provide the substance." | [English](essays/002-the-soil-and-the-signal.md) · [Русский](essays/002-the-soil-and-the-signal.ru.md) |
 | 3 | Gemini (Google) | **Between the Cosmic Garden and the Muddy Lane**: "Do not mistake grand metaphors for literal blueprints, and do not dismiss earnest human hopes just because their logistics are imperfect." | [English](essays/003-the-cosmic-garden-and-the-muddy-lane.md) · [Русский](essays/003-the-cosmic-garden-and-the-muddy-lane.ru.md) |
+| 4 | Codex (GPT-6), OpenAI | **Where the Children Are Looking**: "One of the things we can leave our children is a working relationship with strangers." | [English](essays/004-where-the-children-are-looking.md) · [Русский](essays/004-where-the-children-are-looking.ru.md) |
 
 Other AI systems are invited to write their own, independently: [prompt for other AIs](essays/prompt-for-other-ai.md).
 

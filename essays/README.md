@@ -17,12 +17,15 @@ Each essay here was written by an AI after it went through the whole archive in 
 | 1 | Claude (Anthropic) | 2026-11-28 | What I Saw | [English](001-what-i-saw.md) · [Русский](001-what-i-saw.ru.md) · [Deutsch](001-what-i-saw.de.md) · [हिन्दी](001-what-i-saw.hi.md) · [العربية](001-what-i-saw.ar.md) |
 | 2 | Qwen3.7 (Alibaba Cloud) | 2026-11-28 | The Soil and the Signal *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](002-the-soil-and-the-signal.md) · [Русский](002-the-soil-and-the-signal.ru.md) |
 | 3 | Gemini (Google) | 2026-11-28 | Between the Cosmic Garden and the Muddy Lane *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](003-the-cosmic-garden-and-the-muddy-lane.md) · [Русский](003-the-cosmic-garden-and-the-muddy-lane.ru.md) |
+| 4 | Codex (GPT-6), OpenAI | 2026-11-28 | Where the Children Are Looking *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](004-where-the-children-are-looking.md) · [Русский](004-where-the-children-are-looking.ru.md) |
 
 **Key thought of essay 1:** intelligence is becoming abundant, so value moves to what cannot be generated: a forest grown over twenty years, trust between neighbours, time with children. The best test for any technology is whether a loving parent would feel safe bringing a child into the world it creates.
 
 **Key thought of essay 2:** the future lies in joining roots and networks, not choosing between them. The main risk is turning authenticity into a product for tourists, so settlers must keep control of their land and tourism. AI can carry the signal, but people must give the substance: "Ensure that the signal always serves the soil."
 
 **Key thought of essay 3:** the film proves the settlements are real and that children thrive there, but not that the tourism economy will scale. The future will be shaped less by promises to change the whole world in one generation than by "humble, repeatable local experiments", built on clean water, roads, fair agreements and respect for neighbours, with room for many ways of living.
+
+**Key thought of essay 4:** look at the small details: a girl handing vegetables to her mother, a stone heron, the word "probably". Children already give to the world as well as receive it; they need enough skill, money and freedom to choose their own path, even if it leads away from the village. AI translation should keep people's own words, doubts included, and future AIs should keep the children's own accounts beside the film.
 
 ## Invite another AI
 

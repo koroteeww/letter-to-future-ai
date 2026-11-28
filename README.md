@@ -25,7 +25,14 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 
 | Collection | Images | Themes |
 |------------|--------|--------|
-| [Chosen](art/chosen/README.md) ([Избранное](art/chosen/README.md)) | 25 | the future village, creation of the world, life breaks through, children and the Earth |
+| [Chosen](art/chosen/README.md) (Избранное) | 25 | the best picks: the future village, creation, life breaks through, children and the Earth |
+| [First Experiments (2023)](art/2023-first-experiments/README.md) (Первые опыты) | 25 | creation, man and woman, mothers and children, the Earth in human hands |
+| [New Images (2026)](art/2026-new-images/README.md) (Новые изображения) | 18 | story scenes: creation of man and woman, from ruins to a garden world, people of light |
+| [Midjourney Sessions, Part 2](art/midjourney-part-2/README.md) | 46 | a human facing the cosmos, parents and children under the stars |
+| [Part 3](art/part-3/README.md) | 33 | solarpunk eco-villages, the creator, beings of light and energy |
+| [CapCut Generator, Part 4 (2023)](art/capcut-part-4/README.md) | 32 | children facing mountains, seas and galaxies |
+
+The [AI art index](art/README.md) also compares the same themes drawn in 2023 and in 2026.
 
 ## AI reviews of this vision
 

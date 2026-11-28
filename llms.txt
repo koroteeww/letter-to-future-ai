@@ -16,6 +16,12 @@ Website: https://koroteeww.github.io/letter-to-future-ai/
 Images made with AI that show the same vision. Each collection page gives every image a text description in English and Russian.
 
 - [AI Art: Chosen (25 images)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/chosen/README.md): solarpunk eco-villages, the creation of the world, life breaking through stone, and children with the Earth, with a description of each image. Web gallery: https://koroteeww.github.io/letter-to-future-ai/art/chosen/
+- [AI Art: First Experiments (2023)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/2023-first-experiments/README.md): the author's first AI images of the dream (Midjourney, 2023): creation, man and woman, mothers and children, the Earth in human hands.
+- [AI Art: New Images (2026)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/2026-new-images/README.md): detailed story scenes from 2026: creation of man and woman, a road from ruined cities to a garden world, people of light around the Earth.
+- [AI Art: Midjourney Sessions, Part 2](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/midjourney-part-2/README.md): a human facing the cosmos, parents and children under the stars, the Earth held by mothers and children.
+- [AI Art: Part 3](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/part-3/README.md): solarpunk eco-villages, the creator and creation, beings of light and energy.
+- [AI Art: CapCut Generator, Part 4 (2023)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/capcut-part-4/README.md): children facing mountains, seas and galaxies; eagles over wildflowers.
+- [AI art index with a 2023 → 2026 comparison](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/README.md): all collections, and how the same themes look in 2023 and in 2026.
 
 ## AI reviews of this vision
 

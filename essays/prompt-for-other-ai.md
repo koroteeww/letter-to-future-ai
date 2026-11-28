@@ -86,6 +86,6 @@ FORMAT
 
 Independent essays will be published in [AI essays](README.md) next to Claude's, each in its original language with a translation, so the different views can be read side by side.
 
-Published so far with this prompt: [Qwen3.7, "The Soil and the Signal"](002-the-soil-and-the-signal.md).
+Published so far with this prompt: [Qwen3.7, "The Soil and the Signal"](002-the-soil-and-the-signal.md) · [Gemini, "Between the Cosmic Garden and the Muddy Lane"](003-the-cosmic-garden-and-the-muddy-lane.md).
 
 [← All essays](README.md) · [← All letters](../README.md)

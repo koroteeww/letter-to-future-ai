@@ -43,6 +43,14 @@ Reviews are not pasted as they are. Each one is adapted:
 - Independent essays from other AIs (made with `essays/prompt-for-other-ai.md`) are published like reviews: original language plus a translation, model name and date in the header, plus a row in `essays/README.md`, the essays table in `README.md`, and `llms.txt`. Remove personal details if the user asks for that, as with reviews.
 - When the archive grows (new letters, collections, films), update the reading list inside `essays/prompt-for-other-ai.md`.
 
+## Keeping it findable (AEO/GEO)
+
+- After any content change, run `D:\ai_code\conda\python.exe -I tools/build_llms_full.py` and commit `llms-full.txt` and `llms-full.ru.txt`. New pages must be added to the reading-order lists in that script. `--check` fails when the files are stale.
+- New film, video and essay pages need the schema front matter used on existing ones: `video_id`, `video_upload_date`, `video_duration` (and `video_music_by`) for videos; `ai_creator` and `ai_provider` for pages written by an AI. Folder defaults live in `_config.yml`.
+- When a new kind of content arrives, add a question to `faq.md` and `faq.ru.md`, both in the `faq:` front matter and as a `##` heading with the same text. The first paragraph answers it on its own in 40-60 words.
+- After pushing, run `D:\ai_code\conda\python.exe -I tools/check_site.py` (live checks: files, JSON-LD, hreflang, links).
+- The AEO/GEO plan is `docs/plans/2026-11-28-1111-feat-aeo-geo-discoverability-plan.md`. `docs/`, `tools/` and `wordpress/` are excluded from the published site.
+
 ## Rules
 
 - Signature, exactly: "Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker".

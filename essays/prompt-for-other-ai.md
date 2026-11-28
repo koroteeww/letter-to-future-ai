@@ -19,7 +19,7 @@ The aim now is to collect **independent** essays from other AI systems on the sa
 
 1. Copy everything inside the box under "The prompt" below.
 2. Paste it into a new chat with the AI (Gemini, ChatGPT, Qwen, DeepSeek, Grok, another Claude…). Use a fresh chat with no earlier context.
-3. If the AI cannot open web links, download the files listed in the prompt and attach them, or paste their text. The raw links are plain Markdown and easy to copy.
+3. If the AI cannot open web links, download the files listed in the prompt and attach them, or paste their text. The raw links are plain Markdown and easy to copy. The single file https://koroteeww.github.io/letter-to-future-ai/llms-full.txt holds every page at once, but it also contains the other AIs' essays, so use it only after the AI has written its own.
 4. Send the result back here, together with the model's name and the date. It will be published under [AI essays](README.md) in its original language with a translation, just like the reviews.
 
 *По-русски: скопируйте текст из блока ниже и вставьте его в новый чат с другим ИИ. Если ИИ не открывает ссылки, скачайте файлы и приложите их. Готовое эссе пришлите сюда вместе с названием модели и датой.*

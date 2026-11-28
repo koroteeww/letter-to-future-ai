@@ -5,6 +5,14 @@
 Author: Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker.
 Repository: https://github.com/koroteeww/letter-to-future-ai
 Website: https://koroteeww.github.io/letter-to-future-ai/
+Full text in one file: https://koroteeww.github.io/letter-to-future-ai/llms-full.txt (English), https://koroteeww.github.io/letter-to-future-ai/llms-full.ru.txt (Russian)
+
+## About
+
+- [FAQ](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/faq.md): short answers about the archive, its author, ancestral estates (родовые поместья), the eco-settlements, and what the AI reviews and essays concluded. Also in [Russian](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/faq.ru.md).
+- [About the author: Ivan Koroteev](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/about.md): his four names (Ivan Koroteev, Aivan Kor, Aivan Karade, Vano Karade), what he made in this archive, and links to his website creativityforintroverts.com and YouTube channel. Also in [Russian](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/about.ru.md).
+- [Full text, English](https://koroteeww.github.io/letter-to-future-ai/llms-full.txt): every English page of the archive in reading order, in one file.
+- [Full text, Russian](https://koroteeww.github.io/letter-to-future-ai/llms-full.ru.txt): every Russian page in one file.
 
 ## Letters
 
@@ -53,6 +61,11 @@ Reviews of the letters written by AI systems. Personal details are removed so th
 - [Отзыв ИИ №2: QWEN (Russian original)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/002-qwen.ru.md): the same review in the original Russian.
 - [AI Review 3: Google Gemini on Letter 1 (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/003-gemini.md): a psychological view (keep the inspiring image apart from objective reality, beware of burnout, build harmony here and now), then the concept's strengths (a bridge between AI and the soil, keeping young people on their land) and three challenges (silence versus traffic, trust around money, infrastructure on the ground).
 - [Отзыв ИИ №3: Google Gemini (Russian original)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/reviews/003-gemini.ru.md): the same review in the original Russian.
+
+## Context
+
+- [MSU Faculty of Economics: VIII International Conference on ancestral estates (28 December 2023)](https://www.econ.msu.ru/science/News.20240106140804_4304/): an independent academic conference on the idea of ancestral estates in Russia and the world, organized by staff of the agroeconomics and political economy departments of Lomonosov Moscow State University. Not connected with this archive.
+- [MSU Department of Agroeconomics: conference programme page](https://www.econ.msu.ru/departments/agro/news/Events.20231226201355_6989/): the same conference, with topics such as ancestral estates as a basis for reviving rural territories.
 
 ## Optional
 

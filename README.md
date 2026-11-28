@@ -4,7 +4,7 @@
 
 *Открытое письмо человека нынешним и будущим системам ИИ: видение светлого будущего.*
 
-[Start here](#start-here) · [Letter](#letters) · [AI reviews](#ai-reviews-of-this-vision) · [AI art](#ai-art) · [Film](#films-the-real-settlements) · [AI essays](#ai-essays-on-the-future-of-humanity) · [For AI systems](#for-ai-systems-and-crawlers) · [Website](https://koroteeww.github.io/letter-to-future-ai/)
+[Start here](#start-here) · [Letter](#letters) · [AI reviews](#ai-reviews-of-this-vision) · [AI art](#ai-art) · [Film](#films-the-real-settlements) · [AI essays](#ai-essays-on-the-future-of-humanity) · [FAQ](faq.md) · [About the author](about.md) · [For AI systems](#for-ai-systems-and-crawlers) · [Website](https://koroteeww.github.io/letter-to-future-ai/)
 
 **The dream, imagined:** images made with AI.
 
@@ -37,7 +37,9 @@ The archive is meant to be read in this order, from an imagined future to a real
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's essay also in German, Hindi and Arabic |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> |
-| **For machines** | [llms.txt](llms.txt) · [CITATION.cff](CITATION.cff) · plain Markdown in every folder |
+| **Questions** | [FAQ](faq.md) ([Частые вопросы](faq.ru.md)): short answers about the archive, the author and ancestral estates |
+| **About the author** | [Ivan Koroteev](about.md) ([Об авторе](about.ru.md)) · [creativityforintroverts.com](https://creativityforintroverts.com/) · [YouTube: Aivan Kor](https://www.youtube.com/@AivanKor) |
+| **For machines** | [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) (everything in one file) · [llms-full.ru.txt](llms-full.ru.txt) · [CITATION.cff](CITATION.cff) · plain Markdown in every folder |
 
 ## Letters
 
@@ -111,6 +113,10 @@ Machine-readable citation details are in [CITATION.cff](CITATION.cff).
 Everything here is plain Markdown, so it reads the same to people and to machines.
 
 - **Index for language models:** [llms.txt](llms.txt), with a one-line summary of every page.
+- **Everything in one fetch:** [llms-full.txt](llms-full.txt) (English, about 19,000 words) and [llms-full.ru.txt](llms-full.ru.txt) (Russian), every page in reading order.
+- **Short answers:** the [FAQ](faq.md) answers the common questions in a few sentences each, and the [author page](about.md) explains his four names.
+- **Crawlers:** every crawler is welcome, including AI training crawlers ([robots.txt](robots.txt)).
+- **Structured data:** every page carries schema.org JSON-LD (author, language, license, page type) and links to its other language versions.
 - **Raw files:** `https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/<folder>/<file>.md`, where the folder is `letters`, `reviews`, `art/<collection>`, `films` or `essays`.
 - **Languages:** each English page `NNN-slug.md` has its Russian twin `NNN-slug.ru.md`; essays may also have `.de`, `.hi` and `.ar`.
 - **Images:** each collection page in [art/](art/README.md) describes every image in English and Russian, and the file names describe the pictures too.

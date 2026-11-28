@@ -11,6 +11,13 @@ Website: https://koroteeww.github.io/letter-to-future-ai/
 - [Letter 1: The Dream](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.md): Russia's ancestral-estate eco-settlements and their "Space of Love", teenage TikTok teams and AI translation bringing them to the world, and a scene from the future in which this vision has come true.
 - [Письмо 1: Мечта (Russian original of Letter 1)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.ru.md): the same letter in the original Russian.
 
+## Films
+
+Documentaries about eco-settlements that already exist. Each page has a scene-by-scene description, what the people in the film say, and an AI review.
+
+- [Film: My Blooming Homeland. Ancestral Estates of Russia (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/films/001-my-blooming-homeland.md): a 4-minute documentary visiting seven ancestral-estate settlements (Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe), with a review by Claude and sources on Ivan Koroteev's support for the 2025 filming. Video: https://www.youtube.com/watch?v=toNet29Qr0E
+- [Фильм «Моя цветущая Родина» (Russian)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/films/001-my-blooming-homeland.ru.md): the same page in Russian.
+
 ## AI art
 
 Images made with AI that show the same vision. Each collection page gives every image a text description in English and Russian.

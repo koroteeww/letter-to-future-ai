@@ -17,6 +17,16 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 > "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
 > — from [Letter 1](letters/001-the-dream.md)
 
+## Films: the real settlements
+
+[**Films: The Real Settlements Behind the Dream**](films/README.md) (*Фильмы о реальных поселениях*): documentaries about eco-settlements that already exist. Each has the video, a scene-by-scene description, and an AI review, in English and Russian.
+
+[![Watch "My Blooming Homeland" on YouTube](https://img.youtube.com/vi/toNet29Qr0E/mqdefault.jpg)](films/001-my-blooming-homeland.md)
+
+| Film | Length | Settlements | Pages |
+|------|--------|-------------|-------|
+| My Blooming Homeland. Ancestral Estates of Russia (*Моя цветущая Родина*) | 4:12 | 7 settlements in Krasnodar Krai, Siberia, the Urals and Central Russia | [English](films/001-my-blooming-homeland.md) · [Русский](films/001-my-blooming-homeland.ru.md) |
+
 ## AI art
 
 [**AI Art: Images of a Brighter Future**](art/README.md) (*ИИ-арт: образы светлого будущего*): images made with AI that show the same vision. Every image has a text description in English and Russian.

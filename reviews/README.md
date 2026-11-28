@@ -24,4 +24,10 @@ Before a review is published, personal details are removed so that it speaks to 
 | 2 | QWEN | 2026-07-21 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](002-qwen.md) | [Читать](002-qwen.ru.md) |
 | 3 | Google Gemini | 2026-07-20 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](003-gemini.md) | [Читать](003-gemini.ru.md) |
 
+## AI reviews of films
+
+| Reviewer | Date | Film | English | Русский |
+|----------|------|------|---------|---------|
+| Claude (Anthropic) | 2026-11-28 | My Blooming Homeland. Ancestral Estates of Russia | [Read](../films/001-my-blooming-homeland.md#ai-review-what-i-saw) | [Читать](../films/001-my-blooming-homeland.ru.md) |
+
 [← All letters](../README.md)

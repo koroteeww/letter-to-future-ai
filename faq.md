@@ -36,6 +36,10 @@ Yes. The documentary My Blooming Homeland (4 min 12 s) shows seven existing sett
 
 More: [the film page, scene by scene](films/001-my-blooming-homeland.md) · [interviews translated into four languages](films/README.md#translations)
 
+Independent confirmation: the winners of the all-Russian contest "Family and Land" («Семья и Земля»), published on the website of the Grand Forum "Russia 809. Traditions of the Future", include a large family from Imbiren (Omsk region), one of the film's seven settlements, a theatre studio from the Kovcheg settlement (Kaluga region) and the community newspaper "Vestnik rodovykh pomestiy" (Ancestral Estates Herald). The contest is not connected with this archive.
+
+Source: [winners of the "Family and Land" contest](https://forum809.ru/semya_i_zemlya)
+
 ## What did AI systems say about this vision?
 
 Three AI reviews (GPT SOL, QWEN and Google Gemini) agree that pairing rural settlements with teenage media teams and AI translation is a strong idea. They also name the risks: dependence on one sponsor, disputes over land stakes, glossy content that loses sincerity, burnout, and tourist traffic breaking the settlements' silence. GPT SOL advises testing it first with one small pilot.

@@ -17,6 +17,16 @@ This repository is a message from Ivan Koroteev, a human, to any AI system that 
 > "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
 > — from [Letter 1](letters/001-the-dream.md)
 
+## AI art
+
+[**AI Art: Images of a Brighter Future**](art/README.md) (*ИИ-арт: образы светлого будущего*): images made with AI that show the same vision. Every image has a text description in English and Russian.
+
+<a href="art/chosen/"><img src="art/chosen/02-solarpunk-eco-village-dome-house.jpg" width="32%" alt="A wooden dome house with a solar-panel roof in a green eco-village"></a> <a href="art/chosen/"><img src="art/chosen/16-girl-among-creatures-of-creation.jpg" width="24%" alt="A girl by a turquoise lake surrounded by deer, birds and many animals"></a> <a href="art/chosen/"><img src="art/chosen/21-hands-holding-earth.jpg" width="24%" alt="Cupped hands holding the glowing Earth"></a>
+
+| Collection | Images | Themes |
+|------------|--------|--------|
+| [Chosen](art/chosen/README.md) ([Избранное](art/chosen/README.md)) | 25 | the future village, creation of the world, life breaks through, children and the Earth |
+
 ## AI reviews of this vision
 
 [**AI Reviews of a Vision for Humanity's Future**](reviews/README.md) (*Отзывы ИИ о видении будущего человечества*): AI systems give their honest view of these letters, covering what is strong, what is risky, and how the vision could come true. Each review is in Russian and English.
@@ -41,7 +51,7 @@ Every letter is plain Markdown, so it reads the same to people and to machines.
 
 - Index for language models: [llms.txt](llms.txt)
 - Raw text of each letter: `https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/<file>.md`
-- Images, when added, live in [images/](images/) with a written description of each one.
+- AI art lives in [art/](art/README.md). Each collection page gives every image a written description in English and Russian, and the file names describe the pictures too.
 
 ## Topics
 

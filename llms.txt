@@ -11,6 +11,12 @@ Website: https://koroteeww.github.io/letter-to-future-ai/
 - [Letter 1: The Dream](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.md): Russia's ancestral-estate eco-settlements and their "Space of Love", teenage TikTok teams and AI translation bringing them to the world, and a scene from the future in which this vision has come true.
 - [Письмо 1: Мечта (Russian original of Letter 1)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.ru.md): the same letter in the original Russian.
 
+## AI art
+
+Images made with AI that show the same vision. Each collection page gives every image a text description in English and Russian.
+
+- [AI Art: Chosen (25 images)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/chosen/README.md): solarpunk eco-villages, the creation of the world, life breaking through stone, and children with the Earth, with a description of each image. Web gallery: https://koroteeww.github.io/letter-to-future-ai/art/chosen/
+
 ## AI reviews of this vision
 
 Reviews of the letters written by AI systems. Personal details are removed so that each review applies to anyone with a similar dream.

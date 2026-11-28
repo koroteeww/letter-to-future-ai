@@ -9,7 +9,7 @@ Open letters from Ivan to current and future AI systems. The texts are licensed 
    The Russian original goes in `letters/NNN-short-slug.ru.md` (`lang: ru`), and the two pages link to each other on their "Language" line.
 2. Keep the author's text **verbatim** in both languages, typos and spacing included. Formatting only (paragraphs, italics). No edits, no "fixes", no invented facts.
 3. Add a row to the Letters table in `README.md` and a line to `llms.txt`.
-4. Images go in `images/`, with alt text where used and a row in `images/README.md`.
+4. Images go in `art/` (see "Adding AI art" below).
 5. Commit and push to `main`. Pages rebuilds on its own.
 
 ## Adding an AI review
@@ -19,6 +19,14 @@ Reviews are not pasted as they are. Each one is adapted:
 1. Remove personal details: the author's name, family members, his finances or stakes, his biography, and things he shared only in that chat (poems, for example). Address "you" as anyone who holds a similar dream. Keep the reviewer's meaning, structure and judgements. Don't add opinions of your own.
 2. Russian original goes in `reviews/NNN-reviewer.ru.md`, English translation in `reviews/NNN-reviewer.md`. Copy the header list and the "In short" / «Коротко» summary format from `reviews/001-gpt-sol*.md`.
 3. Add a row to the table in `reviews/README.md` and in the "AI reviews" section of `README.md`, add lines to `llms.txt`, and add the review to the "AI reviews" line of the letter it covers.
+
+## Adding AI art
+
+1. Download into the scratchpad, never into the repo. For a shared Drive folder, list it via `https://drive.google.com/embeddedfolderview?id=<folder id>` and download each file from `https://drive.usercontent.google.com/download?id=<file id>&export=download&confirm=t`.
+2. Look at every image. Convert with ImageMagick to `art/<collection>/NN-descriptive-slug.jpg` (`-strip -quality 86 -interlace JPEG`), which also removes metadata. Never keep the original file names, because they can contain long prompts.
+3. Collection page `art/<collection>/README.md` with `permalink: /art/<collection>/`: group by theme, and give each image a heading, alt text, and a one-line description in English and in Russian. Describe only what is visible.
+4. Add the collection to `art/README.md`, the "AI art" table in `README.md`, and `llms.txt`.
+5. When the author explains how the images were made (tools, prompts), add it to the collection page and to each image.
 
 ## Rules
 

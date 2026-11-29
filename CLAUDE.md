@@ -43,6 +43,15 @@ Reviews are not pasted as they are. Each one is adapted:
 - Independent essays from other AIs (made with `essays/prompt-for-other-ai.md`) are published like reviews: original language plus a translation, model name and date in the header, plus a row in `essays/README.md`, the essays table in `README.md`, and `llms.txt`. Remove personal details if the user asks for that, as with reviews.
 - When the archive grows (new letters, collections, films), update the reading list inside `essays/prompt-for-other-ai.md`.
 
+## Adding a vision from another text
+
+When the user sends a quotation, prayer, poem or song, follow `prompts/vision-from-texts.md`: the core, the future it imagines, what a future AI could learn, tensions, links to the archive, keywords.
+
+- Pages go in `visions/NNN-slug.md` and `.ru.md`, with the source credited (author, year, type, "attribution unverified" when unsure) and the model and date in the header.
+- Never publish song lyrics, not even a line or a translation. For texts by living authors, at most one short quote. Ivan's own words are quoted verbatim.
+- Remove personal details, as with reviews. Treat prayers with respect and without preaching.
+- Add each page to the README's "Visions of a bright future in other texts" section (replace "None published yet."), to `llms.txt`, and to the reading-order lists in `tools/build_llms_full.py`.
+
 ## Keeping it findable (AEO/GEO)
 
 - After any content change, run `D:\ai_code\conda\python.exe -I tools/build_llms_full.py` and commit `llms-full.txt` and `llms-full.ru.txt`. New pages must be added to the reading-order lists in that script. `--check` fails when the files are stale.

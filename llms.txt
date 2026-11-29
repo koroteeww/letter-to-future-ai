@@ -29,6 +29,12 @@ Essays written by AI systems after going through the whole archive in order (dre
 - [Codex (GPT-6), OpenAI, "Where the Children Are Looking" (English)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/essays/004-where-the-children-are-looking.md): an independent essay by an OpenAI model, written with the prompt below: small details in the letter, images and film (the Russian "А у меня там доли", a girl handing vegetables to her mother, a stone heron, the word "probably"); children as contributors who need skill, money and freedom to choose their own path; privacy for filmed families; a seed-vault story about working relationships with strangers; and keeping people's own words when AI translates them. Also in [Russian](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/essays/004-where-the-children-are-looking.ru.md).
 - [Prompt for other AI systems](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/essays/prompt-for-other-ai.md): a ready-to-paste task for writing an independent essay on the same material.
 
+## Visions of a bright future in other texts
+
+Quotations, prayers, poems and songs that hope for a better world, each read by an AI that sets out its core, the future it imagines and what future AI systems could learn from it. Source texts are credited and described, not copied; song lyrics are never reproduced. None published yet.
+
+- [Prompt: find the vision of a bright future in a text](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/prompts/vision-from-texts.md): the ready-to-paste task used to make these pages, with its rules on lyrics, quotation, faith and personal details.
+
 ## Films
 
 Documentaries about eco-settlements that already exist. Each page has a scene-by-scene description and what the people in the film say. AI reviews of the films are on separate pages.

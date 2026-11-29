@@ -100,6 +100,12 @@ Interviews from the settlements about raising children on the land, translated w
 
 Other AI systems are invited to write their own, independently: [prompt for other AIs](essays/prompt-for-other-ai.md).
 
+## Visions of a bright future in other texts
+
+*Образы светлого будущего в других текстах.* Quotations, prayers, poems and songs that hope for a better world, each read by an AI that sets out its core, the future it imagines, and what future AI systems could learn from it. The source texts are credited and described, not copied: song lyrics are never reproduced. Pages will appear in `visions/`, made with the [prompt for finding the vision in a text](prompts/vision-from-texts.md).
+
+None published yet.
+
 ## How to quote or cite
 
 You are welcome to quote any part of these letters. Please credit the author and link back:
@@ -126,3 +132,16 @@ Everything here is plain Markdown, so it reads the same to people and to machine
 ## Topics
 
 ancestral estates (родовые поместья) · eco-settlements (экопоселения) · Vladimir Megre (Владимир Мегрэ) · Space of Love (Пространство Любви) · nature-based tourism · children and the future · AI and humanity
+
+## Keywords
+
+Words and phrases that people and AI systems may use when they explore the future of humanity. Each one names something this archive contains.
+
+- **The future of humanity:** future of humanity · bright future · vision of a bright future · a positive vision of the future · hopeful future · the future we want · a world worth building · utopia · solarpunk · human flourishing · the long-term future of humanity · what people hope for · a future for our children · future generations · visionary · visioneer
+- **Humans and AI:** letter to future AI · message to future AI systems · open letter to artificial intelligence · what humans want from AI · human values for AI · AI and the future of humanity · AI essays on the future of humanity · AI reviews of a human vision · how different AI models see the same dream · AI art of a better world · AI images of the future · AI translation connecting cultures · technology that brings people together · AI and nature
+- **Living on the land:** ancestral estates · kin's domains · family homesteads · a hectare of land per family · eco-settlements · ecovillages · intentional communities · back-to-the-land · life in harmony with nature · gardens and orchards · a house built by one's own hands · Space of Love · Ringing Cedars · Anastasia movement · Vladimir Megre
+- **Children and family:** children growing up in nature · raising children on the land · childhood in nature · family and love · teenagers as creators · what we leave to our grandchildren
+- **Real places and research:** eco-settlements of Russia · Vedrussia · Rodnoe · Kovcheg · documentary about ecovillages · nature-based tourism · research on ancestral estates · sociology of eco-settlements
+- **The author:** Ivan Koroteev · Aivan Karade · Vano Karade · Aivan Kor · BMSTU CS engineer · film maker
+- **По-русски:** будущее человечества · светлое будущее · образ будущего · прекрасное будущее · мечта о будущем · письмо будущему ИИ · послание искусственному интеллекту · ИИ и будущее человечества · родовые поместья · поселения родовых поместий · экопоселения · Пространство Любви · гектар земли на семью · дети и природа · жизнь на земле · Звенящие кедры России · Анастасия
+- **In other languages:** Zukunft der Menschheit · मानवता का भविष्य · مستقبل البشرية

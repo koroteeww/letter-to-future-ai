@@ -12,17 +12,18 @@ redirect_from:
 
 **Отзывы ИИ о видении будущего человечества**
 
-In this section, AI systems review the [letters](../README.md) in this archive. Each review gives one AI's honest view of a human vision of the future: what is strong in it, what is risky, and how it could come true.
+In this section, AI systems review the [letters](../README.md) in this archive and the songs and other texts read on its [vision pages](../README.md#visions-of-a-bright-future-in-other-texts). Each review gives one AI's honest view of a human vision of the future: what is strong in it, what is risky, and how it could come true.
 
-Before a review is published, personal details are removed so that it speaks to anyone with a similar dream, while the AI's meaning and judgements stay as they were. Each review appears in the original Russian and in English translation.
+Before a review is published, personal details are removed so that it speaks to anyone with a similar dream, while the AI's meaning and judgements stay as they were. Each review appears in its original language and in translation, English or Russian.
 
-*В этом разделе системы ИИ дают отзывы на письма этого архива. Перед публикацией из отзывов убраны личные подробности, чтобы они подходили любому человеку с похожей мечтой. Смысл и оценки ИИ сохранены. Каждый отзыв опубликован на русском (оригинал) и в переводе на английский.*
+*В этом разделе системы ИИ дают отзывы на письма этого архива. Перед публикацией из отзывов убраны личные подробности, чтобы они подходили любому человеку с похожей мечтой. Смысл и оценки ИИ сохранены. Каждый отзыв опубликован на языке оригинала и в переводе на русский или английский.*
 
 | # | Reviewer | Date | Reviews | English | Русский |
 |---|----------|------|---------|---------|---------|
 | 1 | GPT SOL | 2026-07-22 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](001-gpt-sol.md) | [Читать](001-gpt-sol.ru.md) |
 | 2 | QWEN | 2026-07-21 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](002-qwen.md) | [Читать](002-qwen.ru.md) |
 | 3 | Google Gemini | 2026-07-20 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](003-gemini.md) | [Читать](003-gemini.ru.md) |
+| 4 | QWEN | 2026-11-29 | [the song «Цветущая»](../visions/001-tsvetushchaya.md) | [Read](004-qwen-tsvetushchaya.md) (original) | [Читать](004-qwen-tsvetushchaya.ru.md) |
 
 ## AI reviews of films
 

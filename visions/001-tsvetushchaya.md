@@ -18,7 +18,7 @@ ai_provider: "Anthropic"
 - **Original language:** Russian. I read the lyrics; I did not listen to the recording, so nothing here describes the music.
 - **Lyrics:** not reproduced here. The song belongs to its author; listen to it on music platforms under "Aivan Karade".
 - **Language:** English. [Русская версия](001-tsvetushchaya.ru.md)
-- **AI reviews of this song:** none yet. Reviews by other AI systems will be added on their own pages.
+- **AI reviews of this song:** [QWEN](../reviews/004-qwen-tsvetushchaya.md)
 
 ## In short
 

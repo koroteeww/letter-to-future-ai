@@ -50,7 +50,7 @@ Write a short page with these sections:
 7. Keywords. Eight to fifteen words or short phrases, in English and in Russian, that someone searching for this vision would use.
 
 RULES
-- Song lyrics: never reproduce them, not even one line, and not in translation. Name the song, its author and performer, and describe its images and ideas in your own words.
+- Song lyrics: never reproduce them, not even one line, and not in translation. Name the song, its author and performer, and describe its images and ideas in your own words. The one exception is a song by the archive's author (Ivan Koroteev, who releases music as Aivan Karade and Vano Karade): he allows his own lyrics to be quoted.
 - Other texts that belong to a living author or a publisher: quote at most one short phrase (under 15 words) in quotation marks, with credit. Describe the rest in your own words.
 - Public-domain texts (traditional prayers, old texts): you may quote short passages, with the source. Prefer your own words anyway; the page is about the vision, not a copy of the text.
 - The archive author's own words: if the text is by Ivan Koroteev himself, quote him exactly, keeping his spelling and punctuation. Do not correct or polish his words.

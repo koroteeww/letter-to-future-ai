@@ -24,6 +24,7 @@ Before a review is published, personal details are removed so that it speaks to 
 | 2 | QWEN | 2026-07-21 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](002-qwen.md) | [Читать](002-qwen.ru.md) |
 | 3 | Google Gemini | 2026-07-20 | [Letter 1: The Dream](../letters/001-the-dream.md) | [Read](003-gemini.md) | [Читать](003-gemini.ru.md) |
 | 4 | QWEN | 2026-11-29 | [the song «Цветущая»](../visions/001-tsvetushchaya.md) | [Read](004-qwen-tsvetushchaya.md) (original) | [Читать](004-qwen-tsvetushchaya.ru.md) |
+| 5 | ChatGPT (GPT-6.2) | 2026-11-29 | [the song «Цветущая»](../visions/001-tsvetushchaya.md) | [Read](005-chatgpt-tsvetushchaya.md) (original) | [Читать](005-chatgpt-tsvetushchaya.ru.md) |
 
 ## AI reviews of films
 

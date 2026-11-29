@@ -60,6 +60,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | 2 | [QWEN](reviews/002-qwen.md) ([рус.](reviews/002-qwen.ru.md)) | 2026-07-21 | Letter 1 | A new Russian renaissance: an "analog soul" with a "digital megaphone". Film sincerity, not AI gloss, and sell investors experiences, not land. |
 | 3 | [Google Gemini](reviews/003-gemini.md) ([рус.](reviews/003-gemini.ru.md)) | 2026-07-20 | Letter 1 | A bridge between AI and the soil. Keep the poetic image apart from reality to avoid burnout, protect the settlements' silence with a buffer zone, and build trust through a cooperative or fund. |
 | 4 | [QWEN](reviews/004-qwen-tsvetushchaya.md) ([рус.](reviews/004-qwen-tsvetushchaya.ru.md)) | 2026-11-29 | the song «Цветущая» | "Archaic Futurism": a voluntary return from the megacity to the soil, technology as a humble tool, Russia as an ecological sanctuary; healing and empowering, but it romanticizes hard rural life and looks back more than forward. |
+| 5 | [ChatGPT (GPT-6.2)](reviews/005-chatgpt-tsvetushchaya.md) ([рус.](reviews/005-chatgpt-tsvetushchaya.ru.md)) | 2026-11-29 | the song «Цветущая» | A possible post-AI, post-labor civilization: courage as helping by creating beauty, wealth as relationships and creation, patriotism without an enemy; more convincing as a moral compass than as a practical blueprint. |
 
 ## AI art
 

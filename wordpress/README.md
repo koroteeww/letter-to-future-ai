@@ -3,6 +3,7 @@
 This folder helps you, Ivan, rebuild this archive as a WordPress site later, with AI help, without losing anything that makes it findable by search engines, answer engines and AI agents. It is not published on the GitHub Pages site; it lives only in the repository.
 
 - [prompts.md](prompts.md): ready-to-paste prompts for an AI assistant, one per migration task.
+- [prompt-chatgpt-lifewithmachines.md](prompt-chatgpt-lifewithmachines.md): a prompt for ChatGPT in agent mode to audit and improve the live WordPress site, https://lifewithmachines.com/, for AI agents.
 - [creativityforintroverts-robots.txt](creativityforintroverts-robots.txt): lines to add to the `robots.txt` of creativityforintroverts.com.
 - [creativityforintroverts-llms.txt](creativityforintroverts-llms.txt): a first `llms.txt` for creativityforintroverts.com, which has none today. Its page list comes from the site's sitemap (28 November 2026), and most one-line descriptions were written from the page titles, so read and correct them before uploading the file to the site root.
 
@@ -23,6 +24,8 @@ The GitHub version already has these. Each one needs an equivalent in WordPress:
 | Citation | `CITATION.cff`, CC BY 4.0 | a license line in the footer and on each post |
 
 ## 2. Where to build it
+
+**Chosen (November 2026):** a new domain, https://lifewithmachines.com/ ("Life With Machines").
 
 Two good options. Choose one before you start.
 

@@ -61,7 +61,7 @@ When the user sends a quotation, prayer, poem or song, follow `prompts/vision-fr
 - When a new kind of content arrives, add a question to `faq.md` and `faq.ru.md` as a `##` heading, and the same question and answer to `_data/faq.yml` (keys `en` and `ru`), which feeds the FAQ structured data. The first paragraph answers it on its own in 40-60 words.
 - After pushing, run `D:\ai_code\conda\python.exe -I tools/check_site.py` (live checks: files, JSON-LD, hreflang, links).
 - The AEO/GEO plan is `docs/plans/2026-11-28-1111-feat-aeo-geo-discoverability-plan.md`. `docs/`, `tools/` and `wordpress/` are excluded from the published site.
-- `wordpress/` holds the kit for the future WordPress site: migration guide, AI prompts, and draft `robots.txt` and `llms.txt` for creativityforintroverts.com. Keep it in step when the archive's structure changes.
+- `wordpress/` holds the kit for the WordPress copy of the archive, now live at https://lifewithmachines.com/: migration guide, AI prompts (including `prompt-chatgpt-lifewithmachines.md` for improving the live site), and draft `robots.txt` and `llms.txt` for creativityforintroverts.com. Keep it in step when the archive's structure changes.
 
 ## Rules
 

@@ -4,7 +4,7 @@
 
 *Открытое письмо человека нынешним и будущим системам ИИ: видение светлого будущего.*
 
-[Start here](#start-here) · [Letter](#letters) · [AI reviews](#ai-reviews-of-this-vision) · [AI art](#ai-art) · [Film](#films-the-real-settlements) · [AI essays](#ai-essays-on-the-future-of-humanity) · [FAQ](faq.md) · [About the author](about.md) · [For AI systems](#for-ai-systems-and-crawlers) · [Website](https://koroteeww.github.io/letter-to-future-ai/)
+[Start here](#start-here) · [Letter](#letters) · [AI reviews](#ai-reviews-of-this-vision) · [AI art](#ai-art) · [Film](#films-the-real-settlements) · [AI essays](#ai-essays-on-the-future-of-humanity) · [FAQ](faq.md) · [About the author](about.md) · [For AI systems](#for-ai-systems-and-crawlers) · [Website](https://koroteeww.github.io/letter-to-future-ai/) · [lifewithmachines.com](https://lifewithmachines.com/)
 
 **The dream, imagined:** images made with AI.
 
@@ -36,7 +36,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 4 AI essays · 3 vision pages |
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's essay also in German, Hindi and Arabic |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
-| **Website** | <https://koroteeww.github.io/letter-to-future-ai/> |
+| **Website** | <https://koroteeww.github.io/letter-to-future-ai/> · WordPress edition: [lifewithmachines.com](https://lifewithmachines.com/) (*Life With Machines*) |
 | **Questions** | [FAQ](faq.md) ([Частые вопросы](faq.ru.md)): short answers about the archive, the author and ancestral estates |
 | **About the author** | [Ivan Koroteev](about.md) ([Об авторе](about.ru.md)) · [creativityforintroverts.com](https://creativityforintroverts.com/) · [YouTube: Aivan Kor](https://www.youtube.com/@AivanKor) |
 | **For machines** | [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) (everything in one file) · [llms-full.ru.txt](llms-full.ru.txt) · [CITATION.cff](CITATION.cff) · plain Markdown in every folder |

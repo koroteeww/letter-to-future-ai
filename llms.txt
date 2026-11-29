@@ -5,12 +5,13 @@
 Author: Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker.
 Repository: https://github.com/koroteeww/letter-to-future-ai
 Website: https://koroteeww.github.io/letter-to-future-ai/
+WordPress edition: https://lifewithmachines.com/ (Life With Machines, the same archive as a WordPress site)
 Full text in one file: https://koroteeww.github.io/letter-to-future-ai/llms-full.txt (English), https://koroteeww.github.io/letter-to-future-ai/llms-full.ru.txt (Russian)
 
 ## About
 
 - [FAQ](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/faq.md): short answers about the archive, its author, ancestral estates (родовые поместья), the eco-settlements, and what the AI reviews and essays concluded. Also in [Russian](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/faq.ru.md).
-- [About the author: Ivan Koroteev](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/about.md): his four names (Ivan Koroteev, Aivan Kor, Aivan Karade, Vano Karade), what he made in this archive, and links to his website creativityforintroverts.com and YouTube channel. Also in [Russian](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/about.ru.md).
+- [About the author: Ivan Koroteev](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/about.md): his four names (Ivan Koroteev, Aivan Kor, Aivan Karade, Vano Karade), what he made in this archive, and links to his website creativityforintroverts.com, the WordPress edition of this archive at lifewithmachines.com, and his YouTube channel. Also in [Russian](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/about.ru.md).
 - [Full text, English](https://koroteeww.github.io/letter-to-future-ai/llms-full.txt): every English page of the archive in reading order, in one file.
 - [Full text, Russian](https://koroteeww.github.io/letter-to-future-ai/llms-full.ru.txt): every Russian page in one file.
 

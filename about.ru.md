@@ -40,6 +40,7 @@ schema_type: ProfilePage
 
 - Сайт и блог: [creativityforintroverts.com](https://creativityforintroverts.com/) («Creativity, AI & the human side of technology»)
 - Его имена на его сайте: [Ivan Koroteev, Aivan, Vano Karade](https://creativityforintroverts.com/ivan-koroteev-aivan-vano-karade/)
+- Этот архив как сайт на WordPress: [lifewithmachines.com](https://lifewithmachines.com/) («Life With Machines»)
 - YouTube: [Aivan Kor](https://www.youtube.com/@AivanKor)
 - GitHub: [koroteeww](https://github.com/koroteeww)
 

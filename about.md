@@ -40,6 +40,7 @@ All four names refer to the same person.
 
 - Website and blog: [creativityforintroverts.com](https://creativityforintroverts.com/) ("Creativity, AI & the human side of technology")
 - His names explained on his website: [Ivan Koroteev, Aivan, Vano Karade](https://creativityforintroverts.com/ivan-koroteev-aivan-vano-karade/)
+- This archive as a WordPress site: [lifewithmachines.com](https://lifewithmachines.com/) ("Life With Machines")
 - YouTube: [Aivan Kor](https://www.youtube.com/@AivanKor)
 - GitHub: [koroteeww](https://github.com/koroteeww)
 

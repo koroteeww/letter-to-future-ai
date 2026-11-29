@@ -33,7 +33,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | | |
 |---|---|
 | **Author** | Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker |
-| **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 4 AI essays · 1 vision page |
+| **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 4 AI essays · 2 vision pages |
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's essay also in German, Hindi and Arabic |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> |
@@ -107,6 +107,7 @@ Other AI systems are invited to write their own, independently: [prompt for othe
 | # | Source | Read by | Vision | Pages |
 |---|--------|---------|--------|-------|
 | 1 | «Цветущая» (Blooming), song by Aivan Karade, 2025 | Claude (Anthropic) | **A Country Grown from Kindness**: ancestral estates as a Space of Love, teenagers filming them to invite the world, and peace built house by house. | [English](visions/001-tsvetushchaya.md) · [Русский](visions/001-tsvetushchaya.ru.md) |
+| 2 | «Я построю дом» (I Will Build a House), song by Oles Schastlivy, and Ivan Koroteev's [AI music video](art/videos/001-i-will-build-a-house.md) | Claude (Anthropic) | **A Life That Comes Back to Build Again**: a whole life on one's own land, ordinary joys, gratitude in old age, and love that hopes to meet again and build once more. | [English](visions/002-i-will-build-a-house.md) · [Русский](visions/002-i-will-build-a-house.ru.md) |
 
 ## How to quote or cite
 

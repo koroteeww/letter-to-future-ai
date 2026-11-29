@@ -15,9 +15,10 @@ video_music_by: "Oles Schastlivy"
 
 - **Language:** English. [Русская версия страницы](001-i-will-build-a-house.ru.md)
 - **Watch:** [YouTube](https://www.youtube.com/watch?v=j4op3vucHmg), on the channel *Aivan Kor \| Ai, People, Culture, Creativity*, published 9 August 2026
-- **Song:** «Я построю дом» (*I Will Build a House*), words and music by Олесь Счастливый (Oles Schastlivy)
+- **Song:** «Я построю дом» (*I Will Build a House*), words and music by Олесь Счастливый (Oles Schastlivy, also known as Олесь из Любоистока)
 - **Video:** made by Ivan Koroteev with AI, from an idea and a storyboard to generated motion and editing
-- **How it was made:** the tools and prompts will be added here.
+- **How it was made:** see [below](#how-it-was-made): the look, the characters and the steps, from the author's working file.
+- **The song's vision:** [A Life That Comes Back to Build Again](../../visions/002-i-will-build-a-house.md), what the song hopes for and what a future AI could learn from it.
 - **Lyrics:** they belong to the song's author and are not copied here. They are in the video's description on YouTube.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/j4op3vucHmg" title="Олесь Счастливый — Я построю дом | AI-клип" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -31,6 +32,19 @@ The video tells a whole human life in five and a half minutes. A man and a woman
 ## How it connects to this archive
 
 [Letter 1](../../letters/001-the-dream.md) imagines a future in which people have "embraced this vision, composing songs and poems". This video is one such song, put into pictures. Its subjects are the letter's subjects: a house on one's own land, a garden, love, children, and a life that continues in grandchildren. The [AI images](../README.md) in this archive are single moments of the dream. This video joins such moments into a story with a beginning and an end. The [film](../../films/001-my-blooming-homeland.md) shows the same kind of life as it really is today in existing settlements.
+
+## How it was made
+
+The author's working file for the video set the rules before any picture was made:
+
+- **Look:** realistic, cinematic photography with the feel of a vintage cinema lens, shallow depth of field and soft natural light at sunrise or sunset. Saturated greens, earthy browns and the white of lilac. The whole sequence should feel peaceful and full of radiant light.
+- **The man:** in his mid-30s at the start, with wavy brown hair, a full beard and a loose linen shirt, and a dark mole on his left cheek near the eye: the detail by which, in the song, the lovers will know each other in a new life.
+- **The woman:** in her mid-30s, with very long wavy light-brown hair in a flower wreath or a loose braid, an embroidered linen dress, green eyes and a deep, warm smile.
+- **The setting:** a thriving settlement of kin's domains, with rolling hills, gardens and paths between neighbouring plots, so that it feels communal rather than isolated.
+- **The children:** a son of 17 and a daughter of 18, healthy and capable, in linen clothes.
+- **The steps:** character sheets first, then 28 scene prompts in a 16:9 frame, then about 50 keyframe images with variants (for the feast, one version has modern wooden houses with solar panels). The keyframes were then animated and edited to the song.
+
+The tools used will be added here.
 
 ## Scene by scene
 

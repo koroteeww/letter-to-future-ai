@@ -44,8 +44,6 @@ The author's working file for the video set the rules before any picture was mad
 - **The children:** a son of 17 and a daughter of 18, healthy and capable, in linen clothes.
 - **The steps:** character sheets first, then 28 scene prompts in a 16:9 frame, then about 50 keyframe images with variants (for the feast, one version has modern wooden houses with solar panels). The keyframes were then animated and edited to the song.
 
-The tools used will be added here.
-
 ## Scene by scene
 
 | Time | What is on screen |

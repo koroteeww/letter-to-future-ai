@@ -35,6 +35,10 @@ defaults:
     values:
       schema_type: Article
   - scope:
+      path: "visions"
+    values:
+      schema_type: Article
+  - scope:
       path: "art"
     values:
       schema_type: ImageGallery

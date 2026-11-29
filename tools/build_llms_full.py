@@ -35,6 +35,7 @@ ENGLISH = [
     "essays/002-the-soil-and-the-signal.md",
     "essays/003-the-cosmic-garden-and-the-muddy-lane.md",
     "essays/004-where-the-children-are-looking.md",
+    "visions/001-tsvetushchaya.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -50,6 +51,7 @@ RUSSIAN = [
     "essays/002-the-soil-and-the-signal.ru.md",
     "essays/003-the-cosmic-garden-and-the-muddy-lane.ru.md",
     "essays/004-where-the-children-are-looking.ru.md",
+    "visions/001-tsvetushchaya.ru.md",
 ]
 
 HEADERS = {

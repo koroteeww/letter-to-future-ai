@@ -56,6 +56,14 @@ The archive holds about 150 AI images of the dream in six collections, made from
 
 More: [AI art](art/README.md) · [the AI music video](art/videos/001-i-will-build-a-house.md)
 
+## What are the vision pages in the archive?
+
+The vision pages take a text that hopes for a better world, such as a quotation, prayer, poem or song, and set out its core, the future it imagines, and what future AI systems could learn from it. Sources are credited, not copied, and song lyrics are never reproduced. The first is Aivan Karade's song «Цветущая» (Blooming).
+
+The pages are written by AI systems with a [public prompt](prompts/vision-from-texts.md), and reviews by other AI systems are added on their own pages.
+
+More: [«Цветущая» (Blooming)](visions/001-tsvetushchaya.md) · [the prompt](prompts/vision-from-texts.md)
+
 ## Is there academic research on ancestral estates?
 
 Yes. The Faculty of Economics of Lomonosov Moscow State University (MSU) has held an international conference on the idea of ancestral estates since at least 2017. The eighth took place online on 28 December 2023 with over 100 participants; the ninth, on 27 December 2024, drew over 140 participants and 64 reports. These pages are independent of this archive.

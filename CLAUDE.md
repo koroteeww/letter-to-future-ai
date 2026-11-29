@@ -50,7 +50,9 @@ When the user sends a quotation, prayer, poem or song, follow `prompts/vision-fr
 - Pages go in `visions/NNN-slug.md` and `.ru.md`, with the source credited (author, year, type, "attribution unverified" when unsure) and the model and date in the header.
 - Never publish song lyrics, not even a line or a translation. For texts by living authors, at most one short quote. Ivan's own words are quoted verbatim.
 - Remove personal details, as with reviews. Treat prayers with respect and without preaching.
-- Add each page to the README's "Visions of a bright future in other texts" section (replace "None published yet."), to `llms.txt`, and to the reading-order lists in `tools/build_llms_full.py`.
+- Add each page to the README's "Visions of a bright future in other texts" table, to `llms.txt`, and to the reading-order lists in `tools/build_llms_full.py`.
+- Each source text can also get AI reviews (ChatGPT, Qwen, Gemini and others), sent later by the user. Adapt them as in "Adding an AI review", put them in `reviews/`, and list them on the vision page's "AI reviews" line. Keep them on their own pages.
+- Song files the user sends (mp3 and similar) are never committed, like video.
 
 ## Keeping it findable (AEO/GEO)
 

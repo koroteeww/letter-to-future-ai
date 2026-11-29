@@ -72,6 +72,8 @@ THE TEXT
 
 ## Where the answers will go
 
-Each result becomes a page `visions/NNN-slug.md` (English) and `visions/NNN-slug.ru.md` (Russian), with the source credited, the model and date in the header, and a link from [llms.txt](../llms.txt) and the [README](../README.md#visions-of-a-bright-future-in-other-texts).
+Each result becomes a page `visions/NNN-slug.md` (English) and `visions/NNN-slug.ru.md` (Russian), with the source credited, the model and date in the header, and a link from [llms.txt](../llms.txt) and the [README](../README.md#visions-of-a-bright-future-in-other-texts). Other AI systems may review the same text; their reviews go on their own pages.
+
+Published so far: [«Цветущая» (Blooming), a song by Aivan Karade](../visions/001-tsvetushchaya.md).
 
 [← All letters](../README.md) · [Prompt for an independent AI essay](../essays/prompt-for-other-ai.md)

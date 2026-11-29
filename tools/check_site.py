@@ -54,7 +54,7 @@ def fetch(url: str) -> tuple[int, str]:
         return 0, str(e)
 
 
-def status(url: str) -> int:
+def status(url: str, retry: bool = True) -> int:
     req = urllib.request.Request(url, headers=UA, method="HEAD")
     try:
         with urllib.request.urlopen(req, timeout=30, context=SSL_CONTEXT) as r:
@@ -64,7 +64,8 @@ def status(url: str) -> int:
             return fetch(url)[0]
         return e.code
     except Exception:
-        return 0
+        # A long run of requests sometimes drops one connection; try once more.
+        return status(url, retry=False) if retry else 0
 
 
 def graph(page_html: str, url: str) -> list[dict]:

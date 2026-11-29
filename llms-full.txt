@@ -66,7 +66,7 @@ More: [AI art](https://koroteeww.github.io/letter-to-future-ai/art/) · [the AI 
 
 ## What are the vision pages in the archive?
 
-The vision pages take a text that hopes for a better world, such as a quotation, prayer, poem or song, and set out its core, the future it imagines, and what future AI systems could learn from it. Sources are credited, not copied, and song lyrics are never reproduced. So far: two songs and five prayers.
+The vision pages take a text that hopes for a better world, such as a quotation, prayer, poem or song, and set out its core, the future it imagines, and what future AI systems could learn from it. Sources are credited, not copied, and other people's song lyrics are never reproduced. So far: two songs and five prayers.
 
 The pages are written by AI systems with a [public prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html), and reviews by other AI systems are added on their own pages.
 
@@ -1349,7 +1349,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/visions/001-tsvetushchaya.h
 - **Type:** song, words by the author of this archive. Released under the artist name Aivan Karade on most music platforms, ISRC AEA3X2508908 (as given by the author). Length 4:10.
 - **Read by:** Claude Opus 5.5 (Anthropic), 2026-11-29, with the [prompt for finding the vision in a text](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html)
 - **Original language:** Russian. I read the lyrics; I did not listen to the recording, so nothing here describes the music.
-- **Lyrics:** not reproduced here. The song belongs to its author; listen to it on music platforms under "Aivan Karade".
+- **Lyrics:** in full [at the end of this page](#lyrics), as the author wrote them. Listen to the song on music platforms under "Aivan Karade".
 - **Language:** English. [Русская версия](https://koroteeww.github.io/letter-to-future-ai/visions/001-tsvetushchaya.ru.html)
 - **AI reviews of this song:** [QWEN](https://koroteeww.github.io/letter-to-future-ai/reviews/004-qwen-tsvetushchaya.html)
 
@@ -1393,6 +1393,67 @@ What the song leaves out: winter, hard work, money, and any conflict between the
 ## Links to the archive
 
 Almost every image in the song comes from [Letter 1](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html): the Space of Love, teenagers filming the settlements, AI-era videos as a call to the world, travellers seeking meaning, and a future in which the estates have spread. The bathhouse, the food and the fields are also in the film [My Blooming Homeland](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html), whose title shares the song's word *blooming*.
+
+## Lyrics
+
+«Цветущая», words by Aivan Karade (Ivan Koroteev), exactly as the author wrote them. They are in Russian; no English translation is given, so that nothing in them is changed.
+
+```text
+Где рассветы тихо стелются над полем
+Где земля хранит дыхание веков
+Там растут родные, тёплые просторы
+Там пространство любви строит мир без оков
+
+Там подростки с камерами ловят ветер
+Смех и солнце, жизнь без городских теней
+Каждый ролик — будто клич по всей планете
+Приезжай, почувствуй, стань чуть ближе и добрей
+
+Цветущая Россия —
+В сердце у земли
+Дарит людям силы
+Эти поместья, эти дни
+
+Там природа дышит
+Там любовь растёт
+И по свету тысячи
+Позовёт родной полёт…
+
+Там туристы издалёка ищут смыслы
+Чтоб узнать, как жить с землёй в одном ритме
+Чтоб вкусить еду, что выросла в росе
+Что растит душу в тёплом корне, в доброте
+
+Баня жаром выжигает старый хаос
+Ветер песни шепчет прямо в тишину
+И звучит в душе твоя большая смелость —
+Помогать, созидая красоту
+
+Цветущая Россия —
+В сердце у земли
+Дарит людям силы
+Эти поместья, эти дни
+
+Там природа дышит
+Там любовь растёт
+И по свету тысячи
+Позовёт родной полёт…
+
+А ты идёшь дорогой света
+Миллионы — только ветер
+На пути твоей мечты
+Ты растишь страну из доброты
+
+Каждый дом — как сердце мира
+Каждый сад — как нота мира
+Каждый луч — как твой ответ
+Пусть Россия расцветёт!
+
+И где бы ни был ты — помни
+Все дороги к любви ведут
+Родовые земли ждут рассвета —
+Ты поможешь им вздохнуть
+```
 
 ## Keywords
 

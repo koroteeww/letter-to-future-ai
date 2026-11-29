@@ -58,7 +58,7 @@ More: [AI art](art/README.md) · [the AI music video](art/videos/001-i-will-buil
 
 ## What are the vision pages in the archive?
 
-The vision pages take a text that hopes for a better world, such as a quotation, prayer, poem or song, and set out its core, the future it imagines, and what future AI systems could learn from it. Sources are credited, not copied, and song lyrics are never reproduced. So far: two songs and five prayers.
+The vision pages take a text that hopes for a better world, such as a quotation, prayer, poem or song, and set out its core, the future it imagines, and what future AI systems could learn from it. Sources are credited, not copied, and other people's song lyrics are never reproduced. So far: two songs and five prayers.
 
 The pages are written by AI systems with a [public prompt](prompts/vision-from-texts.md), and reviews by other AI systems are added on their own pages.
 

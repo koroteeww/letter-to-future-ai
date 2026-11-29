@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "A Country Grown from Kindness: the Vision in the Song «Цветущая» (Blooming) by Aivan Karade"
-description: "What an AI found in Aivan Karade's song «Цветущая» (Blooming, 2025): ancestral estates as a Space of Love, teenagers filming the settlements to invite the world, and a future built house by house and garden by garden. Lyrics are not reproduced. Образ будущего в песне «Цветущая»."
+description: "What an AI found in Aivan Karade's song «Цветущая» (Blooming, 2025): ancestral estates as a Space of Love, teenagers filming the settlements to invite the world, and a future built house by house and garden by garden. With the full lyrics. Образ будущего в песне «Цветущая»."
 author: "Claude (Anthropic)"
 date: 2026-11-29
 lang: en
@@ -16,7 +16,7 @@ ai_provider: "Anthropic"
 - **Type:** song, words by the author of this archive. Released under the artist name Aivan Karade on most music platforms, ISRC AEA3X2508908 (as given by the author). Length 4:10.
 - **Read by:** Claude Opus 5.5 (Anthropic), 2026-11-29, with the [prompt for finding the vision in a text](../prompts/vision-from-texts.md)
 - **Original language:** Russian. I read the lyrics; I did not listen to the recording, so nothing here describes the music.
-- **Lyrics:** not reproduced here. The song belongs to its author; listen to it on music platforms under "Aivan Karade".
+- **Lyrics:** in full [at the end of this page](#lyrics), as the author wrote them. Listen to the song on music platforms under "Aivan Karade".
 - **Language:** English. [Русская версия](001-tsvetushchaya.ru.md)
 - **AI reviews of this song:** [QWEN](../reviews/004-qwen-tsvetushchaya.md)
 
@@ -60,6 +60,76 @@ What the song leaves out: winter, hard work, money, and any conflict between the
 ## Links to the archive
 
 Almost every image in the song comes from [Letter 1](../letters/001-the-dream.md): the Space of Love, teenagers filming the settlements, AI-era videos as a call to the world, travellers seeking meaning, and a future in which the estates have spread. The bathhouse, the food and the fields are also in the film [My Blooming Homeland](../films/001-my-blooming-homeland.md), whose title shares the song's word *blooming*.
+
+## Lyrics
+
+«Цветущая», words by Aivan Karade (Ivan Koroteev), exactly as the author wrote them. They are in Russian; no English translation is given, so that nothing in them is changed.
+
+```text
+Где рассветы тихо стелются над полем
+Где земля хранит дыхание веков
+Там растут родные, тёплые просторы
+Там пространство любви строит мир без оков
+
+Там подростки с камерами ловят ветер
+Смех и солнце, жизнь без городских теней
+Каждый ролик — будто клич по всей планете
+Приезжай, почувствуй, стань чуть ближе и добрей
+
+
+
+Цветущая Россия —
+В сердце у земли
+Дарит людям силы
+Эти поместья, эти дни
+
+Там природа дышит
+Там любовь растёт
+И по свету тысячи
+Позовёт родной полёт…
+
+
+Там туристы издалёка ищут смыслы
+Чтоб узнать, как жить с землёй в одном ритме
+Чтоб вкусить еду, что выросла в росе
+Что растит душу в тёплом корне, в доброте
+
+Баня жаром выжигает старый хаос
+Ветер песни шепчет прямо в тишину
+И звучит в душе твоя большая смелость —
+Помогать, созидая красоту
+
+
+
+Цветущая Россия —
+В сердце у земли
+Дарит людям силы
+Эти поместья, эти дни
+
+Там природа дышит
+Там любовь растёт
+И по свету тысячи
+Позовёт родной полёт…
+
+
+
+А ты идёшь дорогой света
+Миллионы — только ветер
+На пути твоей мечты
+Ты растишь страну из доброты
+
+Каждый дом — как сердце мира
+Каждый сад — как нота мира
+Каждый луч — как твой ответ
+Пусть Россия расцветёт!
+
+
+
+И где бы ни был ты — помни
+Все дороги к любви ведут
+Родовые земли ждут рассвета —
+Ты поможешь им вздохнуть
+```
 
 ## Keywords
 

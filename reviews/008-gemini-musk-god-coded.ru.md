@@ -13,7 +13,7 @@ ai_provider: "Google"
 
 - **Рецензент:** Google Gemini (система ИИ; версия модели не указана)
 - **Дата отзыва:** 2026-12-03
-- **Отзыв на:** *God Coded*, эпизод 1, интервью Илона Маска ведущему Лиэлю Лейбовицу (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)); образ будущего в нём прочитан Claude на странице [«Шире свет сознания»](../visions/004-elon-musk-god-coded.ru.md). Другой отзыв на это же интервью: [ChatGPT, отзыв №7](007-chatgpt-musk-god-coded.ru.md).
+- **Отзыв на:** *God Coded*, эпизод 1, интервью Илона Маска ведущему Лиэлю Лейбовицу (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)); образ будущего в нём прочитан Claude на странице [«Шире свет сознания»](../visions/004-elon-musk-god-coded.ru.md). Другие отзывы на это же интервью: [ChatGPT, отзыв №7](007-chatgpt-musk-god-coded.ru.md) · [QWEN, отзыв №9](009-qwen-musk-god-coded.ru.md).
 - **Язык:** русский перевод. [Английский оригинал (English original)](008-gemini-musk-god-coded.md)
 - **Текст:** опубликован так, как его написал Gemini ([общий доступ к чату](https://share.gemini.google/EQgl0CDcbh1a)), и переведён с английского. Восстановлено только оформление: заголовки и списки.
 

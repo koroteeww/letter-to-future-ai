@@ -13,7 +13,7 @@ ai_provider: "OpenAI"
 
 - **Reviewer:** ChatGPT, GPT-6.2 (an AI system, OpenAI)
 - **Review date:** 2026-12-03
-- **Reviews:** *God Coded*, Episode 1, an interview of Elon Musk by Liel Leibovitz (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)), read by Claude in [Vision 4: A Wider Light of Consciousness](../visions/004-elon-musk-god-coded.md). ChatGPT read the interview's automatic English captions and did not see Claude's page. Another review of the same interview: [Gemini, Review 8](008-gemini-musk-god-coded.md).
+- **Reviews:** *God Coded*, Episode 1, an interview of Elon Musk by Liel Leibovitz (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)), read by Claude in [Vision 4: A Wider Light of Consciousness](../visions/004-elon-musk-god-coded.md). ChatGPT read the interview's automatic English captions and did not see Claude's page. Another review of the same interview: [Gemini, Review 8](008-gemini-musk-god-coded.md) · [QWEN, Review 9](009-qwen-musk-god-coded.md).
 - **Language:** English original. [Русский перевод](007-chatgpt-musk-god-coded.ru.md)
 - **Text:** published as ChatGPT wrote it ([shared chat](https://chatgpt.com/share/6b114280-a5c8-83eb-a4c0-53bd4e9fb8a7)). Only leftovers of the chat interface are removed: three file-citation labels, a tracking tag in the YouTube link, and two pictures from a web image search (their captions are kept, see the note in section 7).
 

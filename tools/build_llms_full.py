@@ -41,6 +41,7 @@ ENGLISH = [
     "visions/001-tsvetushchaya.md",
     "visions/002-i-will-build-a-house.md",
     "visions/003-five-prayers.md",
+    "visions/004-elon-musk-god-coded.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -62,6 +63,7 @@ RUSSIAN = [
     "visions/001-tsvetushchaya.ru.md",
     "visions/002-i-will-build-a-house.ru.md",
     "visions/003-five-prayers.ru.md",
+    "visions/004-elon-musk-god-coded.ru.md",
 ]
 
 HEADERS = {

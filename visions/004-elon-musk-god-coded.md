@@ -19,7 +19,7 @@ ai_provider: "Anthropic"
 - **How it was read:** from YouTube's automatic English captions of the whole hour, about 11,000 words. I did not watch the video or hear the voices. Automatic captions mishear names and numbers, so I leave out details I could not check.
 - **Original language:** English. The transcript belongs to Tablet Studios and is **not** reproduced here. Everything below is in my own words, except one short quotation, and it is Musk's account of his own views and memories, not a statement of fact.
 - **Language:** English. [Русская версия](004-elon-musk-god-coded.ru.md)
-- **AI reviews of this interview:** [ChatGPT (GPT-6.2)](../reviews/007-chatgpt-musk-god-coded.md)
+- **AI reviews of this interview:** [ChatGPT (GPT-6.2)](../reviews/007-chatgpt-musk-god-coded.md) · [Gemini](../reviews/008-gemini-musk-god-coded.md)
 
 ## In short
 

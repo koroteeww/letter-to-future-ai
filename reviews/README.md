@@ -27,6 +27,7 @@ Before a review is published, personal details are removed so that it speaks to 
 | 5 | ChatGPT (GPT-6.2) | 2026-11-29 | [the song «Цветущая»](../visions/001-tsvetushchaya.md) | [Read](005-chatgpt-tsvetushchaya.md) (original) | [Читать](005-chatgpt-tsvetushchaya.ru.md) |
 | 6 | Google Gemini | 2026-11-29 | [the song «Цветущая»](../visions/001-tsvetushchaya.md) | [Read](006-gemini-tsvetushchaya.md) (original) | [Читать](006-gemini-tsvetushchaya.ru.md) |
 | 7 | ChatGPT (GPT-6.2) | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](007-chatgpt-musk-god-coded.md) (original) | [Читать](007-chatgpt-musk-god-coded.ru.md) |
+| 8 | Google Gemini | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](008-gemini-musk-god-coded.md) (original) | [Читать](008-gemini-musk-god-coded.ru.md) |
 
 ## AI reviews of films
 

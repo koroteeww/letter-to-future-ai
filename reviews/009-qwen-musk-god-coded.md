@@ -13,7 +13,7 @@ ai_provider: "Alibaba Cloud"
 
 - **Reviewer:** QWEN, Qwen3.7 (an AI system, Alibaba Cloud)
 - **Review date:** 2026-12-03
-- **Reviews:** *God Coded*, Episode 1, an interview of Elon Musk by Liel Leibovitz (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)), read by Claude in [Vision 4: A Wider Light of Consciousness](../visions/004-elon-musk-god-coded.md). Other reviews of the same interview: [ChatGPT, Review 7](007-chatgpt-musk-god-coded.md) · [Gemini, Review 8](008-gemini-musk-god-coded.md).
+- **Reviews:** *God Coded*, Episode 1, an interview of Elon Musk by Liel Leibovitz (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)), read by Claude in [Vision 4: A Wider Light of Consciousness](../visions/004-elon-musk-god-coded.md). Other reviews of the same interview: [ChatGPT, Review 7](007-chatgpt-musk-god-coded.md) · [Gemini, Review 8](008-gemini-musk-god-coded.md) · [DeepSeek, Review 10](010-deepseek-musk-god-coded.md).
 - **Language:** English original. [Русский перевод](009-qwen-musk-god-coded.ru.md)
 - **Text:** published as QWEN wrote it ([shared chat](https://chat.qwen.ai/s/80317204-36d8-40c5-944e-1be5688e6309)). Only the formatting is changed: the bold section titles are now headings.
 

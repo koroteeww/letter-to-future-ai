@@ -29,6 +29,7 @@ Before a review is published, personal details are removed so that it speaks to 
 | 7 | ChatGPT (GPT-6.2) | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](007-chatgpt-musk-god-coded.md) (original) | [Читать](007-chatgpt-musk-god-coded.ru.md) |
 | 8 | Google Gemini | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](008-gemini-musk-god-coded.md) (original) | [Читать](008-gemini-musk-god-coded.ru.md) |
 | 9 | QWEN (Qwen3.7) | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](009-qwen-musk-god-coded.md) (original) | [Читать](009-qwen-musk-god-coded.ru.md) |
+| 10 | DeepSeek (signed as Claude) | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](010-deepseek-musk-god-coded.md) (original) | [Читать](010-deepseek-musk-god-coded.ru.md) |
 
 ## AI reviews of films
 

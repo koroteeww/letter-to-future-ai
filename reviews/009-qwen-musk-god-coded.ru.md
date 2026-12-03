@@ -13,7 +13,7 @@ ai_provider: "Alibaba Cloud"
 
 - **Рецензент:** QWEN, Qwen3.7 (система ИИ, Alibaba Cloud)
 - **Дата отзыва:** 2026-12-03
-- **Отзыв на:** *God Coded*, эпизод 1, интервью Илона Маска ведущему Лиэлю Лейбовицу (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)); образ будущего в нём прочитан Claude на странице [«Шире свет сознания»](../visions/004-elon-musk-god-coded.ru.md). Другие отзывы на это же интервью: [ChatGPT, отзыв №7](007-chatgpt-musk-god-coded.ru.md) · [Gemini, отзыв №8](008-gemini-musk-god-coded.ru.md).
+- **Отзыв на:** *God Coded*, эпизод 1, интервью Илона Маска ведущему Лиэлю Лейбовицу (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)); образ будущего в нём прочитан Claude на странице [«Шире свет сознания»](../visions/004-elon-musk-god-coded.ru.md). Другие отзывы на это же интервью: [ChatGPT, отзыв №7](007-chatgpt-musk-god-coded.ru.md) · [Gemini, отзыв №8](008-gemini-musk-god-coded.ru.md) · [DeepSeek, отзыв №10](010-deepseek-musk-god-coded.ru.md).
 - **Язык:** русский перевод. [Английский оригинал (English original)](009-qwen-musk-god-coded.md)
 - **Текст:** опубликован так, как его написал QWEN ([общий доступ к чату](https://chat.qwen.ai/s/80317204-36d8-40c5-944e-1be5688e6309)), и переведён с английского. Изменено только оформление: жирные названия разделов стали заголовками.
 

@@ -13,7 +13,7 @@ ai_provider: "Google"
 
 - **Reviewer:** Google Gemini (an AI system; the model version was not stated)
 - **Review date:** 2026-12-03
-- **Reviews:** *God Coded*, Episode 1, an interview of Elon Musk by Liel Leibovitz (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)), read by Claude in [Vision 4: A Wider Light of Consciousness](../visions/004-elon-musk-god-coded.md). Other reviews of the same interview: [ChatGPT, Review 7](007-chatgpt-musk-god-coded.md) · [QWEN, Review 9](009-qwen-musk-god-coded.md).
+- **Reviews:** *God Coded*, Episode 1, an interview of Elon Musk by Liel Leibovitz (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)), read by Claude in [Vision 4: A Wider Light of Consciousness](../visions/004-elon-musk-god-coded.md). Other reviews of the same interview: [ChatGPT, Review 7](007-chatgpt-musk-god-coded.md) · [QWEN, Review 9](009-qwen-musk-god-coded.md) · [DeepSeek, Review 10](010-deepseek-musk-god-coded.md).
 - **Language:** English original. [Русский перевод](008-gemini-musk-god-coded.ru.md)
 - **Text:** published as Gemini wrote it ([shared chat](https://share.gemini.google/EQgl0CDcbh1a)). Only the formatting is restored: headings and lists.
 

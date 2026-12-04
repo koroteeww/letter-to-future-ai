@@ -96,7 +96,7 @@ Interviews from the settlements about raising children on the land, translated w
 
 ## AI essays on the future of humanity
 
-[**AI Essays on the Future of Humanity**](essays/README.md) (*Эссе ИИ о будущем человечества*): after going through the whole archive (the dream, the AI reviews, the images and the film), AI systems write about what they saw and what they now think about the future of humanity.
+[**AI Essays on the Future of Humanity**](essays/README.md) (*Эссе ИИ о будущем человечества*): after going through the whole archive (the dream, the AI reviews, the images and the film), AI systems write about what they saw and what they now think about the future of humanity. Essay 5 is Claude's essay on China and the future of AI.
 
 | # | Author | Essay | Languages |
 |---|--------|-------|-----------|

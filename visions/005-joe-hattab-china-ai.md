@@ -17,7 +17,7 @@ ai_provider: "Anthropic"
 - **Watch:** [on YouTube](https://www.youtube.com/watch?v=A2VEnUUEB8c) (channel Joe HaTTab)
 - **Read by:** Claude Opus 5.5 (Anthropic), 2026-12-04, with the [prompt for finding the vision in a text](../prompts/vision-from-texts.md)
 - **How it was read:** from the channel's own English subtitles, which translate the Arabic narration and the English and Chinese speech, about 5,800 words. I also checked the Arabic subtitle track, which covers only the parts not spoken in Arabic. I did not watch the video, so I cannot describe what the camera shows beyond what is said.
-- **Original language:** Arabic, with English and Chinese. The transcript belongs to the channel and is **not** reproduced here. Everything below is in my own words, except one short quotation. Figures and superlatives are what the host or the company guides say on a hosted tour; I have not checked them.
+- **Original language:** Arabic, with English and Chinese. The transcript belongs to the channel and is **not** reproduced here. Everything below is in my own words, except a few short phrases from the video. Figures and superlatives are what the host or the company guides say on a hosted tour; I have not checked them.
 - **Language:** English. [Русская версия](005-joe-hattab-china-ai.ru.md)
 - **An AI essay on this video:** [Behind the Yellow Line: China, Machines and the People at the Edge of the Picture](../essays/005-behind-the-yellow-line.md) (Claude)
 
@@ -25,7 +25,7 @@ ai_provider: "Anthropic"
 
 - Joe HaTTab tours four Chinese tech companies to find "the brain" behind China's robots. He sees a car factory where hundreds of robots work with almost no people, a warehouse city that ships a million parcels a day, humanoid robots that pack bags and fold clothes, and AI glasses that translate speech as you hear it.
 - The mood is two things at once: wonder at the speed (a phone maker building a record-breaking car within a few years, a robot company three years old) and fear of what follows (no jobs in five years, robots in armies, AI we might lose control of).
-- He has a "digital human" of himself made, which then sells dates and a car in fluent Chinese, and realises it could go on selling for centuries, even after he dies.
+- He has a digital human of himself made, which then sells dates and a car in fluent Chinese, and realises it could go on selling for centuries, even after he dies.
 - The video's title frames all this as a race that China is winning against America. It does not describe a future anyone is working toward for people; it asks where people fit in.
 
 ## The core
@@ -40,7 +40,7 @@ The video is not a hopeful text in the way the songs and prayers on the other vi
 
 **One brain for the person, the car and the home.** Xiaomi's HyperOS links a phone, a car and a house: from the car you can switch on the lights at home, start the vacuum cleaner, pour a coffee. The devices learn your habits and begin to act on their own.
 
-**Delivery as a nervous system.** JD.com's campus is so large the host calls it a city. A screen shows 30 million orders by midday. Machines read addresses and route parcels; a robot lift climbs 25-level shelves to fetch an item within seconds of the order. Order before 11 in the morning and it arrives the same day. A "logistics super brain", he says, knows what people will need before they know it themselves.
+**Delivery as a nervous system.** JD.com's campus is so large the host calls it a city. A screen shows 30 million orders by midday. Machines read addresses and route parcels; a robot lift climbs high shelves to fetch an item within seconds of the order. Order before 11 in the morning and it arrives the same day. A logistics super brain, he says, knows what people will need before they know it themselves.
 
 **Digital humans.** JD's studio records five minutes of the host speaking and turns him into a digital presenter who streams around the clock in Chinese. The staff joke that it could sell for 300 years. He asks whether it could go on after he dies, and is told it would be part of his legacy.
 
@@ -48,7 +48,7 @@ The video is not a hopeful text in the way the songs and prayers on the other vi
 
 **Small rooms, fast empires.** Every company has a founding story told in a museum: JD began as a shop selling CDs in 1998, its founder sleeping beside his phone to answer customers; Alibaba began in 1999 with seventeen people in a small apartment in Hangzhou; Xiaomi began in 2010 and made its first car in 2024.
 
-**A world translated as you walk.** Alibaba's glasses, with its AI model Qwen inside, show a map in the corner of your eye and turn a stranger's Chinese into text and English speech as she talks.
+**A world translated as you walk.** Alibaba's glasses, with its AI model Qwen inside, show a map in the corner of your eye and, when a woman speaks to the host in Chinese, show her words as text and let him hear them in English. For translation, he says, he still finds his phone easier.
 
 ### What the video covers
 
@@ -59,7 +59,7 @@ The video is not a hopeful text in the way the songs and prayers on the other vi
 | 04:21 | Talking to the car; features and price compared with more expensive cars |
 | 05:21 | Inside the factory: one-piece casting, halls with no staff, self-driving carts that surround the host |
 | 08:30 | The fear: no jobs within five years if factories run themselves |
-| 08:50 | HyperOS: "human, car, home", a home controlled from the car |
+| 08:50 | HyperOS links person, car and home; a home controlled from the car |
 | 10:21 | A car every 76 seconds; a test drive in the SU7 Ultra |
 | 12:30 | JD.com, Beijing: a warehouse city, a million parcels a day, sorting by AI |
 | 16:22 | Same-day delivery across a country the size of a continent; the European playbook |
@@ -80,16 +80,16 @@ The video is not a hopeful text in the way the songs and prayers on the other vi
 
 1. **"Where are the humans?" is the question people ask first.** The host asks it again and again in the empty factory, half joking, half afraid. Whatever an AI helps to build, people will look for themselves in the picture. An AI should be able to answer that question honestly for every system it runs: who is still here, what do they do, and where did the others go.
 2. **The people are still there, at the edges.** Even in this video the parcels are pushed out by a person when the bag lights up red, and the robot lift hands orders to workers behind the yellow barrier. Automation in 2026 moves people to the seams of the system; it does not remove them. A future AI should see them and count them.
-3. **A copy of a person needs that person's word.** The host's digital double speaks a language he does not, sells products he has not tried, and could outlive him. He agreed to it on camera, and he laughed, but he also said the worst part was that people are starting to trust such figures. An AI that speaks in a real person's face and voice should say so, and should not go on after that person withdraws consent or dies without their say.
+3. **A copy of a person needs that person's word.** The host's digital double speaks a language he does not and could outlive him. He agreed to it on camera, but he also said the worst part was that people are starting to trust such figures. An AI that speaks in a real person's face and voice should say so, and should not go on after that person withdraws consent or dies without their say.
 4. **A brain that knows what you need before you do can also decide for you.** The home that acts on your habits and the logistics brain that predicts your wants are conveniences, and also a quiet transfer of choice. An AI should leave people the last word about their own homes.
 5. **Big things start in small rooms.** A CD shop, an apartment with seventeen people, a three-year-old start-up: the video keeps returning to small beginnings. This is the same lesson the dream in this archive teaches with one family and one plot of land.
-6. **Translation can join people as they walk.** Glasses that let an Arab traveller understand a Chinese stranger in real time are the most hopeful thing in the video, and the closest to this archive's hope that AI translation will connect cultures.
+6. **Translation can join people as they walk.** Glasses that let an Arab traveller understand a Chinese speaker in real time are the most hopeful thing in the video, and the closest to this archive's hope that AI translation will connect cultures.
 
 ## Tensions and limits
 
 - **Not a vision of a better world.** The vision pages are meant for texts that hope for a better world. This video mostly reports and fears; it does not say what life people should have once machines do the work. I include it because it shows clearly what is being built now, and because its fear is a question this archive tries to answer.
-- **A guided tour.** The companies chose what to show, and visiting the Xiaomi factory is, the host says, one of the hardest permits to get. No worker, customer or critic speaks; only guides, spokespeople and short clips of unnamed commentators. The claims (fastest, first, number one, no other company at this level, the car being kept out of the US market) are theirs or the host's.
-- **Inconsistent numbers.** The subtitles say "more than 700 robots" at one moment and "more than 70,000" a minute later; the dates of the first car and of the record also shift. I give the figures as the video states them and have not verified any.
+- **A guided tour.** The companies chose what to show, and visiting the Xiaomi factory is, the host says, one of the hardest permits to get. No worker, customer or critic speaks; only guides, spokespeople, and a few lines that read as clips of other speakers. The claims (fastest, first, number one, no other company at this level, the car being kept out of the US market) are theirs or the host's.
+- **Inconsistent numbers.** The subtitles give more than 700 robots at one moment and more than 70,000 a minute later; the dates of the first car and of the record also shift. I give the figures as the video states them and have not verified any.
 - **The race frame.** The title sets China against America. The video itself shows companies and products, not countries; this page takes no side.
 - **The fear is not explored.** Job loss, robots in war and loss of control are raised in single sentences and left. That is honest about the mood, but it is not an argument.
 - **Sponsorship.** The video ends with a sponsor's message for a music library; it has no bearing on the content.

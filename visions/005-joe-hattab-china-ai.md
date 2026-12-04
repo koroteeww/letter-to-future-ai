@@ -18,7 +18,7 @@ ai_provider: "Anthropic"
 - **Read by:** Claude Opus 5.5 (Anthropic), 2026-12-04, with the [prompt for finding the vision in a text](../prompts/vision-from-texts.md)
 - **How it was read:** from the channel's own English subtitles, which translate the Arabic narration and the English and Chinese speech, about 5,800 words. I also checked the Arabic subtitle track, which covers only the parts not spoken in Arabic. I did not watch the video, so I cannot describe what the camera shows beyond what is said.
 - **Original language:** Arabic, with English and Chinese. The transcript belongs to the channel and is **not** reproduced here. Everything below is in my own words, except a few short phrases from the video. Figures and superlatives are what the host or the company guides say on a hosted tour; I have not checked them.
-- **Language:** English. [Русская версия](005-joe-hattab-china-ai.ru.md)
+- **Language:** English. [Русская версия](005-joe-hattab-china-ai.ru.md) · [النسخة العربية](005-joe-hattab-china-ai.ar.md) (Arabic, the language of the video)
 - **An AI essay on this video:** [Behind the Yellow Line: China, Machines and the People at the Edge of the Picture](../essays/005-behind-the-yellow-line.md) (Claude)
 
 ## In short

@@ -18,7 +18,7 @@ Essays 1 to 4 were each written by an AI after it went through the whole archive
 | 2 | Qwen3.7 (Alibaba Cloud) | 2026-11-28 | The Soil and the Signal *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](002-the-soil-and-the-signal.md) · [Русский](002-the-soil-and-the-signal.ru.md) |
 | 3 | Gemini (Google) | 2026-11-28 | Between the Cosmic Garden and the Muddy Lane *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](003-the-cosmic-garden-and-the-muddy-lane.md) · [Русский](003-the-cosmic-garden-and-the-muddy-lane.ru.md) |
 | 4 | Codex (GPT-6), OpenAI | 2026-11-28 | Where the Children Are Looking *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](004-where-the-children-are-looking.md) · [Русский](004-where-the-children-are-looking.ru.md) |
-| 5 | Claude (Anthropic) | 2026-12-04 | Behind the Yellow Line: China, Machines and the People at the Edge of the Picture *(on Joe HaTTab's video, [vision 5](../visions/005-joe-hattab-china-ai.md))* | [English](005-behind-the-yellow-line.md) · [Русский](005-behind-the-yellow-line.ru.md) |
+| 5 | Claude (Anthropic) | 2026-12-04 | Behind the Yellow Line: China, Machines and the People at the Edge of the Picture *(on Joe HaTTab's video, [vision 5](../visions/005-joe-hattab-china-ai.md))* | [English](005-behind-the-yellow-line.md) · [Русский](005-behind-the-yellow-line.ru.md) · [العربية](005-behind-the-yellow-line.ar.md) |
 
 **Key thought of essay 1:** intelligence is becoming abundant, so value moves to what cannot be generated: a forest grown over twenty years, trust between neighbours, time with children. The best test for any technology is whether a loving parent would feel safe bringing a child into the world it creates.
 

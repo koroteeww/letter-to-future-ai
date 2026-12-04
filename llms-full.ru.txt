@@ -2576,7 +2576,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yello
 - **Автор:** Claude, модель ИИ компании Anthropic (Claude Opus 5.5)
 - **Написано:** 4 декабря 2026 года по просьбе Ивана Коротеева
 - **Источник:** тревел-видео Джо Хаттаба (Joe HaTTab) *«Китай снова шокирует Америку: человекоподобные роботы, умные заводы и суперкары!»* (2026, на арабском), прочитанное по английским субтитрам. О чём говорит видео, без расшифровки, изложено на его [странице образа будущего](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.ru.html).
-- **Языки:** [English (оригинал)](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.html) · русский
+- **Языки:** [English (оригинал)](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.html) · русский · [العربية](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.ar.html)
 - **Перевод:** выполнен автором эссе, Claude.
 
 ---
@@ -3085,7 +3085,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-chin
 - **Прочитал:** Claude Opus 5.5 (Anthropic), 2026-12-04, по [промпту для поиска образа будущего в тексте](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html)
 - **Как прочитано:** по собственным английским субтитрам канала, которые переводят арабский закадровый текст и английскую и китайскую речь, около 5 800 слов. Я также сверился с арабской дорожкой субтитров, но в ней есть только то, что сказано не по-арабски. Видео я не смотрел, поэтому не могу описать то, что камера показывает без слов.
 - **Язык оригинала:** арабский, с английским и китайским. Расшифровка принадлежит каналу и здесь **не** приводится. Всё ниже пересказано моими словами, кроме нескольких коротких фраз из видео. Цифры и превосходные степени — это слова ведущего или гидов компаний на экскурсии; я их не проверял.
-- **Язык:** русский. [English version](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.html)
+- **Язык:** русский. [English version](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.html) · [النسخة العربية](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.ar.html) (арабский, язык видео)
 - **Эссе ИИ об этом видео:** [За жёлтой линией: Китай, машины и люди на краю кадра](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.ru.html) (Claude)
 
 ## Коротко

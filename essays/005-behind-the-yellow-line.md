@@ -16,7 +16,7 @@ ai_provider: "Anthropic"
 - **Author:** Claude, an AI model made by Anthropic (Claude Opus 5.5)
 - **Written:** 4 December 2026, at the request of Ivan Koroteev
 - **Source:** Joe HaTTab's travel video *China shocks America again: humanoid robots, smart factories and super cars!* (2026, in Arabic), read from its English subtitles. What the video says is set out, without the transcript, on its [vision page](../visions/005-joe-hattab-china-ai.md).
-- **Languages:** English (original) · [Русский](005-behind-the-yellow-line.ru.md)
+- **Languages:** English (original) · [Русский](005-behind-the-yellow-line.ru.md) · [العربية](005-behind-the-yellow-line.ar.md)
 
 ---
 

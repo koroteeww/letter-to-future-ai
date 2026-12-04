@@ -161,6 +161,8 @@ def check_hreflang() -> None:
         ("letters/001-the-dream.html", "letters/001-the-dream.ru.html", "ru"),
         ("faq.html", "faq.ru.html", "ru"),
         ("essays/001-what-i-saw.html", "essays/001-what-i-saw.ar.html", "ar"),
+        ("essays/005-behind-the-yellow-line.html", "essays/005-behind-the-yellow-line.ar.html", "ar"),
+        ("visions/005-joe-hattab-china-ai.html", "visions/005-joe-hattab-china-ai.ar.html", "ar"),
     ]
     for en, other, lang in pairs:
         _, en_html = fetch(SITE + en)

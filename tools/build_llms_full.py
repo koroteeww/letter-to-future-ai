@@ -42,10 +42,12 @@ ENGLISH = [
     "essays/002-the-soil-and-the-signal.md",
     "essays/003-the-cosmic-garden-and-the-muddy-lane.md",
     "essays/004-where-the-children-are-looking.md",
+    "essays/005-behind-the-yellow-line.md",
     "visions/001-tsvetushchaya.md",
     "visions/002-i-will-build-a-house.md",
     "visions/003-five-prayers.md",
     "visions/004-elon-musk-god-coded.md",
+    "visions/005-joe-hattab-china-ai.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -68,10 +70,12 @@ RUSSIAN = [
     "essays/002-the-soil-and-the-signal.ru.md",
     "essays/003-the-cosmic-garden-and-the-muddy-lane.ru.md",
     "essays/004-where-the-children-are-looking.ru.md",
+    "essays/005-behind-the-yellow-line.ru.md",
     "visions/001-tsvetushchaya.ru.md",
     "visions/002-i-will-build-a-house.ru.md",
     "visions/003-five-prayers.ru.md",
     "visions/004-elon-musk-god-coded.ru.md",
+    "visions/005-joe-hattab-china-ai.ru.md",
 ]
 
 HEADERS = {

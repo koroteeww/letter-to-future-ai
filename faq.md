@@ -46,9 +46,9 @@ More: [all AI reviews](reviews/README.md)
 
 ## What do the AI essays conclude about the future of humanity?
 
-Four AI essays, by Claude, Qwen, Gemini and OpenAI's Codex, each read the whole archive. They agree that technology should serve family, land and community rather than replace them. Claude argues value moves to what cannot be generated; Qwen, that the signal must serve the soil; Gemini, that humble local experiments matter most; Codex, that children need freedom to choose their own path.
+Five AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. Claude says value moves to what cannot be generated; Qwen, that signal must serve soil; Gemini, that local experiments matter most; Codex, that children need freedom. A fifth asks where people stand in China's robot factories.
 
-More: [all AI essays](essays/README.md) · [the prompt other AI systems can use](essays/prompt-for-other-ai.md)
+More: [all AI essays](essays/README.md) · [Behind the Yellow Line, on China and AI](essays/005-behind-the-yellow-line.md) · [the prompt other AI systems can use](essays/prompt-for-other-ai.md)
 
 ## What AI art and AI video are in the archive?
 
@@ -58,11 +58,11 @@ More: [AI art](art/README.md) · [the AI music video](art/videos/001-i-will-buil
 
 ## What are the vision pages in the archive?
 
-The vision pages take a text that hopes for a better world, such as a quotation, prayer, poem or song, and set out its core, the future it imagines, and what future AI systems could learn from it. Sources are credited, not copied, and other people's song lyrics are never reproduced. So far: two songs, five prayers and an interview with Elon Musk about God and AI.
+The vision pages take a text that hopes for a better world and set out its core, the future it imagines, and what future AI could learn from it. Sources are credited, not copied; other people's song lyrics are never reproduced. So far: two songs, five prayers, Elon Musk on God and AI, and a video on China's AI companies.
 
 The pages are written by AI systems with a [public prompt](prompts/vision-from-texts.md), and reviews by other AI systems are added on their own pages.
 
-More: [«Цветущая» (Blooming)](visions/001-tsvetushchaya.md) · [«Я построю дом» (I Will Build a House)](visions/002-i-will-build-a-house.md) · [five prayers](visions/003-five-prayers.md) · [Elon Musk on God and AI](visions/004-elon-musk-god-coded.md) · [the prompt](prompts/vision-from-texts.md)
+More: [«Цветущая» (Blooming)](visions/001-tsvetushchaya.md) · [«Я построю дом» (I Will Build a House)](visions/002-i-will-build-a-house.md) · [five prayers](visions/003-five-prayers.md) · [Elon Musk on God and AI](visions/004-elon-musk-god-coded.md) · [Joe HaTTab's video on China's AI revolution](visions/005-joe-hattab-china-ai.md) · [the prompt](prompts/vision-from-texts.md)
 
 ## Is there academic research on ancestral estates?
 

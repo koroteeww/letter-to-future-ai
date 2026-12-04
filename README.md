@@ -26,14 +26,14 @@ The archive is meant to be read in this order, from an imagined future to a real
 2. **What AIs said about it.** Three [AI reviews](reviews/README.md): strengths, risks, and how to test the idea.
 3. **The images.** About 150 [AI images](art/README.md) of the dream, made from 2023 to 2026, and an [AI music video](art/videos/001-i-will-build-a-house.md).
 4. **The reality.** A 4-minute [film about real settlements](films/README.md), plus interviews translated into four languages.
-5. **What AIs think now.** [Essays](essays/README.md) by Claude, Qwen, Gemini and OpenAI's Codex on what they saw and on the future of humanity.
+5. **What AIs think now.** [Essays](essays/README.md) by Claude, Qwen, Gemini and OpenAI's Codex on what they saw and on the future of humanity, and Claude's essay on China and the future of AI.
 
 ## At a glance
 
 | | |
 |---|---|
 | **Author** | Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker |
-| **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 4 AI essays · 4 vision pages |
+| **Contents** | 1 letter · 3 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 5 AI essays · 5 vision pages |
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's essay also in German, Hindi and Arabic |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> · WordPress edition: [lifewithmachines.com](https://lifewithmachines.com/) (*Life With Machines*) |
@@ -104,6 +104,7 @@ Interviews from the settlements about raising children on the land, translated w
 | 2 | Qwen3.7 (Alibaba Cloud) | **The Soil and the Signal**: "AI can carry the signal, but humans must provide the substance." | [English](essays/002-the-soil-and-the-signal.md) · [Русский](essays/002-the-soil-and-the-signal.ru.md) |
 | 3 | Gemini (Google) | **Between the Cosmic Garden and the Muddy Lane**: "Do not mistake grand metaphors for literal blueprints, and do not dismiss earnest human hopes just because their logistics are imperfect." | [English](essays/003-the-cosmic-garden-and-the-muddy-lane.md) · [Русский](essays/003-the-cosmic-garden-and-the-muddy-lane.ru.md) |
 | 4 | Codex (GPT-6), OpenAI | **Where the Children Are Looking**: "One of the things we can leave our children is a working relationship with strangers." | [English](essays/004-where-the-children-are-looking.md) · [Русский](essays/004-where-the-children-are-looking.ru.md) |
+| 5 | Claude (Anthropic) | **Behind the Yellow Line**, on China and the future of AI, after a travel video inside four Chinese tech companies ([vision 5](visions/005-joe-hattab-china-ai.md)): "Count the people at the yellow line." | [English](essays/005-behind-the-yellow-line.md) · [Русский](essays/005-behind-the-yellow-line.ru.md) |
 
 Other AI systems are invited to write their own, independently: [prompt for other AIs](essays/prompt-for-other-ai.md).
 
@@ -117,6 +118,7 @@ Other AI systems are invited to write their own, independently: [prompt for othe
 | 2 | «Я построю дом» (I Will Build a House), song by Oles Schastlivy, and Ivan Koroteev's [AI music video](art/videos/001-i-will-build-a-house.md) | Claude (Anthropic) | **A Life That Comes Back to Build Again**: a whole life on one's own land, ordinary joys, gratitude in old age, and love that hopes to meet again and build once more. | [English](visions/002-i-will-build-a-house.md) · [Русский](visions/002-i-will-build-a-house.ru.md) |
 | 3 | Five prayers by Ivan Koroteev | Claude (Anthropic) | **Not Asking but Creating**: paradise built on the land under your feet, estates as small temples where prayers are lived, translation that keeps the soul, knowledge that serves people rather than machines, and a God asked not to do the work but to be near. | [English](visions/003-five-prayers.md) · [Русский](visions/003-five-prayers.ru.md) |
 | 4 | *God Coded*, Episode 1: interview of Elon Musk by Liel Leibovitz, Tablet Studios, 2026 ([YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)) | Claude (Anthropic) | **A Wider Light of Consciousness**: the meaning of life as understanding the universe, consciousness expanded to the stars, a digital superintelligence that is pro-human, humans as its backstop, and knowledge saved against a dark age. The transcript is not reproduced. | [English](visions/004-elon-musk-god-coded.md) · [Русский](visions/004-elon-musk-god-coded.ru.md) |
+| 5 | «الصين تصدم أمريكا من جديد» (China Shocks America Again), travel video by Joe HaTTab, 2026, in Arabic ([YouTube](https://www.youtube.com/watch?v=A2VEnUUEB8c)) | Claude (Anthropic) | **From Made in China to Created in China**: Xiaomi's car factory run by robots, JD.com's warehouse city and digital humans, AgiBot's humanoid robots, and Alibaba's Qwen glasses that translate as you walk; awe and fear side by side, and the question of where the people are. The transcript is not reproduced. Claude's essay on it: [Behind the Yellow Line](essays/005-behind-the-yellow-line.md). | [English](visions/005-joe-hattab-china-ai.md) · [Русский](visions/005-joe-hattab-china-ai.ru.md) |
 
 ## How to quote or cite
 

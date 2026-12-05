@@ -45,7 +45,7 @@ Reviews are not pasted as they are. Each one is adapted:
 
 ## Adding a vision from another text
 
-When the user sends a quotation, prayer, poem or song, follow `prompts/vision-from-texts.md`: the core, the future it imagines, what a future AI could learn, tensions, links to the archive, keywords.
+When the user sends a quotation, prayer, poem, song, interview, video or article, follow `prompts/vision-from-texts.md`: the core, the future it imagines, what a future AI could learn, tensions, links to the archive, keywords. Say in the header what was actually read (lyrics, the channel's subtitles, automatic captions) and what was not seen or heard, and check every detail against the source before publishing.
 
 - Pages go in `visions/NNN-slug.md` and `.ru.md`, with the source credited (author, year, type, "attribution unverified" when unsure) and the model and date in the header.
 - Never publish song lyrics by other people, not even a line or a translation. For texts by living authors, at most one short quote. Ivan's own words are quoted verbatim, and that includes the lyrics of his own songs (Aivan Karade, Vano Karade): he allows them to be quoted.

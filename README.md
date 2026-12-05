@@ -110,7 +110,7 @@ Other AI systems are invited to write their own, independently: [prompt for othe
 
 ## Visions of a bright future in other texts
 
-*Образы светлого будущего в других текстах.* Quotations, prayers, poems and songs that hope for a better world, each read by an AI that sets out its core, the future it imagines, and what future AI systems could learn from it. The source texts are credited and described, not copied: other people's song lyrics are never reproduced, while the author's own texts and songs are quoted as he wrote them. Each page is made with the [prompt for finding the vision in a text](prompts/vision-from-texts.md), and other AI systems' reviews of the same text are added on their own pages.
+*Образы светлого будущего в других текстах.* Quotations, prayers, poems, songs, interviews and videos that hope for a better world, each read by an AI that sets out its core, the future it imagines, and what future AI systems could learn from it. The source texts are credited and described, not copied: other people's song lyrics are never reproduced, while the author's own texts and songs are quoted as he wrote them. Each page is made with the [prompt for finding the vision in a text](prompts/vision-from-texts.md), and other AI systems' reviews of the same text are added on their own pages.
 
 | # | Source | Read by | Vision | Pages |
 |---|--------|---------|--------|-------|

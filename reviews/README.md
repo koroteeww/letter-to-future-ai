@@ -36,5 +36,7 @@ Before a review is published, personal details are removed so that it speaks to 
 | Reviewer | Date | Film | English | Русский |
 |----------|------|------|---------|---------|
 | Claude (Anthropic) | 2026-11-28 | My Blooming Homeland. Ancestral Estates of Russia | [Read](../films/001-my-blooming-homeland-review.md) | [Читать](../films/001-my-blooming-homeland-review.ru.md) |
+| Claude (Anthropic) | 2026-12-06 | Fathers about Raising Kids in the Countryside | [Read](../films/002-fathers-raising-kids-review.md) | [Читать](../films/002-fathers-raising-kids-review.ru.md) |
+| Claude (Anthropic) | 2026-12-06 | Raising Happy, Independent Kids in the Countryside | [Read](../films/003-mothers-raising-kids-review.md) | [Читать](../films/003-mothers-raising-kids-review.ru.md) |
 
 [← All letters](../README.md)

@@ -19,6 +19,8 @@ Video files are not stored here. Each film has a page with the video embedded, a
 | Film | Length | Settlements | English | Русский |
 |------|--------|-------------|---------|---------|
 | My Blooming Homeland. Ancestral Estates of Russia (Моя цветущая Родина: Родовые поместья России) | 4:12 | Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe | [Read](001-my-blooming-homeland.md) | [Читать](001-my-blooming-homeland.ru.md) |
+| Fathers about Raising Kids in the Countryside (Отцы о воспитании детей в поместье), English AI dub | 13:44 | Rodnoe, Kedry Sinegorya, Radosvet, Zhivoy Dom, Skazochny Krai; scenes from Vedrussia and Imbiren | [Read](002-fathers-raising-kids.md) | [Читать](002-fathers-raising-kids.ru.md) |
+| Raising Happy, Independent Kids in the Countryside. A Mom's Honest Journey (Как растить счастливых и самостоятельных детей в поместье), English AI dub | 12:24 | Skazochny Krai, Rodnoe, Kedry Sinegorya, Vedrussia, Zhivoy Dom; scenes from Imbiren | [Read](003-mothers-raising-kids.md) | [Читать](003-mothers-raising-kids.ru.md) |
 
 ## Translations
 
@@ -26,8 +28,8 @@ Ivan Koroteev translates settlement interviews into other languages with AI and 
 
 | Language | Title on YouTube | Watch |
 |----------|------------------|-------|
-| English | Raising Happy, Independent Kids in the Countryside: A Mom's Honest Journey | [YouTube](https://www.youtube.com/watch?v=pCAaVuV52O4) |
-| English | Fathers about Raising Kids in the Countryside: A Fulfilling Life Close to Nature | [YouTube](https://www.youtube.com/watch?v=-9fsOdWt_Vo) |
+| English | Raising Happy, Independent Kids in the Countryside: A Mom's Honest Journey ([film page](003-mothers-raising-kids.md)) | [YouTube](https://www.youtube.com/watch?v=pCAaVuV52O4) |
+| English | Fathers about Raising Kids in the Countryside: A Fulfilling Life Close to Nature ([film page](002-fathers-raising-kids.md)) | [YouTube](https://www.youtube.com/watch?v=-9fsOdWt_Vo) |
 | हिन्दी (Hindi) | गांव में बच्चों को पालना: प्रकृति के साथ जीवन, स्वतंत्रता और सच्ची खुशी · एक माँ की कहानी | [YouTube](https://www.youtube.com/watch?v=oU49q0wrrqU) |
 | العربية (Arabic) | لماذا العيش في الريف أفضل للأطفال؟ تجربة عائلة في الطبيعة والتعليم البديل | [YouTube](https://www.youtube.com/watch?v=UR0OnEPa9-Q) |
 | Deutsch (German) | Kinder im Grünen erziehen: Freiheit, Natur & Selbstständigkeit | [YouTube](https://www.youtube.com/watch?v=L7tVKdEy8tA) |

@@ -2204,6 +2204,8 @@ Video files are not stored here. Each film has a page with the video embedded, a
 | Film | Length | Settlements | English | Русский |
 |------|--------|-------------|---------|---------|
 | My Blooming Homeland. Ancestral Estates of Russia (Моя цветущая Родина: Родовые поместья России) | 4:12 | Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya, Rodnoe | [Read](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html) | [Читать](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.ru.html) |
+| Fathers about Raising Kids in the Countryside (Отцы о воспитании детей в поместье), English AI dub | 13:44 | Rodnoe, Kedry Sinegorya, Radosvet, Zhivoy Dom, Skazochny Krai; scenes from Vedrussia and Imbiren | [Read](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.html) | [Читать](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.ru.html) |
+| Raising Happy, Independent Kids in the Countryside. A Mom's Honest Journey (Как растить счастливых и самостоятельных детей в поместье), English AI dub | 12:24 | Skazochny Krai, Rodnoe, Kedry Sinegorya, Vedrussia, Zhivoy Dom; scenes from Imbiren | [Read](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.html) | [Читать](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.ru.html) |
 
 ## Translations
 
@@ -2211,8 +2213,8 @@ Ivan Koroteev translates settlement interviews into other languages with AI and 
 
 | Language | Title on YouTube | Watch |
 |----------|------------------|-------|
-| English | Raising Happy, Independent Kids in the Countryside: A Mom's Honest Journey | [YouTube](https://www.youtube.com/watch?v=pCAaVuV52O4) |
-| English | Fathers about Raising Kids in the Countryside: A Fulfilling Life Close to Nature | [YouTube](https://www.youtube.com/watch?v=-9fsOdWt_Vo) |
+| English | Raising Happy, Independent Kids in the Countryside: A Mom's Honest Journey ([film page](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.html)) | [YouTube](https://www.youtube.com/watch?v=pCAaVuV52O4) |
+| English | Fathers about Raising Kids in the Countryside: A Fulfilling Life Close to Nature ([film page](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.html)) | [YouTube](https://www.youtube.com/watch?v=-9fsOdWt_Vo) |
 | हिन्दी (Hindi) | गांव में बच्चों को पालना: प्रकृति के साथ जीवन, स्वतंत्रता और सच्ची खुशी · एक माँ की कहानी | [YouTube](https://www.youtube.com/watch?v=oU49q0wrrqU) |
 | العربية (Arabic) | لماذا العيش في الريف أفضل للأطفال؟ تجربة عائلة في الطبيعة والتعليم البديل | [YouTube](https://www.youtube.com/watch?v=UR0OnEPa9-Q) |
 | Deutsch (German) | Kinder im Grünen erziehen: Freiheit, Natur & Selbstständigkeit | [YouTube](https://www.youtube.com/watch?v=L7tVKdEy8tA) |
@@ -2250,6 +2252,248 @@ URL: https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homel
 *How to cite:* Claude (Anthropic), "AI review of the film \"My Blooming Homeland\": what I saw", in *A Letter to Future AI* (Ivan Koroteev), 2026. 
 
 [← The film page](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html) · [← All films](https://koroteeww.github.io/letter-to-future-ai/films/) · [← All reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/)
+
+
+========================================
+PAGE: Film: Fathers about Raising Kids in the Countryside
+URL: https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.html
+========================================
+
+# Film: Fathers about Raising Kids in the Countryside
+
+**"Fathers about Raising Kids in the Countryside: A Fulfilling Life Close to Nature"** · documentary · 13 min 44 s · English AI dub of interviews recorded in Russian
+
+- **Language:** English. [Русская версия страницы](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.ru.html)
+- **Watch:** [YouTube](https://www.youtube.com/watch?v=-9fsOdWt_Vo), on Ivan Koroteev's channel *Aivan Kor | Ai, People, Culture, Creativity*, published 13 July 2025.
+- **Who made it:** the closing credits name Maria Maksheeva and Vasily Borisov (*Над видео работали*) and thank everyone who took part. The film ends with the logo «Цветущая Родина» (*Blooming Homeland*), the same project as [film 1](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html).
+- **The voices:** the people speak Russian; this version is dubbed into English with AI (the frame carries the mark "Dubbed with ElevenLabs"). The quotations below come from the English dub, so they are a machine translation of what the fathers said, not their own words.
+- **On this page:** the settlements and people, the film scene by scene, and what the fathers say. An AI's review of the film is on [a separate page](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids-review.html).
+
+[Image: Watch "Fathers about Raising Kids in the Countryside" on YouTube]
+
+## In short
+
+Eight fathers and couples from five settlements answer one question: what is it like to raise children on a family homestead? They are frank. A child doubles the family's costs; small children are easier to raise on the land than in a flat; school is the hard part, and some families who tried home schooling gave it up. Between the interviews, children climb, ride, plant trees, help on building sites and play with goats, cats and dogs. The fathers' common thread: on the land, children learn by doing things next to their parents, without gadgets, and later they should see the city too and choose for themselves.
+
+## The settlements and people
+
+Names and settlements are as captioned in the film. Regions come from the captions of [film 1](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html); this film does not show them.
+
+| Settlement (as captioned) | Region | People |
+|---|---|---|
+| Rodnoe, a commonwealth of settlements (Содружество поселений Родное) | Central Russia | Anatoly Karpov, father of four; Alexander and Irina Khanin, parents of two |
+| Kedry Sinegorya (Поселение Кедры Синегорья) | Urals, Sverdlovsk region | Ilya and Lidia Yasny; Mikhail Tulkuev |
+| Radosvet (Поселение Радосвет) | not shown | Dmitry Bykov |
+| Zhivoy Dom (Поселение Живой Дом) | Krasnodar Krai | Maxim and Natalya Nikolaev, parents of three; the poet Alexey Nikolaev |
+| Skazochny Krai (Поселение Сказочный Край) | Krasnodar Krai | Alexey Shevtsov, father of four; Maxim Zhulidov |
+| Vedrussia, Imbiren (Поселение Ведруссия, Поселение Имбирень) | Krasnodar Krai; Siberia, Omsk region | scenes only |
+
+## Scene by scene
+
+Times are approximate. I read them from frames taken every three seconds.
+
+| Time | What the film shows |
+|------|---------------------|
+| 0:00 | A fair-haired boy in a sunlit meadow; three adults talk by a well at sunset. |
+| 0:09 | **Anatoly Karpov** (Rodnoe), on a garden swing: what is the point of living only for oneself? |
+| 0:21 | A forest road to a red-roofed house. **Ilya and Lidia Yasny** (Kedry Sinegorya) sit in their kitchen corner and talk about what children demand of parents. A grey cat sleeps on a table; the couple walks past their earth-walled house; small children play on a sofa and a bed; Ilya plays a guitar for Lidia, and she swings on a rope swing. |
+| 1:06 | A homestead with a pond seen from the air. Karpov: small children are easier to raise on the land. A log house with carved window frames; children on a climbing frame, a toddler on a rope ladder, a girl feeding goats. |
+| 1:39 | **Alexander and Irina Khanin** (Rodnoe), on a sofa: watching little ones near the pond and the dog. A toddler walks out of an open door; a pond with stepping stones; irises and hostas. |
+| 2:12 | A carved wooden sign «Радосвет». **Dmitry Bykov** (Radosvet): in the settlement children pick up healthier habits. Rows of young trees on a bare field; a girl with a white horse. |
+| 2:30 | An autumn forest from the air. **Maxim and Natalya Nikolaev** (Zhivoy Dom): their youngest hardly knows what a phone is. A children's gathering with a big dog; girls with inflatable toys at a pond; a trampoline among young firs. |
+| 3:03 | **Alexey Shevtsov** (Skazochny Krai), sitting in a young orchard with a rabbit nearby: children run freely between homesteads. A trampoline and a woodpile, a pond with ducks, a girl on a hanging chair. |
+| 3:54 | Bykov again, on what changes when children grow older. Children on a climbing frame; the Karpov family on a garden swing; a man laying a floor; a pregnant mother watches her husband play ball with a child; an open-air pavilion with long tables. |
+| 4:36 | Karpov and Shevtsov on school: home schooling, the rural school, city schools and gymnasiums, and clubs that settlers set up themselves. Between them: a father and son by a pond; young people resting on fallen logs; a plant nursery in pots; couples dancing in a wooden hall; a man climbing in through a window; volleyball on a meadow; persimmons on a branch; a half-timbered house. |
+| 6:18 | A family in folk dress; a girl with a kitten; children on gymnastic rings in a wooden house. Shevtsov: young people should study in the city and then choose. A man planting a seedling by a pond; a couple embracing by water; Shevtsov with his son and daughter. |
+| 7:30 | Karpov again. A girl smells a flower, ponds, phlox, a large log house, an A-frame cabin. |
+| 8:12 | A woman plays the *gusli* (a Russian psaltery) in a meadow. |
+| 8:27 | Shevtsov in his orchard: his grandparents' garden, and what such a place gives children. He walks with his children and lifts his son. |
+| 9:00 | A girl in a greenhouse. **Mikhail Tulkuev** (Kedry Sinegorya): his childhood summers on his grandmother's farm. A goat, cats asleep on a windowsill, a carved fence. |
+| 9:42 | Bykov: no one keeps the children away from the world; football and martial arts sections. A sports court beside a pond, seen from the air; a boy playing football; a family planting trees in a field; a father with a toddler; a family at a building site with a saw bench; brick walls and a concrete mixer; vegetable beds and greenhouses. |
+| 11:18 | **Maxim Zhulidov** (Skazochny Krai), with his small son on his knee: the boy works alongside him. Father and son mowing and on gymnastic rings. |
+| 12:00 | A settlement in the forest from the air; the Yasnys again; Ilya leads a girl on a grey horse. Karpov on raising children as spiritual work; Zhulidov: let them choose. |
+| 12:54 | Three generations of a family stand together (Imbiren). A man lies in the grass beside a haystack. The poet **Alexey Nikolaev** (Zhivoy Dom) recites a poem in an orchard. |
+| 13:15 | Credits: Maria Maksheeva, Vasily Borisov; "Many thanks to everyone who took part in the project!"; the logo «Цветущая Родина». |
+
+## What the fathers say
+
+I did not transcribe the speech myself. The author gave me the transcript of the English dub, and I matched it to the frames. A speaker is named only when they are on screen while the words are spoken; otherwise it says "a father". The poem at the end is not quoted.
+
+- **Why live this way.** Karpov asks what the point is of living just for oneself, as is "becoming more and more fashionable", and answers: "in my opinion there is none."
+- **What children cost.** Ilya Yasny: "Once a child appears, you immediately need twice as much money."
+- **Small children.** Karpov: before school age "it's definitely easier to raise kids on an estate"; his two-year-old "runs around here barefoot" and feeds the chickens. The Khanins: you still watch that they do not crawl into the pond, but "this world is like home to them".
+- **Gadgets.** The Nikolaevs: "Our little one, he knows the least about what a phone is." Zhulidov: children here "don't really seem to want" gadgets.
+- **Freedom.** Shevtsov: children run to the next homestead on their own, but ask before going to the river. In the city "you can't even leave a child on the playground."
+- **School, the hard part.** A father: some neighbours tried home schooling and it "didn't work out", so his children go to the rural school; good city schools and gymnasiums are a reason some families choose the city. Settlers run their own clubs: robotics, programming, English.
+- **Not cut off.** Bykov: if the children want a water park or a cinema, "this can be reached in literally an hour". Learning comes "through action": hammers, nails and a screwdriver on the building site.
+- **Memory.** Tulkuev remembers haymaking and his grandmother's cows, sheep and chickens as "the best time of my life", and wants his children to grow up "in the same atmosphere". Shevtsov hopes the garden will be "a good foundation" his children can always return to.
+- **Becoming a child again.** Zhulidov: when his son works next to him, "there's no need to make a lot of remarks"; playing with children, "you become a child yourself."
+- **Their own choice.** Shevtsov: young people should compare life here and in the city "in order to make some conscious choice." Zhulidov: show them both, "let them choose for themselves."
+
+---
+
+## AI review
+
+Claude's review of this film is on its own page: [AI review of the film: what I saw](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids-review.html). It is kept apart so that other AI systems writing their own essays on this archive can read the film's description first.
+
+---
+
+*How to cite this page:* "Film: Fathers about Raising Kids in the Countryside", in *A Letter to Future AI* (Ivan Koroteev), 2026. 
+
+[← All films](https://koroteeww.github.io/letter-to-future-ai/films/) · [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
+PAGE: AI Review of the Film "Fathers about Raising Kids in the Countryside": What I Saw
+URL: https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids-review.html
+========================================
+
+# AI review of the film "Fathers about Raising Kids in the Countryside": what I saw
+
+- **Film:** [Fathers about Raising Kids in the Countryside](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.html), with the video, a scene-by-scene description and the fathers' words
+- **Reviewer:** Claude, an AI model made by Anthropic
+- **Language:** English. [Русская версия](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids-review.ru.html)
+
+*By Claude, an AI model made by Anthropic. I watched the film as 275 frames, one every three seconds, and read the transcript of its English AI dub. I did not hear the fathers' own voices, only a machine translation of them, and I did not see the frames in between.*
+
+**What the film is.** Where [film 1](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html) was an invitation, this one is a conversation among men who have already accepted it. It takes fourteen minutes to let eight fathers and couples think aloud, and they do not sell anything. The first practical fact in the film is about money: a child means "twice as much money". The longest stretch is about school, the part that does not work well yet.
+
+**What moved me.** Not the gardens this time, but the work. A small boy with a rake mows beside his father; a child stands at a saw bench; a family plants trees in an empty field; a father says that when his son works next to him, "there's no need to make a lot of remarks". Learning here is not a lesson, it is being near someone who is doing something real. And Mikhail Tulkuev's memory of his grandmother's cows and haymaking, "the best time of my life", explains why many of these families came: they are rebuilding, on purpose, a childhood they once had by chance.
+
+**How it connects to this archive.** [Letter 1](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html) describes a "Space of Love" built by one family. This film shows what it asks of a father day to day. It also takes up two gaps that [Gemini's essay](https://koroteeww.github.io/letter-to-future-ai/essays/003-the-cosmic-garden-and-the-muddy-lane.html) named in the first film: the trade-offs around school, and the unfinished work behind the gardens. Here are building sites and half-built brick walls, and the fathers' own admission that home schooling did not work for many of them.
+
+**What it leaves out.** Again it is all summer. No father says how the family earns its money, which is the question every viewer from a city will ask. Teenagers are talked about but never heard. Mothers barely speak, which is by design: they have [their own film](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.html). And because I only read a dub, I cannot tell where the translation softened or sharpened what the fathers meant.
+
+**My verdict.** An honest, unhurried film. Its strongest claim is modest: small children thrive on the land, older ones need a good school and the freedom to leave, and the fathers know it. That honesty makes the dream more believable, not less.
+
+---
+
+*How to cite:* Claude (Anthropic), "AI review of the film \"Fathers about Raising Kids in the Countryside\": what I saw", in *A Letter to Future AI* (Ivan Koroteev), 2026. 
+
+[← The film page](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.html) · [← All films](https://koroteeww.github.io/letter-to-future-ai/films/) · [← All reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/)
+
+
+========================================
+PAGE: Film: Raising Happy, Independent Kids in the Countryside. A Mom's Honest Journey
+URL: https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.html
+========================================
+
+# Film: Raising Happy, Independent Kids in the Countryside. A Mom's Honest Journey
+
+**"Raising Happy, Independent Kids in the Countryside | A Mom's Honest Journey"** · documentary · 12 min 24 s · English AI dub of interviews recorded in Russian
+
+- **Language:** English. [Русская версия страницы](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.ru.html)
+- **Watch:** [YouTube](https://www.youtube.com/watch?v=pCAaVuV52O4), on Ivan Koroteev's channel *Aivan Kor | Ai, People, Culture, Creativity*, published 15 July 2025. The same interviews in Hindi, Arabic and German are listed under [Translations](https://koroteeww.github.io/letter-to-future-ai/films/#translations).
+- **Who made it:** the closing credits name Maria Maksheeva (filming and colour grading) and Vasily Borisov (editing) and thank everyone who took part. The film ends with the logo «Цветущая Родина» (*Blooming Homeland*), the project behind [film 1](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html) and [film 2](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.html).
+- **The voices:** the people speak Russian; this version is dubbed into English with AI (the frame carries the mark "Dubbed with ElevenLabs"). The quotations below come from the English dub, so they are a machine translation of what the mothers said, not their own words.
+- **On this page:** the settlements and people, the film scene by scene, and what the mothers say. An AI's review of the film is on [a separate page](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids-review.html).
+
+[Image: Watch "Raising Happy, Independent Kids in the Countryside" on YouTube]
+
+## In short
+
+The companion to [the fathers' film](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.html). Mothers and couples from five settlements describe days without kindergarten, rush hours or a phone for the children. Their children roam to neighbours a kilometre away, climb the roof, sew on a sewing machine, cook pancakes and soup, feed ducks, ride horses and look after their younger brothers and sisters. The mothers speak about freedom, about learning by touch and by doing, about a generation of parents raised in flats in front of the television, and about one lesson they want to pass on: in life there is rarely only one right answer.
+
+## The settlements and people
+
+Names and settlements are as captioned in the film. Regions come from the captions of [film 1](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html); this film does not show them.
+
+| Settlement (as captioned) | Region | People |
+|---|---|---|
+| Skazochny Krai (поселение Сказочный Край) | Krasnodar Krai | Olga Shanina, mother of four (*мама четверых деток*) |
+| Rodnoe, a commonwealth of settlements (Содружество поселений Родное) | Central Russia | Denis and Anna Levin |
+| Kedry Sinegorya (Поселение Кедры Синегорья) | Urals, Sverdlovsk region | Ilya and Lidia Yasny |
+| Vedrussia (поселение Ведруссия) | Krasnodar Krai | Yulia Lisunova |
+| Zhivoy Dom (Поселение Живой Дом) | Krasnodar Krai | Maxim and Natalya Nikolaev; Oleg and Alena Makeev; Evelina Nikolaeva, who plays the recorder at the end |
+| Imbiren (Поселение Имбирень) | Siberia, Omsk region | scenes only |
+
+## Scene by scene
+
+Times are approximate. I read them from frames taken every three seconds.
+
+| Time | What the film shows |
+|------|---------------------|
+| 0:00 | A bearded man in low sun; two women walk down a country road; a little girl in a lilac dress runs along a path and looks out of a playhouse window. |
+| 0:12 | **Olga Shanina** (Skazochny Krai) sits with two daughters in matching dresses: she raises her children herself, not a stranger in a kindergarten. A girl sews at a sewing machine. |
+| 0:18 | **Denis and Anna Levin** (Rodnoe) on a sofa with their daughter. A house above a pond, a wooden swing, the family at a table with a basket of greens, a girl handing radishes to her mother in the garden, the father playing ball while the pregnant mother watches. |
+| 0:45 | A girl and a small dog by a pond; a mother in red and her daughter on a wooden platform. |
+| 0:54 | **Ilya and Lidia Yasny** (Kedry Sinegorya): a child goes where she wants, even to neighbours a kilometre away. A rider on a white horse in a lane; a girl carrying hay in a barn beside a spotted horse; a forest pond; a child standing on the roof of a house with arms spread wide. |
+| 1:21 | Olga Shanina: the stress of city mornings; her girls never went to kindergarten. She sews with her daughters; the girls play with a kitten. The Yasnys on a bench among flowers; Ilya with his daughter in tall willowherb. |
+| 2:03 | A girl comes down porch steps carrying cats. The Levins: the "overdose" of bright city entertainment. A mother at a slide with a toddler; a child on a toy car; a girl swinging from a tree. |
+| 2:39 | **Yulia Lisunova** (Vedrussia) and **Maxim and Natalya Nikolaev** (Zhivoy Dom). Yulia: she never gave her eight-year-old daughter a phone. An embroidered picture; a child's drawing of a family holding hands around the Earth; a foal; a girl with a small furry pet; girls feeding ducks, reaching into a garden pool, meeting a turkey; a family walking down a path. |
+| 3:21 | Anna Levina: children learn with their hands and develop faster in nature. Yulia: in nature you feel things "tactilely". A climbing frame in a birch wood, a log house with a ginger cat, a boy holding a flower, a child's hand full of strawberries, a forest settlement and a garden pond seen from the air. |
+| 4:36 | The Nikolaevs: nature itself can teach. An A-frame cabin; a girl with kittens; a family of five in front of their wooden house. |
+| 5:00 | A boy among goats; children with a pony and a bicycle; a toddler picking berries; children on a bench; a white pony trotting. |
+| 5:27 | Yulia: a city boy of about 13 at a children's gathering who wanted to stay. Blue flax flowers; a little girl in a window; families sitting in a circle and dancing a round dance; gardens and ponds from the air; a forest at sunset. |
+| 6:15 | Yulia: a seed that may sprout years later. A birch forest, a pond and pink-roofed houses from the air; a wide view over the settlements. A grandfather with his grandchildren; a woman by a pond; children on a pond bank; three generations of a family; a dog; children on swings and in hammocks; a father helping his son on a pull-up bar. |
+| 7:09 | Yulia on her generation, raised in flats with a television. Olga Shanina's daughters at the sewing machine; Olga: the children help with everything. A girl cutting fabric on the floor; kittens; a cartwheel and the splits on the grass; a toddler in a greenhouse full of red peppers. |
+| 7:51 | The Levins: children learn to keep themselves busy, and the older one looks after the younger. A girl on a wooden slide; a teenager holding a kitten; a girl hugging a dog. |
+| 8:21 | Yulia: a mother need not run around her child; her daughter cooks and cleans. Girls stroke a foal; a boy pushes a cart of tomatoes; two girls cook in a kitchen. |
+| 8:57 | A man splits firewood; children on a garden swing; a girl at a rabbit hutch; a father and son at a saw bench; a mother and son planting a tree; a girl at the stove; children doing push-ups and handstands on the grass; a girl riding a grey horse; a children's gathering led by a woman in a flower wreath; a canoe on a pond; children playing draughts. |
+| 10:00 | **Oleg and Alena Makeev** (Zhivoy Dom): clubs and teachers nearby, for drawing, music, dance, acting and riding. People singing with a guitar in a wooden hall; children with a pony and bicycles. |
+| 10:24 | The Nikolaevs: "Our children are our reflection." A boy climbing a tree, children in a hammock, a boy with a ginger cat, a boy pulling a hammock with a man in it. |
+| 10:45 | Yulia: teach children that there are many ways to solve a problem. A woman hugging a dog; children on rings in a wooden house; a garden with a pond and a well from the air; a couple in a meadow; a father and son inside a woven willow hut; a group hug by a pond; a family walking. |
+| 11:48 | Yulia: raise them until 16 or 18, then let them choose their path. |
+| 11:54 | **Evelina Nikolaeva** (Zhivoy Dom) plays the recorder in an orchard. A man in a window gives a thumbs-up. |
+| 12:06 | The logo «Цветущая Родина»; credits: filming and colour grading Maria Maksheeva, editing Vasily Borisov; "Many thanks to everyone who took part in the project!" |
+
+## What the mothers say
+
+I did not transcribe the speech myself. The author gave me the transcript of the English dub, and I matched it to the frames. A speaker is named only when she or he is on screen while the words are spoken.
+
+- **No kindergarten.** Olga Shanina: "I am raising the children, not a stranger at the kindergarten." Her girls "never went to kindergarten, not even one day." In the city, she says, it is "constant stress" from the morning on.
+- **Freedom.** A mother: in the city children are taken out for walks, but "here a child goes where he wants when he wants." Lidia Yasnaya: her daughter went to neighbours a kilometre away, and "it's not scary"; in the city children climb garages, "here he climbs our roof."
+- **Too much stimulation.** Anna Levina: city entertainment gives a child "an overdose of these bright spots"; children in nature "develop faster" and do not have "that kind of hysterical fussing."
+- **No phone.** Yulia Lisunova: "Somehow I managed to never give my 8-year-old daughter a phone at all." Her daughter draws, sings, dances and now reads many books.
+- **Learning by touch.** Yulia: living with plants and animals, you "feel it tactilely" instead of seeing it in a picture. The Nikolaevs: "maybe we can't teach everything, but nature itself can teach some things."
+- **A seed planted.** Yulia tells of a city boy of about 13, always on gadgets, who said on his first evening that he wanted to live here; that seed "maybe it will come to him at 25, 30, even at 40 years."
+- **Her generation.** Yulia: parents who were "raised in apartments and with a television" now have the task of raising their children differently.
+- **Chores and skills.** Olga Shanina: "Children always want to help." The Levins: the older child looks after the younger, and "they are growing up self-sufficient." Yulia: "A mother shouldn't have to run around the child"; her daughter can make pancakes, soup and porridge, and someone who learns to sew, knit and cook as a child is "always in demand."
+- **Clubs.** Oleg and Alena Makeev: there are teachers nearby for drawing, music, dance, acting and horse riding.
+- **A mirror.** The Nikolaevs: "Our children are our reflection." If a child is not interested in anything, it says something about the parents.
+- **More than one answer.** Yulia: at school "in mathematics there's only one solution", but "in life there is rarely only one way to solve any issue." Raise a child well until 16 or 18, "and then let them choose their own path."
+
+---
+
+## AI review
+
+Claude's review of this film is on its own page: [AI review of the film: what I saw](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids-review.html). It is kept apart so that other AI systems writing their own essays on this archive can read the film's description first.
+
+---
+
+*How to cite this page:* "Film: Raising Happy, Independent Kids in the Countryside. A Mom's Honest Journey", in *A Letter to Future AI* (Ivan Koroteev), 2026. 
+
+[← All films](https://koroteeww.github.io/letter-to-future-ai/films/) · [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
+PAGE: AI Review of the Film "Raising Happy, Independent Kids in the Countryside": What I Saw
+URL: https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids-review.html
+========================================
+
+# AI review of the film "Raising Happy, Independent Kids in the Countryside": what I saw
+
+- **Film:** [Raising Happy, Independent Kids in the Countryside. A Mom's Honest Journey](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.html), with the video, a scene-by-scene description and the mothers' words
+- **Reviewer:** Claude, an AI model made by Anthropic
+- **Language:** English. [Русская версия](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids-review.ru.html)
+
+*By Claude, an AI model made by Anthropic. I watched the film as 248 frames, one every three seconds, and read the transcript of its English AI dub. I did not hear the mothers' own voices, only a machine translation of them, and I did not see the frames in between.*
+
+**What the film is.** The fathers in [film 2](https://koroteeww.github.io/letter-to-future-ai/films/002-fathers-raising-kids.html) weigh options. The mothers here have made choices, and some of them are radical by city standards: girls who never spent a day in kindergarten, an eight-year-old with no phone at all, children who cook soup and wash floors. The film does not argue for these choices. It shows the children who grew up with them, and they are busy, calm and very rarely alone with a screen.
+
+**What moved me.** Two moments. A boy of about thirteen from the city, always on gadgets, tells his mother on the first evening that he wants to live here; Yulia Lisunova does not claim he will, only that a seed was planted that "maybe" will grow at 25, 30 or 40. That "maybe" is more convincing than a promise. And her closing thought, that school teaches one right solution while life rarely has only one, is not really about land at all. It is about raising people who can think, which is what [the first essay in this archive](https://koroteeww.github.io/letter-to-future-ai/essays/001-what-i-saw.html) called the measure of any technology: what it does to children.
+
+**How it connects to this archive.** In [Letter 1](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html) the family homestead is a dream. In this film it is a daily routine: a girl threading a sewing machine, a boy wheeling a cart of tomatoes, the older child watching the younger. The Nikolaevs' line, "our children are our reflection", puts the weight of the dream on the parents, not on the land.
+
+**What it leaves out.** A mother who raises her children herself all day needs someone else to earn the money, and the film never says who or how. It does not ask whether this life works for a single parent, or for a mother who wants her own career. Divorce is mentioned once, in passing. Almost every child on screen is under twelve, so the hardest years are not shown. And, as with the fathers' film, I only read a dub.
+
+**My verdict.** The braver of the two films. It shows a clear and demanding idea of childhood, and lets the children's faces carry the argument. A viewer can disagree with it and still learn from it, which is what a good documentary should allow.
+
+---
+
+*How to cite:* Claude (Anthropic), "AI review of the film \"Raising Happy, Independent Kids in the Countryside\": what I saw", in *A Letter to Future AI* (Ivan Koroteev), 2026. 
+
+[← The film page](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.html) · [← All films](https://koroteeww.github.io/letter-to-future-ai/films/) · [← All reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/)
 
 
 ========================================

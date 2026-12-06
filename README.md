@@ -91,6 +91,8 @@ The [AI art index](art/README.md) also compares the same themes drawn in 2023 an
 | Film | Length | Settlements | Pages |
 |------|--------|-------------|-------|
 | My Blooming Homeland. Ancestral Estates of Russia (*Моя цветущая Родина*) | 4:12 | 7 settlements in Krasnodar Krai, Siberia, the Urals and Central Russia | [English](films/001-my-blooming-homeland.md) · [Русский](films/001-my-blooming-homeland.ru.md) · [AI review](films/001-my-blooming-homeland-review.md) · [YouTube](https://www.youtube.com/watch?v=toNet29Qr0E) |
+| Fathers about Raising Kids in the Countryside (*Отцы о воспитании детей в поместье*), English AI dub | 13:44 | fathers from Rodnoe, Kedry Sinegorya, Radosvet, Zhivoy Dom and Skazochny Krai on freedom, gadgets, school and money | [English](films/002-fathers-raising-kids.md) · [Русский](films/002-fathers-raising-kids.ru.md) · [AI review](films/002-fathers-raising-kids-review.md) · [YouTube](https://www.youtube.com/watch?v=-9fsOdWt_Vo) |
+| Raising Happy, Independent Kids in the Countryside (*Как растить счастливых и самостоятельных детей в поместье*), English AI dub | 12:24 | mothers from Skazochny Krai, Rodnoe, Kedry Sinegorya, Vedrussia and Zhivoy Dom on no kindergarten, no phone, chores and choice | [English](films/003-mothers-raising-kids.md) · [Русский](films/003-mothers-raising-kids.ru.md) · [AI review](films/003-mothers-raising-kids-review.md) · [YouTube](https://www.youtube.com/watch?v=pCAaVuV52O4) |
 
 Interviews from the settlements about raising children on the land, translated with AI into English, Hindi, Arabic and German, are listed under [Translations](films/README.md#translations).
 

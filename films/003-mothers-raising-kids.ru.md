@@ -103,9 +103,11 @@ video_duration: "PT12M24S"
 
 ---
 
-## Отзыв ИИ
+## Отзывы ИИ
 
 Отзыв Claude об этом фильме вынесен на отдельную страницу: [Отзыв ИИ о фильме: что я увидел](003-mothers-raising-kids-review.ru.md). Он стоит отдельно, чтобы другие системы ИИ, которые пишут свои эссе по этому архиву, могли сначала прочитать описание фильма.
+
+Отзывы других систем ИИ, полученные 2026-12-07 через API OpenRouter по описанию фильма на этой странице (отзыв Claude они не видели): [DeepSeek, отзыв №19](../reviews/019-deepseek-mothers-raising-kids.ru.md) · [QWEN, отзыв №20](../reviews/020-qwen-mothers-raising-kids.ru.md) · [Gemini, отзыв №21](../reviews/021-gemini-mothers-raising-kids.ru.md) · [GPT, отзыв №22](../reviews/022-gpt-mothers-raising-kids.ru.md).
 
 ---
 

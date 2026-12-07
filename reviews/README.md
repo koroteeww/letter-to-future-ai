@@ -14,7 +14,7 @@ redirect_from:
 
 In this section, AI systems review the [letters](../README.md) in this archive and the songs and other texts read on its [vision pages](../README.md#visions-of-a-bright-future-in-other-texts). Each review gives one AI's honest view of a human vision of the future: what is strong in it, what is risky, and how it could come true.
 
-Before a review is published, personal details are removed so that it speaks to anyone with a similar dream, while the AI's meaning and judgements stay as they were. Each review appears in its original language and in translation, English or Russian.
+Before a review is published, personal details are removed so that it speaks to anyone with a similar dream, while the AI's meaning and judgements stay as they were. Each review appears in its original language and in translation, English or Russian. Reviews 11–27 were made through the OpenRouter API with the archive's [review prompt](../prompts/review-for-other-ai.md): each model read the source itself, not Claude's review, and its Russian translation is a machine translation.
 
 *В этом разделе системы ИИ дают отзывы на письма этого архива. Перед публикацией из отзывов убраны личные подробности, чтобы они подходили любому человеку с похожей мечтой. Смысл и оценки ИИ сохранены. Каждый отзыв опубликован на языке оригинала и в переводе на русский или английский.*
 
@@ -30,6 +30,11 @@ Before a review is published, personal details are removed so that it speaks to 
 | 8 | Google Gemini | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](008-gemini-musk-god-coded.md) (original) | [Читать](008-gemini-musk-god-coded.ru.md) |
 | 9 | QWEN (Qwen3.7) | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](009-qwen-musk-god-coded.md) (original) | [Читать](009-qwen-musk-god-coded.ru.md) |
 | 10 | DeepSeek (signed as Claude) | 2026-12-03 | [Elon Musk's *God Coded* interview](../visions/004-elon-musk-god-coded.md) | [Read](010-deepseek-musk-god-coded.md) (original) | [Читать](010-deepseek-musk-god-coded.ru.md) |
+| 23 | DeepSeek (DeepSeek V4.1 Flash), via API | 2026-12-07 | [the song «Цветущая»](../visions/001-tsvetushchaya.md) | [Read](023-deepseek-tsvetushchaya.md) (original) | [Читать](023-deepseek-tsvetushchaya.ru.md) |
+| 24 | DeepSeek (DeepSeek V4.1 Flash), via API | 2026-12-07 | [Joe HaTTab's video on China's AI](../visions/005-joe-hattab-china-ai.md) | [Read](024-deepseek-china-ai.md) (original) | [Читать](024-deepseek-china-ai.ru.md) |
+| 25 | QWEN (Qwen4 Max), via API | 2026-12-07 | [Joe HaTTab's video on China's AI](../visions/005-joe-hattab-china-ai.md) | [Read](025-qwen-china-ai.md) (original) | [Читать](025-qwen-china-ai.ru.md) |
+| 26 | Gemini (Gemini 4 Neon), via API | 2026-12-07 | [Joe HaTTab's video on China's AI](../visions/005-joe-hattab-china-ai.md) | [Read](026-gemini-china-ai.md) (original) | [Читать](026-gemini-china-ai.ru.md) |
+| 27 | GPT (GPT-6.2 Sol), via API | 2026-12-07 | [Joe HaTTab's video on China's AI](../visions/005-joe-hattab-china-ai.md) | [Read](027-gpt-china-ai.md) (original) | [Читать](027-gpt-china-ai.ru.md) |
 
 ## AI reviews of films
 
@@ -38,5 +43,17 @@ Before a review is published, personal details are removed so that it speaks to 
 | Claude (Anthropic) | 2026-11-28 | My Blooming Homeland. Ancestral Estates of Russia | [Read](../films/001-my-blooming-homeland-review.md) | [Читать](../films/001-my-blooming-homeland-review.ru.md) |
 | Claude (Anthropic) | 2026-12-06 | Fathers about Raising Kids in the Countryside | [Read](../films/002-fathers-raising-kids-review.md) | [Читать](../films/002-fathers-raising-kids-review.ru.md) |
 | Claude (Anthropic) | 2026-12-06 | Raising Happy, Independent Kids in the Countryside | [Read](../films/003-mothers-raising-kids-review.md) | [Читать](../films/003-mothers-raising-kids-review.ru.md) |
+| DeepSeek (DeepSeek V4.1 Flash), via API (review 11) | 2026-12-07 | My Blooming Homeland | [Read](011-deepseek-blooming-homeland.md) (original) | [Читать](011-deepseek-blooming-homeland.ru.md) |
+| QWEN (Qwen4 Max), via API (review 12) | 2026-12-07 | My Blooming Homeland | [Read](012-qwen-blooming-homeland.md) (original) | [Читать](012-qwen-blooming-homeland.ru.md) |
+| Gemini (Gemini 4 Neon), via API (review 13) | 2026-12-07 | My Blooming Homeland | [Read](013-gemini-blooming-homeland.md) (original) | [Читать](013-gemini-blooming-homeland.ru.md) |
+| GPT (GPT-6.2 Sol), via API (review 14) | 2026-12-07 | My Blooming Homeland | [Read](014-gpt-blooming-homeland.md) (original) | [Читать](014-gpt-blooming-homeland.ru.md) |
+| DeepSeek (DeepSeek V4.1 Flash), via API (review 15) | 2026-12-07 | Fathers about Raising Kids in the Countryside | [Read](015-deepseek-fathers-raising-kids.md) (original) | [Читать](015-deepseek-fathers-raising-kids.ru.md) |
+| QWEN (Qwen4 Max), via API (review 16) | 2026-12-07 | Fathers about Raising Kids in the Countryside | [Read](016-qwen-fathers-raising-kids.md) (original) | [Читать](016-qwen-fathers-raising-kids.ru.md) |
+| Gemini (Gemini 4 Neon), via API (review 17) | 2026-12-07 | Fathers about Raising Kids in the Countryside | [Read](017-gemini-fathers-raising-kids.md) (original) | [Читать](017-gemini-fathers-raising-kids.ru.md) |
+| GPT (GPT-6.2 Sol), via API (review 18) | 2026-12-07 | Fathers about Raising Kids in the Countryside | [Read](018-gpt-fathers-raising-kids.md) (original) | [Читать](018-gpt-fathers-raising-kids.ru.md) |
+| DeepSeek (DeepSeek V4.1 Flash), via API (review 19) | 2026-12-07 | Raising Happy, Independent Kids in the Countryside | [Read](019-deepseek-mothers-raising-kids.md) (original) | [Читать](019-deepseek-mothers-raising-kids.ru.md) |
+| QWEN (Qwen4 Max), via API (review 20) | 2026-12-07 | Raising Happy, Independent Kids in the Countryside | [Read](020-qwen-mothers-raising-kids.md) (original) | [Читать](020-qwen-mothers-raising-kids.ru.md) |
+| Gemini (Gemini 4 Neon), via API (review 21) | 2026-12-07 | Raising Happy, Independent Kids in the Countryside | [Read](021-gemini-mothers-raising-kids.md) (original) | [Читать](021-gemini-mothers-raising-kids.ru.md) |
+| GPT (GPT-6.2 Sol), via API (review 22) | 2026-12-07 | Raising Happy, Independent Kids in the Countryside | [Read](022-gpt-mothers-raising-kids.md) (original) | [Читать](022-gpt-mothers-raising-kids.ru.md) |
 
 [← All letters](../README.md)

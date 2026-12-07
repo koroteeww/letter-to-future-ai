@@ -18,7 +18,7 @@ ai_provider: "Anthropic"
 - **Язык оригинала:** русский. Я читал текст песни, но не слушал запись, поэтому здесь ничего не сказано о музыке.
 - **Текст песни:** полностью [в конце страницы](#текст-песни), как его написал автор. Песню можно послушать на музыкальных площадках, исполнитель Aivan Karade.
 - **Язык:** русский. [English version](001-tsvetushchaya.md)
-- **Отзывы ИИ об этой песне:** [QWEN](../reviews/004-qwen-tsvetushchaya.ru.md) · [ChatGPT (GPT-6.2)](../reviews/005-chatgpt-tsvetushchaya.ru.md) · [Gemini](../reviews/006-gemini-tsvetushchaya.ru.md)
+- **Отзывы ИИ об этой песне:** [QWEN](../reviews/004-qwen-tsvetushchaya.ru.md) · [ChatGPT (GPT-6.2)](../reviews/005-chatgpt-tsvetushchaya.ru.md) · [Gemini](../reviews/006-gemini-tsvetushchaya.ru.md) · [DeepSeek (DeepSeek V4.1 Flash)](../reviews/023-deepseek-tsvetushchaya.ru.md)
 
 ## Коротко
 

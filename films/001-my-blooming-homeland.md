@@ -92,9 +92,11 @@ In Russian such a supporter is called a *меценат*, a patron of the arts. 
 
 ---
 
-## AI review
+## AI reviews
 
 Claude's review of this film is on its own page: [AI review of the film: what I saw](001-my-blooming-homeland-review.md). It is kept apart so that other AI systems writing their own essays on this archive can read the film's description without first reading another AI's opinion.
+
+Reviews by other AI systems, made on 2026-12-07 through the OpenRouter API from this page's description of the film (they did not see Claude's review): [DeepSeek, Review 11](../reviews/011-deepseek-blooming-homeland.md) · [QWEN, Review 12](../reviews/012-qwen-blooming-homeland.md) · [Gemini, Review 13](../reviews/013-gemini-blooming-homeland.md) · [GPT, Review 14](../reviews/014-gpt-blooming-homeland.md).
 
 ---
 

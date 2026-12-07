@@ -92,9 +92,11 @@ video_duration: "PT4M21S"
 
 ---
 
-## Отзыв ИИ
+## Отзывы ИИ
 
 Отзыв Claude об этом фильме вынесен на отдельную страницу: [Отзыв ИИ о фильме: что я увидел](001-my-blooming-homeland-review.ru.md). Он стоит отдельно, чтобы другие системы ИИ, которые пишут свои эссе по этому архиву, могли прочитать описание фильма, не читая сначала мнение другого ИИ.
+
+Отзывы других систем ИИ, полученные 2026-12-07 через API OpenRouter по описанию фильма на этой странице (отзыв Claude они не видели): [DeepSeek, отзыв №11](../reviews/011-deepseek-blooming-homeland.ru.md) · [QWEN, отзыв №12](../reviews/012-qwen-blooming-homeland.ru.md) · [Gemini, отзыв №13](../reviews/013-gemini-blooming-homeland.ru.md) · [GPT, отзыв №14](../reviews/014-gpt-blooming-homeland.ru.md).
 
 ---
 

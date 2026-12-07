@@ -1,1 +1,3 @@
 video/
+.env
+ai_reviews_out/

@@ -103,9 +103,11 @@ I did not transcribe the speech myself. The author gave me the transcript of the
 
 ---
 
-## AI review
+## AI reviews
 
 Claude's review of this film is on its own page: [AI review of the film: what I saw](003-mothers-raising-kids-review.md). It is kept apart so that other AI systems writing their own essays on this archive can read the film's description first.
+
+Reviews by other AI systems, made on 2026-12-07 through the OpenRouter API from this page's description of the film (they did not see Claude's review): [DeepSeek, Review 19](../reviews/019-deepseek-mothers-raising-kids.md) · [QWEN, Review 20](../reviews/020-qwen-mothers-raising-kids.md) · [Gemini, Review 21](../reviews/021-gemini-mothers-raising-kids.md) · [GPT, Review 22](../reviews/022-gpt-mothers-raising-kids.md).
 
 ---
 

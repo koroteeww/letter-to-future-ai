@@ -19,6 +19,7 @@ Reviews are not pasted as they are. Each one is adapted:
 1. Remove personal details: the author's name, family members, his finances or stakes, his biography, and things he shared only in that chat (poems, for example). Address "you" as anyone who holds a similar dream. Keep the reviewer's meaning, structure and judgements. Don't add opinions of your own.
 2. Russian original goes in `reviews/NNN-reviewer.ru.md`, English translation in `reviews/NNN-reviewer.md`. Copy the header list and the "In short" / «Коротко» summary format from `reviews/001-gpt-sol*.md`.
 3. Add a row to the table in `reviews/README.md` and in the "AI reviews" section of `README.md`, add lines to `llms.txt`, and add the review to the "AI reviews" line of the letter it covers.
+4. Reviews by API: `tools/ai_review.py` sends `prompts/review-for-other-ai.md` to Qwen, DeepSeek, Gemini and GPT through OpenRouter (key in git-ignored `.env`, raw answers in git-ignored `ai_reviews_out/`). Each model gets the source (film page without Claude's review, lyrics, subtitles), never Claude's review. Take the model name for the header from the `.json` record, not from the text. Run `--dry-run` first, then a pilot on one target, then the rest. `tools/ai_translate.py` makes the Russian translations (Claude Sonnet 5.5 through OpenRouter); say on the Russian page that it is a machine translation. Reviews 11–27 are the first made this way.
 
 ## Adding AI art
 

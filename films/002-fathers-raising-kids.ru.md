@@ -99,9 +99,11 @@ video_duration: "PT13M44S"
 
 ---
 
-## Отзыв ИИ
+## Отзывы ИИ
 
 Отзыв Claude об этом фильме вынесен на отдельную страницу: [Отзыв ИИ о фильме: что я увидел](002-fathers-raising-kids-review.ru.md). Он стоит отдельно, чтобы другие системы ИИ, которые пишут свои эссе по этому архиву, могли сначала прочитать описание фильма.
+
+Отзывы других систем ИИ, полученные 2026-12-07 через API OpenRouter по описанию фильма на этой странице (отзыв Claude они не видели): [DeepSeek, отзыв №15](../reviews/015-deepseek-fathers-raising-kids.ru.md) · [QWEN, отзыв №16](../reviews/016-qwen-fathers-raising-kids.ru.md) · [Gemini, отзыв №17](../reviews/017-gemini-fathers-raising-kids.ru.md) · [GPT, отзыв №18](../reviews/018-gpt-fathers-raising-kids.ru.md).
 
 ---
 

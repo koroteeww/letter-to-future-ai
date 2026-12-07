@@ -17,7 +17,7 @@ video_duration: "PT4M21S"
 - **Language:** English. [Русская версия страницы](001-my-blooming-homeland.ru.md)
 - **Watch:** [YouTube](https://www.youtube.com/watch?v=toNet29Qr0E) · VK community [«О поселениях»](https://vk.ru/o_poselenijach), where the film has about 54,000 views
 - **Project:** the film ends with the logo «Цветущая Родина» (*Blooming Homeland*). The project's VK community is [«Цветущая Родина. Родовые поместья мира»](https://vk.ru/club211633590).
-- **On this page:** what the film shows, scene by scene; the settlements and people in it; what they say; Ivan Koroteev's support for the filming. An AI's review of the film is on [a separate page](001-my-blooming-homeland-review.md).
+- **On this page:** a shot map; what the film shows, scene by scene; the settlements and people in it; what they say; Ivan Koroteev's support for the filming. An AI's review of the film is on [a separate page](001-my-blooming-homeland-review.md).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/toNet29Qr0E" title="Моя цветущая Родина: Родовые поместья России" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -36,33 +36,46 @@ In four minutes, the film travels across Russia, from Krasnodar Krai in the sout
 | Urals, Sverdlovsk region | Kedry Sinegorya (Кедры Синегорья, "Cedars of Sinegorye") |
 | Central Russia | Rodnoe, a commonwealth of settlements (Содружество поселений Родное) |
 
+## Shot map
+
+One frame from each part of the film, taken from the film file at the time shown. Click a frame to watch the film on YouTube from that moment. The YouTube upload is a slightly different cut: it opens with an extra short interview, so everything after it comes about nine seconds later than the time shown, and the links already allow for that. A few shots in the Siberia part differ between the two cuts. The frames belong to the filmmakers of the Blooming Homeland project and are shown here with their permission.
+
+|   |   |   |
+|---|---|---|
+| [![A homestead from the air: We are in Russia](shots/001/01-homestead-from-the-air.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=12s)<br>**0:03** A homestead from the air: "We are in Russia" | [![Yulia Kostina with her daughter (Vedrussia)](shots/001/02-yulia-kostina.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=33s)<br>**0:24** Yulia Kostina with her daughter (Vedrussia) | [![Siberia: a father and son by a woven willow hut](shots/001/03-willow-hut.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=54s)<br>**0:45** Siberia: a father and son by a woven willow hut |
+| [![A small child rides a pony (Oberezhnoe)](shots/001/04-child-on-a-pony.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=76s)<br>**1:06** A small child rides a pony (Oberezhnoe) | [![The Urals: a family crosses a tall meadow](shots/001/05-urals-meadow.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=83s)<br>**1:12** The Urals: a family crosses a tall meadow | [![A young couple sings with a guitar (Kedry Sinegorya)](shots/001/06-song-with-a-guitar.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=90s)<br>**1:21** A young couple sings with a guitar (Kedry Sinegorya) |
+| [![A log house with carved window frames (Rodnoe)](shots/001/07-carved-window-frames.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=108s)<br>**1:39** A log house with carved window frames (Rodnoe) | [![A girl hands vegetables to her mother (Rodnoe)](shots/001/08-vegetables-for-mother.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=111s)<br>**1:42** A girl hands vegetables to her mother (Rodnoe) | [![Krasnodar Krai from the air](shots/001/09-krasnodar-krai.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=123s)<br>**1:51** Krasnodar Krai from the air |
+| [![A girl reaches out to a camel (Vedrussia)](shots/001/10-girl-and-camel.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=150s)<br>**2:21** A girl reaches out to a camel (Vedrussia) | [![Marina and Eduard Wegert (Vedrussia)](shots/001/11-wegerts.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=162s)<br>**2:33** Marina and Eduard Wegert (Vedrussia) | [![Olga Shanina, mother of four, with her daughters (Skazochny Krai)](shots/001/12-olga-shanina.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=177s)<br>**2:48** Olga Shanina, mother of four, with her daughters (Skazochny Krai) |
+| [![Children and adults in a circle: In the settlements…](shots/001/13-in-the-settlements.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=183s)<br>**2:54** Children and adults in a circle: "In the settlements…" | [![Denis and Anna Levin with their daughter (Rodnoe)](shots/001/14-levins.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=198s)<br>**3:09** Denis and Anna Levin with their daughter (Rodnoe) | [![Masha and Veronika Karpov (Rodnoe)](shots/001/15-karpov-sisters.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=222s)<br>**3:33** Masha and Veronika Karpov (Rodnoe) |
+| [![Olga Shanina teaches her daughters to sew (Skazochny Krai)](shots/001/16-sewing-lesson.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=240s)<br>**3:51** Olga Shanina teaches her daughters to sew (Skazochny Krai) | [![A round dance: Strong families and a united people make a strong country!](shots/001/17-round-dance.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=249s)<br>**4:00** A round dance: "Strong families and a united people make a strong country!" | [![The logo Цветущая Родина (Blooming Homeland)](shots/001/18-logo.jpg)](https://www.youtube.com/watch?v=toNet29Qr0E&t=258s)<br>**4:09** The logo «Цветущая Родина» (Blooming Homeland) |
+
 ## Scene by scene
 
-Times are approximate. I read them from frames taken every three seconds.
+Times are approximate. I read them from frames taken every three seconds from the film file. The YouTube upload opens with an extra short interview, so there each moment comes about nine seconds later; the links allow for that.
 
 | Time | What the film shows |
 |------|---------------------|
-| 0:00 | A wooden house in a garden of conifers and flowers; a drone flies over a homestead. On-screen text: "We are in Russia." On land that once belonged to factory workers, people "simply decided one day to create beauty around themselves". |
-| 0:15 | From the air, a whole settlement of small houses in a birch and pine forest turning gold. "They are not alone." |
-| 0:21 | **Krasnodar Krai, Vedrussia.** Yulia Kostina, holding her daughter in an embroidered dress, says she is a native German who came to Russia five years ago. Marina and Eduard Wegert compare Germany and Russia. |
-| 0:42 | A village of colorful roofs among autumn trees: "Here, in Russia, people create… their own Homeland." |
-| 0:45 | **Siberia, Omsk region (Imbiren, Oberezhnoe).** A father and son by a wicker hut, a pond with water lilies, a forest grown by hand, a garden with red viburnum, a white horse, a small child riding a pony, children on bicycles. |
-| 1:12 | **Urals, Sverdlovsk region (Kedry Sinegorya).** A family crosses a tall meadow, a woman walks a path lined with daisies, a girl plays with a dog, a young couple sings with a guitar, a girl gallops on a white horse. |
-| 1:27 | **Central Russia, Rodnoe.** Gardens seen from the air, a boy watering in golden light, a pond with a stone heron, a log house with carved window frames, a girl handing vegetables to her mother in the garden, grapes ripening. |
-| 1:51 | **Krasnodar Krai again (Skazochny Krai, Vedrussia, Zhivoy Dom).** Fields and ponds from above, pears on the branch, swans among water lilies, a father helping his toddler on a pull-up bar, beehives, golden grapes, blackberries, a family walking through an apple orchard with a white dog, a girl reaching out to a camel. |
-| 2:24 | Red flowers, a little girl climbing by a stream. Marina and Eduard Wegert talk about the future and about going one's own way. A round dance (*khorovod*) in a meadow. |
-| 2:45 | Olga Shanina, "mother of four little ones", sits with her daughters. Children and adults gather in a circle: "In the settlements…" |
-| 3:00 | Alexey Shevtsov, "father of four", talks about children growing up in nature. A family sits together on a garden sofa. Girls play with a puppy. |
-| 3:33 | Two girls in knitted headbands, Masha and Veronika Karpov, are interviewed. An older couple, Alexander and his wife, sit at a table in their garden. |
-| 3:48 | "Creating your own plot": a man and a woman by a willow. A mother teaches her daughters to sew: "On the land it can show itself in so many ways!" A smiling face carved in wood; a man playing the trumpet. |
-| 4:00 | A round dance of families in folk clothes: "Strong families and a united people make a strong country!" |
-| 4:03 | The logo «Цветущая Родина» (*Blooming Homeland*). |
+| [0:00](https://www.youtube.com/watch?v=toNet29Qr0E&t=9s) | A wooden house in a garden of conifers and flowers; a drone flies over a homestead. On-screen text: "We are in Russia." On land that once belonged to factory workers, people "simply decided one day to create beauty around themselves". |
+| [0:15](https://www.youtube.com/watch?v=toNet29Qr0E&t=24s) | From the air, a whole settlement of small houses in a birch and pine forest turning gold. "They are not alone." "Foreigners, too, come to Russia for this way of life." |
+| [0:21](https://www.youtube.com/watch?v=toNet29Qr0E&t=30s) | **Krasnodar Krai, Vedrussia.** Yulia Kostina, holding her daughter in an embroidered dress, says she is a native German who came to Russia five years ago. Marina and Eduard Wegert compare Germany and Russia. |
+| [0:42](https://www.youtube.com/watch?v=toNet29Qr0E&t=51s) | A village of colorful roofs among autumn trees: "Here, in Russia, people create what is worth staying here to live for. Their own beautiful Homeland!" Then: "This is called Ancestral Estates." |
+| [0:45](https://www.youtube.com/watch?v=toNet29Qr0E&t=54s) | **Siberia, Omsk region (Imbiren, Oberezhnoe).** A father and son by a wicker hut, a pond with water lilies, a forest grown by hand, a garden with red viburnum, a white horse, a small child riding a pony, children on bicycles. |
+| [1:12](https://www.youtube.com/watch?v=toNet29Qr0E&t=81s) | **Urals, Sverdlovsk region (Kedry Sinegorya).** A family crosses a tall meadow, a woman walks a path lined with daisies, a girl plays with a dog, a young couple sings with a guitar, a girl gallops on a white horse. |
+| [1:27](https://www.youtube.com/watch?v=toNet29Qr0E&t=96s) | **Central Russia, Rodnoe.** Gardens seen from the air, a boy watering in golden light, a pond with a stone heron, a log house with carved window frames, a girl handing vegetables to her mother in the garden, grapes ripening. |
+| [1:51](https://www.youtube.com/watch?v=toNet29Qr0E&t=120s) | **Krasnodar Krai again (Skazochny Krai, Vedrussia, Zhivoy Dom).** Fields and ponds from above, pears on the branch, swans among water lilies, a father helping his toddler on a pull-up bar, beehives, golden grapes, blackberries, a family walking through an apple orchard with a white dog, a girl reaching out to a camel. |
+| [2:24](https://www.youtube.com/watch?v=toNet29Qr0E&t=153s) | Red flowers, a little girl climbing by a stream. Marina and Eduard Wegert talk about the future and about going one's own way. A round dance (*khorovod*) in a meadow. |
+| [2:45](https://www.youtube.com/watch?v=toNet29Qr0E&t=174s) | Olga Shanina, "mother of four little ones", sits with her daughters. Children and adults sit in a circle: "In the settlements families often have many children." |
+| [3:00](https://www.youtube.com/watch?v=toNet29Qr0E&t=189s) | Alexey Shevtsov, "father of four", talks about children growing up in nature. Denis and Anna Levin sit on a sofa with their daughter (Rodnoe). Girls play with a puppy. |
+| [3:33](https://www.youtube.com/watch?v=toNet29Qr0E&t=222s) | Two girls in knitted headbands, Masha and Veronika Karpov, are interviewed. An older couple, Alexander and Irina Khanin, sit at a table in their garden. |
+| [3:48](https://www.youtube.com/watch?v=toNet29Qr0E&t=237s) | "Creating your own plot is always creativity": a man and a woman by a willow. A mother teaches her daughters to sew: "On the land it can show itself in so many ways!" Clay work and a clay tree with a smiling face (Vedrussia); a man plays the balalaika (Imbiren); a man plays the trumpet. |
+| [4:00](https://www.youtube.com/watch?v=toNet29Qr0E&t=249s) | A round dance of families in folk clothes: "Strong families and a united people make a strong country!" |
+| [4:03](https://www.youtube.com/watch?v=toNet29Qr0E&t=252s) | The logo «Цветущая Родина» (*Blooming Homeland*). |
 
 ## What the settlers say
 
-I transcribed the speech with Whisper (large-v3), a speech-recognition model that runs on a local computer and is strong on Russian. Most of the film is music, so these few lines are almost all of the spoken words. The quotations are in the original Russian, each followed by an English translation.
+I transcribed the speech with Whisper (large-v3), a speech-recognition model that runs on a local computer and is strong on Russian. Most of the film is music, so these few lines are almost all of the spoken words. Where the film shows its own subtitles, I checked the words against them. The quotations are in the original Russian, each followed by an English translation.
 
-- On the future: «…все-таки будущее за Россией» ("…the future belongs to Russia after all"). Here "a powerful push toward development" has begun.
+- On the future: Marina Wegert, comparing Germany and Russia, says «будущее все же за Россией» ("the future belongs to Russia after all"), as the film's subtitle puts it, and that a trend has formed here which "may be a powerful push toward development".
 - On one's own path: «Надо идти своим путем» ("We must go our own way"), without copying the West or the East.
 - On meaning: if you have "a dream, an idea, a spark" for why you do it, "that inspires very strongly".
 - On children: a parent says that here they felt they wanted to have more children, while in the city they would probably have stopped at two. Children "develop faster in nature". In the city "you can't even leave a child alone at the playground".

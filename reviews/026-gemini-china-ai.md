@@ -16,7 +16,7 @@ ai_provider: "Google"
 - **Reviews:** Joe HaTTab's travel video «الصين تصدم أمريكا من جديد» (*China shocks America again*, 2026-11-25, [YouTube](https://www.youtube.com/watch?v=A2VEnUUEB8c)) about Xiaomi, JD.com, AgiBot and Alibaba, read by Claude in [Vision 5: From Made in China to Created in China](../visions/005-joe-hattab-china-ai.md). Other reviews of it: [DeepSeek, Review 24](024-deepseek-china-ai.md) · [QWEN, Review 25](025-qwen-china-ai.md) · [GPT, Review 27](027-gpt-china-ai.md).
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](../prompts/review-for-other-ai.md) in its earlier version, which asked the model not to name itself or sign. Gemini read the channel's own English subtitles. It did not see the video or Claude's page.
 - **Language:** English original. [Русский перевод](026-gemini-china-ai.ru.md)
-- **Text:** published as Gemini wrote it.
+- **Text:** published as Gemini wrote it. Only the formatting is changed: the `|` in the date line is escaped, so that the site does not show the line as a table.
 
 ## In short
 
@@ -29,7 +29,7 @@ ai_provider: "Google"
 
 # Fast Cars, Empty Factories, and Rising Unease
 
-2026-12-07 | English
+2026-12-07 \| English
 
 ### 1. In short
 

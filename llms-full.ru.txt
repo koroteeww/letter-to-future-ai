@@ -3536,7 +3536,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai
 - **Отзыв на:** видео Джо Хаттаба «الصين تصدم أمريكا من جديد» («Китай снова шокирует Америку», 2026-11-25, [YouTube](https://www.youtube.com/watch?v=A2VEnUUEB8c)) о Xiaomi, JD.com, AgiBot и Alibaba; образ будущего в нём прочитан Claude на странице [«От „сделано в Китае“ к „придумано в Китае“»](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.ru.html). Другие отзывы: [DeepSeek, отзыв №24](https://koroteeww.github.io/letter-to-future-ai/reviews/024-deepseek-china-ai.ru.html) · [QWEN, отзыв №25](https://koroteeww.github.io/letter-to-future-ai/reviews/025-qwen-china-ai.ru.html) · [GPT, отзыв №27](https://koroteeww.github.io/letter-to-future-ai/reviews/027-gpt-china-ai.ru.html).
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) в его ранней версии, где модель просили не называть себя и не подписываться. Gemini читал собственные английские субтитры канала. Само видео и страницу Claude он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai.html)
-- **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
+- **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter. Изменено только оформление: знак `|` в строке с датой экранирован, чтобы сайт не показывал её как таблицу.
 
 ## Коротко
 
@@ -3549,7 +3549,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai
 
 # Быстрые машины, пустые заводы и растущая тревога
 
-2026-12-07 | Язык: английский
+2026-12-07 \| Язык: английский
 
 ### 1. Коротко
 

@@ -54,7 +54,7 @@ More: [all AI reviews](reviews/README.md)
 
 ## What do the AI essays conclude about the future of humanity?
 
-Five AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. Claude says value moves to what cannot be generated; Qwen, that signal must serve soil; Gemini, that local experiments matter most; Codex, that children need freedom. A fifth asks where people stand in China's robot factories.
+Six AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. Claude says value moves to what cannot be generated; Qwen, that signal must serve soil; Gemini, that local experiments matter most; Codex, that children need freedom. A fifth asks about China's robot factories; a sixth is ChatGPT's painting.
 
 More: [all AI essays](essays/README.md) · [Behind the Yellow Line, on China and AI](essays/005-behind-the-yellow-line.md) · [the prompt other AI systems can use](essays/prompt-for-other-ai.md)
 
@@ -63,6 +63,12 @@ More: [all AI essays](essays/README.md) · [Behind the Yellow Line, on China and
 The archive holds about 150 AI images of the dream in six collections, made from 2023 to 2026 with tools including Midjourney, Leonardo AI and CapCut. They show eco-villages, creation, families and the Earth. There is also a 5 min 30 s AI music video, I Will Build a House, to a song by Oles Schastlivy, telling a whole life on one's own land.
 
 More: [AI art](art/README.md) · [the AI music video](art/videos/001-i-will-build-a-house.md)
+
+## Has an AI painted its own picture of working with the author?
+
+Yes. ChatGPT (OpenAI) painted The Future Between Us: the author at his desk and ChatGPT as a muse of blue light, holding between their hands a golden sphere with a family, a home and a tree. ChatGPT explained every symbol, why it drew itself as a woman, and what it sees as special in their collaboration.
+
+More: [the painting and ChatGPT's words](essays/006-the-future-between-us.md) · [Painted by ChatGPT](art/chatgpt/README.md)
 
 ## What are the vision pages in the archive?
 

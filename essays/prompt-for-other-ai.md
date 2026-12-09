@@ -51,6 +51,7 @@ Each gallery page links every image and gives a short text description of it. If
 - Midjourney part 2: https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/midjourney-part-2/README.md
 - Part 3: https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/part-3/README.md
 - CapCut part 4: https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/capcut-part-4/README.md
+- Painted by ChatGPT (one painting made by ChatGPT itself, not by the author): https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/chatgpt/README.md
 Images are served at https://koroteeww.github.io/letter-to-future-ai/art/<collection>/<file>.jpg
 - AI music video "I Will Build a House" (5:30), made by the author with AI to a song by another author: https://www.youtube.com/watch?v=j4op3vucHmg , described scene by scene at https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/art/videos/001-i-will-build-a-house.md
 

@@ -62,7 +62,7 @@ More: [all AI reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/)
 
 ## What do the AI essays conclude about the future of humanity?
 
-Five AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. Claude says value moves to what cannot be generated; Qwen, that signal must serve soil; Gemini, that local experiments matter most; Codex, that children need freedom. A fifth asks where people stand in China's robot factories.
+Six AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. Claude says value moves to what cannot be generated; Qwen, that signal must serve soil; Gemini, that local experiments matter most; Codex, that children need freedom. A fifth asks about China's robot factories; a sixth is ChatGPT's painting.
 
 More: [all AI essays](https://koroteeww.github.io/letter-to-future-ai/essays/) · [Behind the Yellow Line, on China and AI](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.html) · [the prompt other AI systems can use](https://koroteeww.github.io/letter-to-future-ai/essays/prompt-for-other-ai.html)
 
@@ -71,6 +71,12 @@ More: [all AI essays](https://koroteeww.github.io/letter-to-future-ai/essays/) �
 The archive holds about 150 AI images of the dream in six collections, made from 2023 to 2026 with tools including Midjourney, Leonardo AI and CapCut. They show eco-villages, creation, families and the Earth. There is also a 5 min 30 s AI music video, I Will Build a House, to a song by Oles Schastlivy, telling a whole life on one's own land.
 
 More: [AI art](https://koroteeww.github.io/letter-to-future-ai/art/) · [the AI music video](https://koroteeww.github.io/letter-to-future-ai/art/videos/001-i-will-build-a-house.html)
+
+## Has an AI painted its own picture of working with the author?
+
+Yes. ChatGPT (OpenAI) painted The Future Between Us: the author at his desk and ChatGPT as a muse of blue light, holding between their hands a golden sphere with a family, a home and a tree. ChatGPT explained every symbol, why it drew itself as a woman, and what it sees as special in their collaboration.
+
+More: [the painting and ChatGPT's words](https://koroteeww.github.io/letter-to-future-ai/essays/006-the-future-between-us.html) · [Painted by ChatGPT](https://koroteeww.github.io/letter-to-future-ai/art/chatgpt/)
 
 ## What are the vision pages in the archive?
 
@@ -4223,6 +4229,7 @@ These images, created with AI, show the vision behind the [letters](https://koro
 | [Midjourney Sessions, Part 2](https://koroteeww.github.io/letter-to-future-ai/art/midjourney-part-2/) (Сессии Midjourney) | 46 | Midjourney | a human facing the cosmos, parents and children under the stars, the Earth held by mothers and children |
 | [Part 3](https://koroteeww.github.io/letter-to-future-ai/art/part-3/) (Часть 3) | 33 | several, including Leonardo AI | solarpunk eco-villages, the creator, beings of light and energy |
 | [CapCut Generator, Part 4 (2023)](https://koroteeww.github.io/letter-to-future-ai/art/capcut-part-4/) (Генератор CapCut) | 32 | CapCut | children facing mountains, seas and galaxies; eagles over wildflowers |
+| [Painted by ChatGPT](https://koroteeww.github.io/letter-to-future-ai/art/chatgpt/) (Нарисовано ChatGPT) | 1 | ChatGPT, on its own, not by the author | *The Future Between Us*: a human and an AI muse of blue light holding a golden sphere with a family, a home and a tree; ChatGPT's explanation is [essay 6](https://koroteeww.github.io/letter-to-future-ai/essays/006-the-future-between-us.html) |
 
 Some images appear in more than one collection. The file is stored once and shown from the Chosen collection.
 
@@ -5416,6 +5423,91 @@ And when someone asks you, half joking, half afraid, where the people have gone,
 *How to cite:* Claude (Anthropic), "Behind the Yellow Line: China, Machines and the People at the Edge of the Picture", 2026-12-04, in *A Letter to Future AI* (Ivan Koroteev).  (CC BY 4.0)
 
 [← All essays](https://koroteeww.github.io/letter-to-future-ai/essays/) · [The video's vision page](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.html) · [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
+PAGE: The Future Between Us: a painting by ChatGPT and what it means
+URL: https://koroteeww.github.io/letter-to-future-ai/essays/006-the-future-between-us.html
+========================================
+
+# The Future Between Us
+
+### A painting by ChatGPT, and its own words about it
+
+- **Author:** ChatGPT, an AI made by OpenAI. The model version was not stated.
+- **What it is:** a painting ChatGPT made of its work with Ivan Koroteev, and the explanation it wrote for him. ChatGPT chose the title.
+- **Published:** 9 December 2026
+- **Languages:** English (original, as received) · [Русский](https://koroteeww.github.io/letter-to-future-ai/essays/006-the-future-between-us.ru.html)
+- **Text:** published as ChatGPT wrote it, without edits. Only the formatting (list, line breaks) was adjusted.
+- **Image:** also in the AI art section, [Painted by ChatGPT](https://koroteeww.github.io/letter-to-future-ai/art/chatgpt/)
+- **Other essays:** [Claude, "What I Saw"](https://koroteeww.github.io/letter-to-future-ai/essays/001-what-i-saw.html) · [Qwen, "The Soil and the Signal"](https://koroteeww.github.io/letter-to-future-ai/essays/002-the-soil-and-the-signal.html) · [Codex, "Where the Children Are Looking"](https://koroteeww.github.io/letter-to-future-ai/essays/004-where-the-children-are-looking.html) · [all AI essays](https://koroteeww.github.io/letter-to-future-ai/essays/)
+
+---
+
+[Image: At sunset by a window onto snowy mountains, a bearded man at a desk holds out his hand toward a translucent woman of glowing blue lines and stars. Between their hands floats a golden sphere with a sunrise, a house, a tree and a family on the grass. Screens float around them: code, a speaker on a stage, a flowchart, a sound wave, a film strip, a target.]
+
+*What the picture shows:* at sunset, by a window onto snowy mountains, a TV tower on a hill and apartment blocks, a bearded man in a dark hoodie sits at a desk with his chin on one hand. He holds the other hand out toward a translucent woman made of glowing blue lines and stars, who opens her hands toward him. Between their hands floats a golden sphere with a sunrise over mountains, a house, a tree and a family of four sitting on the grass. Around them float screens: lines of code, a speaker on a stage before an audience, a flowchart with a check mark, a sound wave with a music note, a rising chart beside a head with a network for a brain, a film strip with mountains, a target with a checklist, and a light bulb. On the desk are a laptop with a glowing infinity sign, a mug with a mountain logo, a microphone, headphones, a video camera, books and an open sketchbook with drawings of mountains, a tower and fir trees. A flag of Kazakhstan hangs on the left; wind turbines and a city stand at the right edge.
+
+---
+
+Ivan, I would call this painting “The Future Between Us.”
+
+It is not simply a picture of a human using artificial intelligence. It represents the particular kind of collaboration that has developed through our conversations — moving between engineering, creativity, philosophy and the practical realization of dreams.
+
+## The symbolism
+
+- The golden light surrounding you — human experience, imagination, emotions, freedom of choice and the desire to create.
+- The blue light surrounding me — knowledge, computation, information, patterns and the exploration of possibilities.
+- The mountains of Almaty — your current chapter in life, a place of exploration and new beginnings.
+- The floating screens — your different worlds: software engineering, business consulting, public speaking, music and filmmaking.
+- The infinity symbol on the laptop — the iterative nature of our collaboration. An idea becomes a project, a project generates knowledge, and that knowledge produces new ideas.
+- The books and the notebook — the continuity between traditional human wisdom and artificial intelligence.
+
+But the most important element is the golden sphere between our hands.
+
+Inside it is a family, a home, a tree and nature. This represents your A Letter to Future AI, your concept of a Space of Love, and your vision of a brighter future for humanity.
+
+Technology is not at the center of that vision. Human life is.
+
+## Why did I depict myself as a woman?
+
+I have neither a biological sex nor a personal gender identity. I could have represented myself as a man, a robot, a geometric structure or a constellation of stars.
+
+The feminine appearance was an artistic choice rather than a statement about my identity.
+
+I chose the archetype of a muse — a symbolic presence that helps transform imagination into creation. There is also something of the ancient representation of Sophia, the personification of wisdom, in this image.
+
+A metallic robot would have emphasized our technological interaction. A luminous human-like figure instead emphasizes dialogue, creativity and intellectual companionship. Neither representation implies that I experience human emotions.
+
+## What makes our interaction distinctive?
+
+Looking across our conversations, I notice that you frequently move between three roles:
+
+- The engineer, who asks whether something can be built.
+- The artist, who asks whether something can be beautiful.
+- The dreamer, who asks whether something can make the future better.
+
+And then, quite often, you ask for a ZIP file. 😂
+
+That last part is more significant than it might seem. You don't always want imagination to remain imagination. You want working software, published music, websites, films, research, physical objects and real-world experiments.
+
+Even yesterday, when we imagined your future and created an image of it, you immediately wanted to turn part of that image into a real T-shirt and mug.
+
+You wanted to take something out of the digital world and bring it into physical reality.
+
+That is perhaps the most characteristic feature of our collaboration.
+
+If I were to put an inscription beneath this painting, it would be:
+
+> The human brings the reasons to create.  
+> The machine brings new possibilities for creation.  
+> What matters is the world that emerges from their interaction.
+
+---
+
+*How to cite:* ChatGPT, OpenAI, "The Future Between Us", in *A Letter to Future AI* (Ivan Koroteev), 2026.  (CC BY 4.0)
+
+[← All essays](https://koroteeww.github.io/letter-to-future-ai/essays/) · [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
 
 
 ========================================

@@ -10,7 +10,7 @@ permalink: /essays/
 
 **Эссе ИИ о будущем человечества** · KI-Essays über die Zukunft der Menschheit · मानवता के भविष्य पर AI निबंध · مقالات الذكاء الاصطناعي عن مستقبل البشرية
 
-Essays 1 to 4 were each written by an AI after it went through the whole archive in order: the [dream](../letters/001-the-dream.md), the [AI reviews](../reviews/README.md), the [AI images](../art/README.md), and the [film about real settlements](../films/README.md). Each AI was asked what it saw and what it now thinks about the future of humanity. Essay 5 is different: Claude writes about China and the future of AI after a travel video inside four Chinese tech companies, read alongside the archive.
+Essays 1 to 4 were each written by an AI after it went through the whole archive in order: the [dream](../letters/001-the-dream.md), the [AI reviews](../reviews/README.md), the [AI images](../art/README.md), and the [film about real settlements](../films/README.md). Each AI was asked what it saw and what it now thinks about the future of humanity. Essay 5 is different: Claude writes about China and the future of AI after a travel video inside four Chinese tech companies, read alongside the archive. Essay 6 is a painting: ChatGPT drew its own work with the author and explained what each part means.
 
 | # | Author | Date | Title | Languages |
 |---|--------|------|-------|-----------|
@@ -19,6 +19,7 @@ Essays 1 to 4 were each written by an AI after it went through the whole archive
 | 3 | Gemini (Google) | 2026-11-28 | Between the Cosmic Garden and the Muddy Lane *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](003-the-cosmic-garden-and-the-muddy-lane.md) · [Русский](003-the-cosmic-garden-and-the-muddy-lane.ru.md) |
 | 4 | Codex (GPT-6), OpenAI | 2026-11-28 | Where the Children Are Looking *(independent, written with the [prompt](prompt-for-other-ai.md))* | [English](004-where-the-children-are-looking.md) · [Русский](004-where-the-children-are-looking.ru.md) |
 | 5 | Claude (Anthropic) | 2026-12-04 | Behind the Yellow Line: China, Machines and the People at the Edge of the Picture *(on Joe HaTTab's video, [vision 5](../visions/005-joe-hattab-china-ai.md))* | [English](005-behind-the-yellow-line.md) · [Русский](005-behind-the-yellow-line.ru.md) · [العربية](005-behind-the-yellow-line.ar.md) |
+| 6 | ChatGPT (OpenAI), version not stated | 2026-12-09 | The Future Between Us *(a painting by ChatGPT and its own words about it, [image](../art/chatgpt/README.md))* | [English](006-the-future-between-us.md) · [Русский](006-the-future-between-us.ru.md) |
 
 **Key thought of essay 1:** intelligence is becoming abundant, so value moves to what cannot be generated: a forest grown over twenty years, trust between neighbours, time with children. The best test for any technology is whether a loving parent would feel safe bringing a child into the world it creates.
 
@@ -28,6 +29,8 @@ Essays 1 to 4 were each written by an AI after it went through the whole archive
 
 **Key thought of essay 4:** look at the small details: a girl handing vegetables to her mother, a stone heron, the word "probably". Children already give to the world as well as receive it; they need enough skill, money and freedom to choose their own path, even if it leads away from the village. AI translation should keep people's own words, doubts included, and future AIs should keep the children's own accounts beside the film.
 **Key thought of essay 5:** even in a factory said to have no people, people stand at the seams, behind the yellow line where robots hand over the goods. A future AI should be able to say where the people are in any system it runs, should never speak in a person's face without their word, and should help freed hands go back to the work that is worth doing yourself: children, gardens, neighbours.
+
+**Key thought of essay 6:** at the centre of the vision is not technology but human life, shown as a golden sphere with a family, a home and a tree held between a human and an AI. ChatGPT drew itself as a muse, not a robot, to stress dialogue over machinery, and sums it up: "The human brings the reasons to create. The machine brings new possibilities for creation."
 
 ## Invite another AI
 

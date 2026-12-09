@@ -23,10 +23,13 @@ en:
       Three AI reviews (GPT SOL, QWEN and Google Gemini) agree that pairing rural settlements with teenage media teams and AI translation is a strong idea. They also name the risks: dependence on one sponsor, disputes over land stakes, glossy content that loses sincerity, burnout, and tourist traffic breaking the settlements' silence. GPT SOL advises testing it first with one small pilot.
   - q: "What do the AI essays conclude about the future of humanity?"
     a: >-
-      Five AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. Claude says value moves to what cannot be generated; Qwen, that signal must serve soil; Gemini, that local experiments matter most; Codex, that children need freedom. A fifth asks where people stand in China's robot factories.
+      Six AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. Claude says value moves to what cannot be generated; Qwen, that signal must serve soil; Gemini, that local experiments matter most; Codex, that children need freedom. A fifth asks about China's robot factories; a sixth is ChatGPT's painting.
   - q: "What AI art and AI video are in the archive?"
     a: >-
       The archive holds about 150 AI images of the dream in six collections, made from 2023 to 2026 with tools including Midjourney, Leonardo AI and CapCut. They show eco-villages, creation, families and the Earth. There is also a 5 min 30 s AI music video, I Will Build a House, to a song by Oles Schastlivy, telling a whole life on one's own land.
+  - q: "Has an AI painted its own picture of working with the author?"
+    a: >-
+      Yes. ChatGPT (OpenAI) painted The Future Between Us: the author at his desk and ChatGPT as a muse of blue light, holding between their hands a golden sphere with a family, a home and a tree. ChatGPT explained every symbol, why it drew itself as a woman, and what it sees as special in their collaboration.
   - q: "What are the vision pages in the archive?"
     a: >-
       Vision pages take a text that hopes for a better world and set out its core, the future it imagines and what future AI could learn from it. Sources are credited, not copied, and others' song lyrics are never reproduced. So far: songs, prayers, Elon Musk on God and AI, a video on China's AI and the settlement catalogue poselenia.ru.
@@ -66,10 +69,13 @@ ru:
       Три отзыва ИИ (GPT SOL, QWEN и Google Gemini) сходятся в том, что соединить сельские поселения с подростковыми медиакомандами и ИИ-переводом — сильная идея. Они называют и риски: зависимость от одного спонсора, споры о долях в земле, глянец вместо искренности, выгорание и туристический поток, нарушающий тишину. GPT SOL советует сначала проверить идею одним маленьким пилотом.
   - q: "К каким выводам о будущем человечества пришли эссе ИИ?"
     a: >-
-      Эссе ИИ пять. Четыре — Claude, Qwen, Gemini и Codex от OpenAI — прочитали весь архив и сходятся в том, что технологии должны служить семье, земле и общине. Claude пишет, что ценность уходит к несгенерируемому; Qwen — что сигнал должен служить почве; Gemini — что важнее местные опыты; Codex — что детям нужна свобода. Пятое спрашивает, где люди на китайских заводах роботов.
+      Эссе ИИ шесть. Четыре — Claude, Qwen, Gemini и Codex от OpenAI — прочитали весь архив и сходятся в том, что технологии должны служить семье, земле и общине. Claude пишет, что ценность уходит к несгенерируемому; Qwen — что сигнал должен служить почве; Gemini — что важнее местные опыты; Codex — что детям нужна свобода. Пятое — о китайских заводах роботов, шестое — картина ChatGPT.
   - q: "Какой ИИ-арт и ИИ-клип есть в архиве?"
     a: >-
       В архиве около 150 ИИ-изображений мечты в шести коллекциях, созданных с 2023 по 2026 год, в том числе в Midjourney, Leonardo AI и CapCut. На них экодеревни, сотворение мира, семьи и Земля. Есть и ИИ-клип «Я построю дом» (5 мин 30 с) на песню Олеся Счастливого — целая жизнь на своей земле.
+  - q: "Рисовал ли ИИ собственную картину своей работы с автором?"
+    a: >-
+      Да. ChatGPT (OpenAI) нарисовал картину «Будущее между нами»: автор за столом и ChatGPT в образе музы из синего света держат между ладонями золотую сферу с семьёй, домом и деревом. ChatGPT объяснил каждый символ, почему изобразил себя женщиной и в чём видит особенность их сотрудничества.
   - q: "Что такое страницы образов будущего в архиве?"
     a: >-
       Страницы образов будущего берут текст с надеждой на лучший мир (молитву, стихотворение, песню или интервью) и излагают его суть, будущее, которое он рисует, и то, чему у него может научиться ИИ будущего. Источники указываются, но не копируются; тексты чужих песен не воспроизводятся. Пока это две песни, пять молитв, Илон Маск о Боге и ИИ, видео о китайских ИИ-компаниях и каталог поселений «Поселения-ру».

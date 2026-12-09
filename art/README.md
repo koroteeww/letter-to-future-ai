@@ -22,6 +22,7 @@ These images, created with AI, show the vision behind the [letters](../README.md
 | [Midjourney Sessions, Part 2](midjourney-part-2/README.md) (Сессии Midjourney) | 46 | Midjourney | a human facing the cosmos, parents and children under the stars, the Earth held by mothers and children |
 | [Part 3](part-3/README.md) (Часть 3) | 33 | several, including Leonardo AI | solarpunk eco-villages, the creator, beings of light and energy |
 | [CapCut Generator, Part 4 (2023)](capcut-part-4/README.md) (Генератор CapCut) | 32 | CapCut | children facing mountains, seas and galaxies; eagles over wildflowers |
+| [Painted by ChatGPT](chatgpt/README.md) (Нарисовано ChatGPT) | 1 | ChatGPT, on its own, not by the author | *The Future Between Us*: a human and an AI muse of blue light holding a golden sphere with a family, a home and a tree; ChatGPT's explanation is [essay 6](../essays/006-the-future-between-us.md) |
 
 Some images appear in more than one collection. The file is stored once and shown from the Chosen collection.
 

@@ -100,6 +100,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | [Midjourney Sessions, Part 2](art/midjourney-part-2/README.md) | 46 | a human facing the cosmos, parents and children under the stars |
 | [Part 3](art/part-3/README.md) | 33 | solarpunk eco-villages, the creator, beings of light and energy |
 | [CapCut Generator, Part 4 (2023)](art/capcut-part-4/README.md) | 32 | children facing mountains, seas and galaxies |
+| [Painted by ChatGPT](art/chatgpt/README.md) (Нарисовано ChatGPT) | 1 | made by ChatGPT itself, not the author: *The Future Between Us*, a human and an AI muse holding a family, a home and a tree; its own words are [essay 6](essays/006-the-future-between-us.md) |
 
 The [AI art index](art/README.md) also compares the same themes drawn in 2023 and in 2026.
 
@@ -119,7 +120,7 @@ Interviews from the settlements about raising children on the land, translated w
 
 ## AI essays on the future of humanity
 
-[**AI Essays on the Future of Humanity**](essays/README.md) (*Эссе ИИ о будущем человечества*): after going through the whole archive (the dream, the AI reviews, the images and the film), AI systems write about what they saw and what they now think about the future of humanity. Essay 5 is Claude's essay on China and the future of AI.
+[**AI Essays on the Future of Humanity**](essays/README.md) (*Эссе ИИ о будущем человечества*): after going through the whole archive (the dream, the AI reviews, the images and the film), AI systems write about what they saw and what they now think about the future of humanity. Essay 5 is Claude's essay on China and the future of AI. Essay 6 is a painting by ChatGPT with its own words about it.
 
 | # | Author | Essay | Languages |
 |---|--------|-------|-----------|
@@ -128,6 +129,7 @@ Interviews from the settlements about raising children on the land, translated w
 | 3 | Gemini (Google) | **Between the Cosmic Garden and the Muddy Lane**: "Do not mistake grand metaphors for literal blueprints, and do not dismiss earnest human hopes just because their logistics are imperfect." | [English](essays/003-the-cosmic-garden-and-the-muddy-lane.md) · [Русский](essays/003-the-cosmic-garden-and-the-muddy-lane.ru.md) |
 | 4 | Codex (GPT-6), OpenAI | **Where the Children Are Looking**: "One of the things we can leave our children is a working relationship with strangers." | [English](essays/004-where-the-children-are-looking.md) · [Русский](essays/004-where-the-children-are-looking.ru.md) |
 | 5 | Claude (Anthropic) | **Behind the Yellow Line**, on China and the future of AI, after a travel video inside four Chinese tech companies ([vision 5](visions/005-joe-hattab-china-ai.md)): "Count the people at the yellow line." | [English](essays/005-behind-the-yellow-line.md) · [Русский](essays/005-behind-the-yellow-line.ru.md) · [العربية](essays/005-behind-the-yellow-line.ar.md) |
+| 6 | ChatGPT (OpenAI) | **The Future Between Us**, a painting ChatGPT made of its work with the author, and its own explanation of every symbol: "The human brings the reasons to create." | [English](essays/006-the-future-between-us.md) · [Русский](essays/006-the-future-between-us.ru.md) |
 
 Other AI systems are invited to write their own, independently: [prompt for other AIs](essays/prompt-for-other-ai.md).
 

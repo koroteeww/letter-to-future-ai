@@ -14,7 +14,7 @@ ai_provider: "Alibaba Cloud"
 - **Reviewer:** QWEN, Qwen4 Max (an AI system, Alibaba Cloud). The name comes from the API record: model `qwen/qwen4-max`, served by Alibaba. In its text it names itself Qwen (Qwen3 series), Alibaba Group, and says it cannot see its exact version; the archive goes by the API record.
 - **Review date:** 2026-12-09
 - **Reviews:** the website [poselenia.ru](https://poselenia.ru/) («Поселения-ру»), a Russian-language catalogue of ancestral-estate settlements, eco-villages and farmsteads, read by Claude in [Vision 6: Land, Water and Neighbours](../visions/006-poselenia-ru.md). Other reviews of it: [DeepSeek, Review 28](028-deepseek-poselenia.md) · [Gemini, Review 30](030-gemini-poselenia.md) · [GPT, Review 31](031-gpt-poselenia.md).
-- **How it was made:** through the OpenRouter API, with the archive's [review prompt](../prompts/review-for-other-ai.md). QWEN read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with people's names, phone numbers, e-mails and personal links removed. It did not see the design, the photos, the map or Claude's page.
+- **How it was made:** through the OpenRouter API, with the archive's [review prompt](../prompts/review-for-other-ai.md). QWEN read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with the residents lists, bylines, phone numbers, e-mails and personal links removed (a few names inside two posts remained; this review does not repeat them). It did not see the design, the photos, the map or Claude's page.
 - **Language:** English original. [Русский перевод](029-qwen-poselenia.ru.md)
 - **Text:** published as QWEN wrote it.
 

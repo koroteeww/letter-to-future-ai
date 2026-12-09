@@ -15,9 +15,9 @@ en:
   - q: "Do these eco-settlements really exist?"
     a: >-
       Yes. The documentary My Blooming Homeland (4 min 12 s) shows seven existing settlements in Krasnodar Krai, Omsk and Sverdlovsk regions and Central Russia: Vedrussia, Skazochny Krai, Zhivoy Dom, Imbiren, Oberezhnoe, Kedry Sinegorya and Rodnoe. It shows houses, hand-planted forests, orchards and children. The letter says there are over 400 such settlements in Russia.
-  - q: "How many ancestral-estate settlements are there, and where are they listed?"
+  - q: "Is there a catalogue of ancestral-estate settlements?"
     a: >-
-      The Russian portal poselenia.ru («Поселения-ру») lists 768 ancestral-estate settlements, eco-villages and farmsteads, with land, roads, schools and entry rules for each. The site's own chart shows new settlement registrations peaking around 2015 and falling sharply after 2016. Claude and four other AI systems reviewed a 29-page snapshot of it.
+      Yes. The Russian portal poselenia.ru («Поселения-ру») lists 768 ancestral-estate settlements, eco-villages and farmsteads, most of them in Russia, with land, roads, schools and entry rules for each, as each settlement describes itself. Claude and four other AI systems reviewed a 29-page snapshot of the site in December 2026.
   - q: "What did AI systems say about this vision?"
     a: >-
       Three AI reviews (GPT SOL, QWEN and Google Gemini) agree that pairing rural settlements with teenage media teams and AI translation is a strong idea. They also name the risks: dependence on one sponsor, disputes over land stakes, glossy content that loses sincerity, burnout, and tourist traffic breaking the settlements' silence. GPT SOL advises testing it first with one small pilot.
@@ -58,9 +58,9 @@ ru:
   - q: "Эти экопоселения действительно существуют?"
     a: >-
       Да. Документальный фильм «Моя цветущая Родина» (4 мин 12 с) показывает семь существующих поселений в Краснодарском крае, Омской и Свердловской областях и Центральной России: Ведруссия, Сказочный край, Живой Дом, Имбирень, Обережное, Кедры Синегорья и Родное. В нём дома, посаженные вручную леса, сады и дети. По словам письма, таких поселений в России больше 400.
-  - q: "Сколько существует поселений родовых поместий и где их найти?"
+  - q: "Есть ли каталог поселений родовых поместий?"
     a: >-
-      Российский портал poselenia.ru («Поселения-ру») перечисляет 768 поселений родовых поместий, экопоселений и хуторов, с землёй, дорогами, школами и правилами вступления для каждого. Собственный график сайта показывает, что регистрации новых поселений достигли пика около 2015 года и резко упали после 2016-го. Claude и ещё четыре системы ИИ сделали обзоры снимка 29 его страниц.
+      Да. Российский портал poselenia.ru («Поселения-ру») перечисляет 768 поселений родовых поместий, экопоселений и хуторов, в основном в России, с землёй, дорогами, школами и правилами вступления для каждого, так, как их описывают сами поселения. Claude и ещё четыре системы ИИ в декабре 2026 года сделали обзоры снимка 29 страниц сайта.
   - q: "Что системы ИИ сказали об этом видении?"
     a: >-
       Три отзыва ИИ (GPT SOL, QWEN и Google Gemini) сходятся в том, что соединить сельские поселения с подростковыми медиакомандами и ИИ-переводом — сильная идея. Они называют и риски: зависимость от одного спонсора, споры о долях в земле, глянец вместо искренности, выгорание и туристический поток, нарушающий тишину. GPT SOL советует сначала проверить идею одним маленьким пилотом.

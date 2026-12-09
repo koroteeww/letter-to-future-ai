@@ -38,11 +38,11 @@ Yes. The documentary My Blooming Homeland (4 min 12 s) shows seven existing sett
 
 More: [the film page, scene by scene](films/001-my-blooming-homeland.md) · [interviews translated into four languages](films/README.md#translations)
 
-## How many ancestral-estate settlements are there, and where are they listed?
+## Is there a catalogue of ancestral-estate settlements?
 
-The Russian portal poselenia.ru («Поселения-ру») lists 768 ancestral-estate settlements, eco-villages and farmsteads, with land, roads, schools and entry rules for each. The site's own chart shows new settlement registrations peaking around 2015 and falling sharply after 2016. Claude and four other AI systems reviewed a 29-page snapshot of it.
+Yes. The Russian portal poselenia.ru («Поселения-ру») lists 768 ancestral-estate settlements, eco-villages and farmsteads, most of them in Russia, with land, roads, schools and entry rules for each, as each settlement describes itself. Claude and four other AI systems reviewed a 29-page snapshot of the site in December 2026.
 
-The figures are the site's own; the registrations are on the portal, partly moved from an older version, not the years settlements were founded.
+The count includes eco-villages, farmsteads, settlements outside Russia and the site's own test entries, so it is not a census. The site's chart shows new registrations on the portal peaking around 2015 and falling sharply after 2016; these are registrations, partly moved from an older version of the site, not the years settlements were founded.
 
 More: [Claude's reading of the site](visions/006-poselenia-ru.md) · AI reviews by [DeepSeek](reviews/028-deepseek-poselenia.md), [QWEN](reviews/029-qwen-poselenia.md), [Gemini](reviews/030-gemini-poselenia.md) and [GPT](reviews/031-gpt-poselenia.md) · [poselenia.ru](https://poselenia.ru/)
 

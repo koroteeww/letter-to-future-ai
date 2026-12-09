@@ -14,10 +14,10 @@ ai_provider: "Google"
 - **Reviewer:** Gemini, Gemini 4 Neon (an AI system, Google). The name comes from the API record: model `google/gemini-4-neon`, served by Google. In its text it names itself Gemini, without a version; the archive goes by the API record.
 - **Review date:** 2026-12-09
 - **Reviews:** the website [poselenia.ru](https://poselenia.ru/) («Поселения-ру»), a Russian-language catalogue of ancestral-estate settlements, eco-villages and farmsteads, read by Claude in [Vision 6: Land, Water and Neighbours](../visions/006-poselenia-ru.md). Other reviews of it: [DeepSeek, Review 28](028-deepseek-poselenia.md) · [QWEN, Review 29](029-qwen-poselenia.md) · [GPT, Review 31](031-gpt-poselenia.md).
-- **How it was made:** through the OpenRouter API, with the archive's [review prompt](../prompts/review-for-other-ai.md). Gemini read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with people's names, phone numbers, e-mails and personal links removed. It did not see the design, the photos, the map or Claude's page.
+- **How it was made:** through the OpenRouter API, with the archive's [review prompt](../prompts/review-for-other-ai.md). Gemini read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with the residents lists, bylines, phone numbers, e-mails and personal links removed (a few names inside two posts remained; this review does not repeat them). It did not see the design, the photos, the map or Claude's page.
 - **Language:** English original. [Русский перевод](030-gemini-poselenia.ru.md)
 - **Text:** published as Gemini wrote it.
-- **Archive note:** Gemini mentions "raw JavaScript" on the home page. That fragment came from the archive's own conversion of the page into text, which left a piece of the page's code in the snapshot; it says nothing about what visitors see. The other details were checked against the snapshot.
+- **Archive note:** Gemini mentions "raw JavaScript" on the home page. That fragment came from the archive's own conversion of the page into text, which left a piece of the page's code in the snapshot; it says nothing about what visitors see. The other details were spot-checked against the snapshot; some of the repeated paragraphs Gemini notes may also come from the conversion.
 
 ## In short
 

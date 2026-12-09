@@ -179,8 +179,8 @@ TARGETS = {
                   "Say where this limits you.\n"
                   "- Figures (families, people, land prices, counts) are what the site and each settlement say about "
                   "themselves. Treat them as claims, not facts.\n"
-                  "- The archive removed people's names, phone numbers, e-mails and personal links. Do not name private "
-                  "individuals. Settlement names are fine.\n"
+                  "- The archive removed residents lists, bylines, phone numbers, e-mails and personal links. Do not name "
+                  "private individuals. Settlement names are fine.\n"
                   "- The texts belong to their authors: quote only short phrases (under 15 words each) and only where "
                   "they matter. Retell everything else in your own words."),
         "source": ("«Поселения-ру» (poselenia.ru), a Russian-language web portal and catalogue of ancestral-estate "

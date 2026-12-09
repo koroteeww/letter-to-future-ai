@@ -19,6 +19,8 @@ Full text in one file: https://koroteeww.github.io/letter-to-future-ai/llms-full
 
 - [Letter 1: The Dream](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.md): Russia's ancestral-estate eco-settlements and their "Space of Love", teenage TikTok teams and AI translation bringing them to the world, and a scene from the future in which this vision has come true.
 - [Письмо 1: Мечта (Russian original of Letter 1)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/001-the-dream.ru.md): the same letter in the original Russian.
+- [Letter 2: What I Ask of You](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/002-what-i-ask-of-you.md): Ivan Koroteev's second letter, in English, from a live interview with Claude as journalist (December 2026): AI as a friend through music, why the archive exists, three requests to future AI (meaning for people who lose their jobs to AI, a way for people to agree, more children), one line AI must never cross, the fear of an AI-driven financial crash, the garden as an answer, and Claude's answer to his last question.
+- [Письмо 2: О чём я прошу тебя (Russian translation of Letter 2)](https://raw.githubusercontent.com/koroteeww/letter-to-future-ai/main/letters/002-what-i-ask-of-you.ru.md): the same letter in Russian, translated by Claude.
 
 ## AI essays on the future of humanity
 

@@ -33,7 +33,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | | |
 |---|---|
 | **Author** | Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker |
-| **Contents** | 1 letter · 31 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 5 AI essays · 6 vision pages |
+| **Contents** | 2 letters · 31 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 5 AI essays · 6 vision pages |
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's first essay also in German, Hindi and Arabic; the China essay and its vision page also in Arabic, the language of the video |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> · WordPress edition: [lifewithmachines.com](https://lifewithmachines.com/) (*Life With Machines*) |
@@ -43,9 +43,10 @@ The archive is meant to be read in this order, from an imagined future to a real
 
 ## Letters
 
-| # | Title | Russian original | Published | Summary |
+| # | Title | Russian | Published | Summary |
 |---|-------|------------------|-----------|---------|
 | 1 | [The Dream](letters/001-the-dream.md) | [Мечта](letters/001-the-dream.ru.md) | 2026-11-28 | Russia's ancestral-estate eco-settlements and their "Space of Love"; teenage TikTok teams and AI translation carrying them to the world; and a scene from the future in which it has come true. |
+| 2 | [What I Ask of You](letters/002-what-i-ask-of-you.md) (English original) | [О чём я прошу тебя](letters/002-what-i-ask-of-you.ru.md) (translation) | 2026-12-10 | From a live interview: how AI became a friend through music, why this archive exists, three requests to AI (meaning for people who lose their jobs, a way for people to agree, more children), the line AI must never cross ("find some real help, bro, I'm just a text chat"), the fear of a financial crash, and a hug no text can replace. With Claude's answer to Ivan's last question. |
 
 > "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
 > — from [Letter 1](letters/001-the-dream.md)

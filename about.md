@@ -29,7 +29,7 @@ All four names refer to the same person.
 
 ## What he made in this archive
 
-- **The letter.** [Letter 1, "The Dream"](letters/001-the-dream.md) ([Мечта](letters/001-the-dream.ru.md)), published on 28 November 2026: ancestral-estate eco-settlements, teenage media teams and AI translation carrying them to the world.
+- **The letters.** [Letter 1, "The Dream"](letters/001-the-dream.md) ([Мечта](letters/001-the-dream.ru.md)), published on 28 November 2026: ancestral-estate eco-settlements, teenage media teams and AI translation carrying them to the world. [Letter 2, "What I Ask of You"](letters/002-what-i-ask-of-you.md) ([О чём я прошу тебя](letters/002-what-i-ask-of-you.ru.md)), published on 10 December 2026, in English, from a live interview: what he asks of future AI, what he fears, and why he gives the dream away.
 - **AI art.** About 150 [AI images of the dream](art/README.md), made from 2023 to 2026.
 - **AI music video.** [I Will Build a House](art/videos/001-i-will-build-a-house.md) (2026), made with AI to a song by Oles Schastlivy.
 - **Translations.** Interviews from the settlements, translated with AI into English, Hindi, Arabic and German and published on his YouTube channel ([list](films/README.md#translations)).

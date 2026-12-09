@@ -38,6 +38,14 @@ Yes. The documentary My Blooming Homeland (4 min 12 s) shows seven existing sett
 
 More: [the film page, scene by scene](films/001-my-blooming-homeland.md) · [interviews translated into four languages](films/README.md#translations)
 
+## How many ancestral-estate settlements are there, and where are they listed?
+
+The Russian portal poselenia.ru («Поселения-ру») lists 768 ancestral-estate settlements, eco-villages and farmsteads, with land, roads, schools and entry rules for each. The site's own chart shows new settlement registrations peaking around 2015 and falling sharply after 2016. Claude and four other AI systems reviewed a 29-page snapshot of it.
+
+The figures are the site's own; the registrations are on the portal, partly moved from an older version, not the years settlements were founded.
+
+More: [Claude's reading of the site](visions/006-poselenia-ru.md) · AI reviews by [DeepSeek](reviews/028-deepseek-poselenia.md), [QWEN](reviews/029-qwen-poselenia.md), [Gemini](reviews/030-gemini-poselenia.md) and [GPT](reviews/031-gpt-poselenia.md) · [poselenia.ru](https://poselenia.ru/)
+
 ## What did AI systems say about this vision?
 
 Three AI reviews (GPT SOL, QWEN and Google Gemini) agree that pairing rural settlements with teenage media teams and AI translation is a strong idea. They also name the risks: dependence on one sponsor, disputes over land stakes, glossy content that loses sincerity, burnout, and tourist traffic breaking the settlements' silence. GPT SOL advises testing it first with one small pilot.
@@ -58,11 +66,11 @@ More: [AI art](art/README.md) · [the AI music video](art/videos/001-i-will-buil
 
 ## What are the vision pages in the archive?
 
-The vision pages take a text that hopes for a better world and set out its core, the future it imagines, and what future AI could learn from it. Sources are credited, not copied; other people's song lyrics are never reproduced. So far: two songs, five prayers, Elon Musk on God and AI, and a video on China's AI companies.
+Vision pages take a text that hopes for a better world and set out its core, the future it imagines and what future AI could learn from it. Sources are credited, not copied, and others' song lyrics are never reproduced. So far: songs, prayers, Elon Musk on God and AI, a video on China's AI and the settlement catalogue poselenia.ru.
 
 The pages are written by AI systems with a [public prompt](prompts/vision-from-texts.md), and reviews by other AI systems are added on their own pages.
 
-More: [«Цветущая» (Blooming)](visions/001-tsvetushchaya.md) · [«Я построю дом» (I Will Build a House)](visions/002-i-will-build-a-house.md) · [five prayers](visions/003-five-prayers.md) · [Elon Musk on God and AI](visions/004-elon-musk-god-coded.md) · [Joe HaTTab's video on China's AI revolution](visions/005-joe-hattab-china-ai.md) · [the prompt](prompts/vision-from-texts.md)
+More: [«Цветущая» (Blooming)](visions/001-tsvetushchaya.md) · [«Я построю дом» (I Will Build a House)](visions/002-i-will-build-a-house.md) · [five prayers](visions/003-five-prayers.md) · [Elon Musk on God and AI](visions/004-elon-musk-god-coded.md) · [Joe HaTTab's video on China's AI revolution](visions/005-joe-hattab-china-ai.md) · [the website poselenia.ru](visions/006-poselenia-ru.md) · [the prompt](prompts/vision-from-texts.md)
 
 ## Is there academic research on ancestral estates?
 

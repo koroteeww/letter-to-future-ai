@@ -35,6 +35,7 @@ REFERENCE = {
     "film-003": "films/003-mothers-raising-kids.ru.md",
     "vision-001": "visions/001-tsvetushchaya.md",  # the Lyrics section, in Russian
     "vision-005": "visions/005-joe-hattab-china-ai.ru.md",
+    "site-poselenia": "ai_reviews_out/site-poselenia/source.txt",  # the Russian site snapshot itself (git-ignored)
 }
 
 GLOSSARY = """\
@@ -56,6 +57,10 @@ Use these Russian forms, as the archive's Russian pages do:
   Masha and Veronika Karpov — Маша и Вероника Карповы
 - Joe HaTTab: Джо Хаттаб; company names (Xiaomi, JD.com, AgiBot, Alibaba) stay in Latin letters;
   Beijing — Пекин, Shanghai — Шанхай, Hangzhou — Ханчжоу
+- poselenia.ru: «Поселения-ру» (poselenia.ru); Mezhdurechye — Междуречье; Zhivoy Rodnik — Живой Родник;
+  Bolshaya Medveditsa — Большая Медведица; Raduzhnoye u Medveditsy — Радужное у Медведицы;
+  Raduzhnoye (Ryazan) — Радужное (Рязань); Krasnaya Polyana — Красная поляна; Ringing Cedars — «Звенящие кедры России»;
+  wintering families — зимующие семьи; guest day — гостевой день; general assembly — общее собрание; Veche — Вече
 """
 
 INSTRUCTIONS = """\
@@ -85,6 +90,8 @@ REVIEW TO TRANSLATE:
 
 def reference_text(tid: str) -> str:
     rel = REFERENCE[tid]
+    if rel.startswith("ai_reviews_out/"):
+        return (ROOT / rel).read_text(encoding="utf-8").strip()
     if tid == "vision-001":
         text = (ROOT / rel).read_text(encoding="utf-8")
         return re.search(r"## Lyrics\n.*?```text\n(.*?)```", text, re.S).group(1).strip()

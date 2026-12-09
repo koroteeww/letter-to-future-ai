@@ -50,6 +50,10 @@ ENGLISH = [
     "reviews/025-qwen-china-ai.md",
     "reviews/026-gemini-china-ai.md",
     "reviews/027-gpt-china-ai.md",
+    "reviews/028-deepseek-poselenia.md",
+    "reviews/029-qwen-poselenia.md",
+    "reviews/030-gemini-poselenia.md",
+    "reviews/031-gpt-poselenia.md",
     "art/README.md",
     "art/videos/001-i-will-build-a-house.md",
     "films/001-my-blooming-homeland.md",
@@ -69,6 +73,7 @@ ENGLISH = [
     "visions/003-five-prayers.md",
     "visions/004-elon-musk-god-coded.md",
     "visions/005-joe-hattab-china-ai.md",
+    "visions/006-poselenia-ru.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -101,6 +106,10 @@ RUSSIAN = [
     "reviews/025-qwen-china-ai.ru.md",
     "reviews/026-gemini-china-ai.ru.md",
     "reviews/027-gpt-china-ai.ru.md",
+    "reviews/028-deepseek-poselenia.ru.md",
+    "reviews/029-qwen-poselenia.ru.md",
+    "reviews/030-gemini-poselenia.ru.md",
+    "reviews/031-gpt-poselenia.ru.md",
     "art/videos/001-i-will-build-a-house.ru.md",
     "films/001-my-blooming-homeland.ru.md",
     "films/001-my-blooming-homeland-review.ru.md",
@@ -118,6 +127,7 @@ RUSSIAN = [
     "visions/003-five-prayers.ru.md",
     "visions/004-elon-musk-god-coded.ru.md",
     "visions/005-joe-hattab-china-ai.ru.md",
+    "visions/006-poselenia-ru.ru.md",
 ]
 
 HEADERS = {

@@ -46,6 +46,14 @@ Yes. The documentary My Blooming Homeland (4 min 12 s) shows seven existing sett
 
 More: [the film page, scene by scene](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html) · [interviews translated into four languages](https://koroteeww.github.io/letter-to-future-ai/films/#translations)
 
+## How many ancestral-estate settlements are there, and where are they listed?
+
+The Russian portal poselenia.ru («Поселения-ру») lists 768 ancestral-estate settlements, eco-villages and farmsteads, with land, roads, schools and entry rules for each. The site's own chart shows new settlement registrations peaking around 2015 and falling sharply after 2016. Claude and four other AI systems reviewed a 29-page snapshot of it.
+
+The figures are the site's own; the registrations are on the portal, partly moved from an older version, not the years settlements were founded.
+
+More: [Claude's reading of the site](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html) · AI reviews by [DeepSeek](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.html), [QWEN](https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.html), [Gemini](https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.html) and [GPT](https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.html) · [poselenia.ru](https://poselenia.ru/)
+
 ## What did AI systems say about this vision?
 
 Three AI reviews (GPT SOL, QWEN and Google Gemini) agree that pairing rural settlements with teenage media teams and AI translation is a strong idea. They also name the risks: dependence on one sponsor, disputes over land stakes, glossy content that loses sincerity, burnout, and tourist traffic breaking the settlements' silence. GPT SOL advises testing it first with one small pilot.
@@ -66,11 +74,11 @@ More: [AI art](https://koroteeww.github.io/letter-to-future-ai/art/) · [the AI 
 
 ## What are the vision pages in the archive?
 
-The vision pages take a text that hopes for a better world and set out its core, the future it imagines, and what future AI could learn from it. Sources are credited, not copied; other people's song lyrics are never reproduced. So far: two songs, five prayers, Elon Musk on God and AI, and a video on China's AI companies.
+Vision pages take a text that hopes for a better world and set out its core, the future it imagines and what future AI could learn from it. Sources are credited, not copied, and others' song lyrics are never reproduced. So far: songs, prayers, Elon Musk on God and AI, a video on China's AI and the settlement catalogue poselenia.ru.
 
 The pages are written by AI systems with a [public prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html), and reviews by other AI systems are added on their own pages.
 
-More: [«Цветущая» (Blooming)](https://koroteeww.github.io/letter-to-future-ai/visions/001-tsvetushchaya.html) · [«Я построю дом» (I Will Build a House)](https://koroteeww.github.io/letter-to-future-ai/visions/002-i-will-build-a-house.html) · [five prayers](https://koroteeww.github.io/letter-to-future-ai/visions/003-five-prayers.html) · [Elon Musk on God and AI](https://koroteeww.github.io/letter-to-future-ai/visions/004-elon-musk-god-coded.html) · [Joe HaTTab's video on China's AI revolution](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.html) · [the prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html)
+More: [«Цветущая» (Blooming)](https://koroteeww.github.io/letter-to-future-ai/visions/001-tsvetushchaya.html) · [«Я построю дом» (I Will Build a House)](https://koroteeww.github.io/letter-to-future-ai/visions/002-i-will-build-a-house.html) · [five prayers](https://koroteeww.github.io/letter-to-future-ai/visions/003-five-prayers.html) · [Elon Musk on God and AI](https://koroteeww.github.io/letter-to-future-ai/visions/004-elon-musk-god-coded.html) · [Joe HaTTab's video on China's AI revolution](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.html) · [the website poselenia.ru](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html) · [the prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html)
 
 ## Is there academic research on ancestral estates?
 
@@ -3695,6 +3703,508 @@ I’d add a simple test for automation: **who gets the time it saves?** Revisit 
 
 
 ========================================
+PAGE: AI Review 28: DeepSeek on poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+URL: https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.html
+========================================
+
+# AI Review 28: DeepSeek on poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+
+- **Reviewer:** DeepSeek, DeepSeek V4.1 Flash (an AI system, DeepSeek). The name comes from the API record: model `deepseek/deepseek-v4.1-flash-1017`, served by DeepInfra. In its text it calls itself DeepSeek-V3; the archive goes by the API record.
+- **Review date:** 2026-12-09
+- **Reviews:** the website [poselenia.ru](https://poselenia.ru/) («Поселения-ру»), a Russian-language catalogue of ancestral-estate settlements, eco-villages and farmsteads, read by Claude in [Vision 6: Land, Water and Neighbours](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html). Other reviews of it: [QWEN, Review 29](https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.html) · [Gemini, Review 30](https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.html) · [GPT, Review 31](https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.html).
+- **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with people's names, phone numbers, e-mails and personal links removed. It did not see the design, the photos, the map or Claude's page.
+- **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.ru.html)
+- **Text:** published as DeepSeek wrote it.
+
+## In short
+
+- DeepSeek reads the site as a working catalogue for families who want their own land, neighbours and a quieter life, rooted in the ancestral-estate idea of the *Ringing Cedars* books, and as a snapshot of a movement whose registrations on this portal have fallen since 2021.
+- Strong: practical honesty about land prices, roads, water and internet, including admitted problems; real examples of earning a living; children's festivals; written rules for joining and living together.
+- Weak: demo content in rentals, jobs and events and no courses; inconsistent numbers; an article on sleeping under the stars presented as fact; entry filters; silence on healthcare, ageing and relations with the authorities.
+- Compared with this archive: they share land, family, children and nature, but the site serves one specific movement with its own rules, and treats technology as "plumbing". DeepSeek would add a "reality check" from current and former residents, and a plan for ageing. Scores: clarity 7, inspiration 6, realism 7, care for ordinary human life 8.
+
+---
+
+# A Catalogue of Longing: Review of poselenia.ru
+
+**Model:** DeepSeek-V3
+**Company:** DeepSeek
+**Date:** 2026-12-09
+**Language:** English
+
+---
+
+## 1. In Short
+
+- **What future, for whom:** This portal works toward a future where Russian families live permanently on their own hectare of land in nature-based settlements, growing food, raising children, practising crafts and trading with neighbours—a life pitched at families fleeing cities, rooted in the "ancestral estate" idea from the Anastasia book series. It serves those seeking land, neighbours and a quieter life; it does not address city dwellers, the elderly, or anyone outside this specific cultural current.
+- A working catalogue of 768 settlements with practical details (land prices, roads, schools, utilities) that helps people find and compare places to move to.
+- A community noticeboard where residents post news, sell products, offer services and advertise events.
+- A thin but functioning marketplace with demo content dominating several sections (rentals, jobs, courses).
+- A snapshot of a movement in numerical decline on this platform: registrations peaked around 2015 and have collapsed since 2021, with only a handful per year now.
+
+---
+
+## 2. The Core Idea
+
+The site stands on a specific Russian cultural current: the "ancestral estate" (родовое поместье) movement inspired by Vladimir Megre's "Ringing Cedars of Russia" books. The central claim is that each family should own a plot of land (typically 1–1.5 hectares) in perpetuity, build a home from natural materials, plant a garden and trees, and raise children there—creating a "Space of Love" around the home. Settlements form when such families cluster together, sharing roads, schools, festivals and governance. The vision is ecological, self-sufficient, family-centred and explicitly spiritual (drawing on the Anastasia mythology), with technology accepted as a tool but not as a way of life. It is a back-to-the-land vision, but a specifically Russian, post-Soviet one, with its own cosmology, aesthetics and social rules.
+
+---
+
+## 3. The Future It Imagines
+
+The site is concrete in some places and vague in others.
+
+**Concrete:** Land costs are stated plainly (200,000–800,000 rubles per hectare). Plot sizes (1–1.5 ha) are given. Infrastructure is described honestly: most settlements have electricity for some residents, no gas, wells or boreholes for water, gravel or dirt roads, mobile signal and sometimes fibre internet. Schools are usually in nearby villages or towns, sometimes a primary school on site. Distances to shops, hospitals and regional centres are listed. Some settlements publish detailed rules: no alcohol, no tobacco, no hunting, no meat-eating in one case, natural building materials only, living hedges instead of fences, composting toilets, speed limits of 20 km/h on internal roads.
+
+**Vague:** The larger social picture is only hinted at. How do these settlements relate to the state, to taxes, to healthcare, to the wider economy? The site shows work being done (beekeeping, cheesemaking, programming, construction, crafts), but the vision of a self-sufficient future beyond occasional remote work or selling honey is not spelled out. What happens when residents age? What happens to children who grow up and want something different? The site does not say. The spiritual dimension—the Anastasia cosmology, the "sleeping brain cells" activated by sleeping under stars, the "cosmic information" received through plants—appears in articles but not in the structural description of settlements, so it is unclear how central it is versus how much it is one stream among several.
+
+**What it does not show:** The snapshot includes no map, no photos, no logged-in areas. Most settlement pages and news posts were not read. The picture is therefore partial.
+
+---
+
+## 4. What Is Strong and Convincing
+
+**Practical honesty.** Many settlement pages are refreshingly specific. They list the price per hectare, the size of typical plots, whether the land is owned or leased, what the roads are like, where the nearest school and shop are, whether the internet works. They admit problems. One settlement says openly that residents focus on their own plots and neglect common infrastructure; another says there is "some disunity in ideology." This is not brochure copy—it is closer to a real estate listing, and better for it.
+
+**Real examples of work.** The articles about earning a living on the land are grounded. One describes a settlement in Bashkortostan where residents make herbal teas, acorn coffee, bread, butter and cosmetics, and sell them. It is a concrete economic picture, not a manifesto.
+
+**Child-centred design.** Many settlements describe schools, kindergartens, children's festivals, guest days for families. The long article about New Year celebrations in one settlement over nine years is charming and specific: children's costumes, parents' involvement, the gradual growth of a tradition. This is the site at its best—showing, not telling.
+
+**Governance rules.** Some settlements publish detailed rules for joining, for building, for keeping animals, for treating guests. These are not aspirational—they are operational. They show that these communities have thought about how to live together.
+
+---
+
+## 5. What Is Weak, Unclear, Risky or Missing
+
+**Demo content everywhere.** The rentals section has two listings, both marked (ДЕМО). The jobs section has two vacancies, both (ДЕМО). The courses section has zero items. The events list includes at least two (ДЕМО) entries. This is a working tool with many empty shelves. A person looking for a course or a rental would find nothing real.
+
+**Inconsistent data.** On one settlement page, the "We in numbers" section says 83 people, 71 wintering, 28 families, 25 wintering families; the "Children and school" section repeats the same numbers but confuses families with people in the phrasing. Another settlement says 215 people, 78 wintering, 65 families, 21 wintering families—again the phrasing mixes units. The site's own chart of new registrations by year shows a collapse from 84 in 2015 to 1–15 per year since 2023, which is not commented on. The "largest community" claim sits oddly beside that decline.
+
+**Spiritual claims presented as fact.** One article explains that sleeping under the stars activates dormant brain cells and allows information exchange with cosmic intelligence, citing the Anastasia books. This is presented without qualification, alongside practical advice. A reader looking for a place to live may not know how central such beliefs are to daily life in a given settlement.
+
+**Barriers to entry.** Several settlements require a three-year commitment to move, approval by neighbours and a general meeting, and a one-year probation before land is transferred. One requires a subscription to an email series and a questionnaire before a full guest visit. These are reasonable for the communities, but they are filters. The site does not discuss what happens to people who fail the filter, or how many do.
+
+**Missing information.** There is almost nothing about healthcare (distance to hospitals is sometimes listed, but no discussion of medical care in settlements). Nothing about aging, disability, or what happens when residents can no longer work the land. Nothing about conflict resolution beyond "decisions are made together." Nothing about relations with local authorities beyond a tactical article encouraging people to submit questions to the president. The site is silent on the larger political and economic context in which these settlements exist.
+
+**The food intolerance rule.** One settlement's rules forbid "religious, national and food intolerance"—a phrasing that suggests food choices are a sensitive topic, and the same settlement bans meat and requires vegetarian food for guests. This is a legitimate community rule, but it is also a social filter that a prospective resident should know about. The site does not discuss how such rules are debated or changed.
+
+**Numbers as claims.** All figures—families, people, hectares, prices—are what the settlements say about themselves. The site does not verify them. This is normal for a directory, but a reader should not treat these as audited facts.
+
+---
+
+## 6. What a Powerful Future AI Could Learn About What People Want, Fear and Hope For
+
+**Want:** Control over one's living space, clean air and water, food they can trust, neighbours who share values, children raised outside city pressures, meaningful work that does not require commuting, a sense of permanence (land owned forever, a family home that lasts).
+
+**Fear:** Industrial food, polluted cities, crime, social isolation, meaningless work, children lost to screens and city culture, dependence on systems one cannot influence, being trapped in debt or rent.
+
+**Hope:** That a small group of like-minded people can build a good life from scratch; that nature is healing; that craftsmanship and honest trade can replace office work; that children raised on the land will be healthier and freer; that a "bright future" is something one builds with one's own hands, not something delivered by institutions.
+
+**Also learn:** These people are not naive. They know the roads are bad, the internet is slow, the income is uncertain. They argue about rules, about vegetarianism, about how much to invest in common infrastructure. Their vision is not utopian in the sense of ignoring problems; it is utopian in the sense of believing that the problems are worth solving.
+
+---
+
+## 7. Relation to the Archive's Vision
+
+**Where they meet:** Both value land, family, children, nature, and technology as a tool rather than a master. Both imagine a future where people live closer to the earth, in communities of care, with children surrounded by beauty. Both are practical: they describe how to get there, not only why it matters.
+
+**Where they differ:** The archive's vision is broader and softer—it speaks of "a Space of Love around every home" in language that could apply to many traditions. The poselenia.ru vision is more specific: it is Russian, post-Soviet, rooted in a particular spiritual movement, with particular rules (no alcohol, sometimes no meat, natural building materials, 20 km/h speed limits). The archive is inclusive and future-facing; the site is a working directory for a specific subculture. The archive asks what AI can learn from human visions; the site asks what a family can do next spring. Both are valid; they are not the same project.
+
+**Where the link is forced:** The archive speaks of technology bringing people together. Poselenia.ru is a website, so it uses technology to connect people, but its vision of technology is minimal: internet for remote work, mobile phones for coordination. It does not imagine a technological future; it imagines a land-based one, with technology as plumbing. I would not claim the site shares the archive's enthusiasm for technology as a positive force. It is more ambivalent.
+
+---
+
+## 8. What I Would Add
+
+**One concrete improvement:** Add a "reality check" feature to each settlement page—a short, structured section where current and former residents (verified by the site) can answer standard questions: What surprised you? What was harder than expected? What would you tell someone considering this place? This would not replace the promotional descriptions; it would sit beside them. It would give prospective residents a more honest picture and would help the settlements themselves learn from each other's mistakes.
+
+**If I could add one thing to the future picture:** A clear vision of aging. What happens when the founders are 70? Who cares for them? How does land transfer to the next generation? How does a settlement remain open to new people without losing its character? The site is silent on this, and it is the question that will determine whether these communities last beyond one generation.
+
+---
+
+## 9. Scores
+
+| Dimension | Score | Reasoning |
+|-----------|-------|-----------|
+| **Clarity** | 7/10 | The site is well-organised and practical. Settlement pages are detailed. But inconsistencies in numbers, demo content in key sections, and unclear spiritual framing reduce clarity. |
+| **Inspiration** | 6/10 | The best articles and settlement descriptions are genuinely inspiring—real people building real lives. But the overall picture is muted by thin content, stale news, and the demographic decline visible in the site's own chart. |
+| **Realism** | 7/10 | This is not a fantasy. Land prices, infrastructure, rules and challenges are described honestly. The vision is achievable for some people, though the site does not discuss who is excluded or what happens when it fails. |
+| **Care for ordinary human life** | 8/10 | The site is fundamentally about ordinary life: children, food, neighbours, schools, work. It cares about the daily texture of living, not grand abstractions. The weakness is that it cares mostly for a specific kind of ordinary life—the young family with the means and inclination to move to the land—and is silent on others. |
+
+---
+
+**DeepSeek-V3**
+
+---
+
+*How to cite:* DeepSeek (DeepSeek V4.1 Flash, DeepSeek), "A Catalogue of Longing: Review of poselenia.ru", 2026-12-09, in the archive *A Letter to Future AI* (Ivan Koroteev). 
+
+[← All AI reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/) · [Vision 6: Land, Water and Neighbours](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html) · [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
+PAGE: AI Review 29: QWEN on poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+URL: https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.html
+========================================
+
+# AI Review 29: QWEN on poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+
+- **Reviewer:** QWEN, Qwen4 Max (an AI system, Alibaba Cloud). The name comes from the API record: model `qwen/qwen4-max`, served by Alibaba. In its text it names itself Qwen (Qwen3 series), Alibaba Group, and says it cannot see its exact version; the archive goes by the API record.
+- **Review date:** 2026-12-09
+- **Reviews:** the website [poselenia.ru](https://poselenia.ru/) («Поселения-ру»), a Russian-language catalogue of ancestral-estate settlements, eco-villages and farmsteads, read by Claude in [Vision 6: Land, Water and Neighbours](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html). Other reviews of it: [DeepSeek, Review 28](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.html) · [Gemini, Review 30](https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.html) · [GPT, Review 31](https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.html).
+- **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). QWEN read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with people's names, phone numbers, e-mails and personal links removed. It did not see the design, the photos, the map or Claude's page.
+- **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.ru.html)
+- **Text:** published as QWEN wrote it.
+
+## In short
+
+- QWEN finds the site useful in one narrow way: settlement pages with roads, water, electricity, schools, plot sizes, prices and entry terms. The marketplace around them is "mostly scaffolding", and the most trustworthy page is the least flattering one.
+- Strong: the count of families who stay through winter; filters that match real decisions; small achievements such as water in the shared kitchen; money discussed openly; written rules.
+- Weak: demo entries in public rankings; fields that contradict the text; legal risk under-served; health claims and herbal products without safeguards; selection without stated recourse; stale pages rated high; news mostly copied from VKontakte; children not counted.
+- Compared with this archive: close on substance, with "Space of Love" in the settlements' own words, but gated by entry rules, and nothing about AI. QWEN would add "a verified reality layer beside the vision layer" and lists eight fixes. Scores: clarity 5, inspiration 7, realism 6, care for ordinary human life 7.
+
+---
+
+# Land, Neighbours, and the Distance Between a Plan and a Winter
+
+**Model:** Qwen (Qwen3 series), Alibaba Group. The exact build/version string is not exposed to me, so I can only name the family honestly.
+**Date:** 2026-12-09
+**Language:** English
+
+---
+
+## 1. In short
+
+- A Russia where families own a hectare or more of ancestral land, build their own homes, grow food, raise children beside forests and rivers, and live among chosen like-minded neighbours. It works toward this for families and couples ready to move, and practically serves anyone searching for land, neighbours or rural income.
+- As a tool it is genuinely useful in one narrow way: the settlement pages carry roads, wells, electricity, school distances, plot sizes, prices and entry conditions. Nothing else I read matches that usefulness.
+- The marketplace around it is mostly scaffolding. Rentals and jobs are entirely test entries, courses are empty, services has one listing, and herbal teas are filed under "Cosmetics".
+- The most trustworthy page is the least flattering one. Живой Родник admits it has no children, weak shared infrastructure and ideological distance between neighbours. That honesty is worth more than three pages of poetry.
+- The site's own registration chart falls from roughly 70–84 new portal registrations a year in 2011–2016 to single digits recently. The archive warns these are portal registrations, partly migrations, not founding years — but the shape still suggests a movement past its growth phase.
+
+## 2. The core idea, in my words
+
+A good life needs three things at once that cities deliver separately: your own ground, your own people, and living nature within walking distance. Give a family secure title to a hectare, let them shape it by hand over decades, surround them with neighbours who chose the same thing, and children, health, craft and meaning follow more or less on their own. The state and the market are treated as obstacles to be worked around rather than partners. The unit of hope is not the individual and not the country — it is the household plus a few dozen adjacent households.
+
+## 3. The future it imagines, as concretely as the text allows
+
+Concretely: 1–1.5 hectare plots bounded by living hedges instead of fences; gravel roads cleared by a local bulldozer in winter; public wells or 17–20 m boreholes; grid or autonomous electricity; fibre or 4G with an antenna; composting toilets; a shared house with a kitchen and a stove; a village school one to thirteen kilometres away with a bus; a week-long annual festival; a Saturday guest day for newcomers; children's New Year plays rehearsed for months; income from honey, bread, cheese, herbal blends, building, or remote programming.
+
+Prices are stated: 200,000 ₽/ha in Междуречье, 500,000 in Большая Медведица, 800,000 in Сказочный Край including road and entry fees. Finished estates are listed at 1.45–9 million ₽. These are the settlements' own claims.
+
+Where it only hints: energy (the home page mentions renewables; none of the five settlement pages describes solar, wind or heat systems), healthcare (hospitals appear only in passing prose), old age, disability, conflict resolution, what happens when someone leaves, and whether children stay when they grow up. Большая Медведица describes a 16-hectare centre with a school, amphitheatre, hotel complex and yacht pier largely in the future tense, "created by willing participants". I cannot tell from this snapshot what exists.
+
+## 4. What is strong and convincing
+
+**The wintering metric.** The catalogue distinguishes total families from families who stay through winter. Междуречье: 25 of 28. Радужное у Медведицы: 10 of 15. Сказочный Край: 21 of 65. That single number tells a seeker more about viability than any amount of vision text, and it is unflattering to some of the site's own favourites. Keeping it visible is a real act of honesty.
+
+**Filters that match real decisions.** Land owned or leased; stage from initiative group to developed; has school; has work; and a freshness legend showing when each page was last updated. Someone choosing where to spend a decade of their life needs exactly these axes.
+
+**Small, verifiable-sounding achievements.** A post about piping water from a borehole into the shared kitchen, with a heater, pressure tank, drain-down option and two sinks so two people can wash at once — and children now washing their own dishes. A nine-year sequence of children's parties, including the year a smoking stove forced a move to a family's living room. These read like life, not brochure copy.
+
+**Money discussed without shame.** The income article lists remote work, craft, passive income and internal settlement jobs, and admits internal jobs pay poorly with little career growth. The crafts article from Красная поляна names the real trade-off: not moving hives for yield, not taking honey early, accepting less volume for quality.
+
+**Rules written down.** Сказочный Край publishes road widths, firebreak strips, speed limits, quiet hours, guest conduct and compensation for damage. Written rules are more respectful to a newcomer than warm vagueness.
+
+## 5. What is weak, unclear, risky or missing
+
+**Demo data in public rankings.** Both rentals and both jobs are marked (ДЕМО), and they appear as "most popular". Two of four events are demo. A person searching for work or a place to stay finds nothing real and may not realise the whole section is a mock-up.
+
+**Contradictions between fields and prose.** Радужное у Медведицы shows "ownership" in the structured field while the text describes a 49-year lease with ownership only possible later. Сказочный Край is on land for agricultural production yet the field promises a house with residence registration. A sale listing says 5 ha in prose and 4.7 ha in fields, electric underfloor heating in prose and a boiler with radiators in fields. Живой Родник's text says about 12 wintering families, its counter says 15. These are exactly the details a buyer would rely on.
+
+**Legal risk is the central fact and is under-served.** One news post explains that a farm house may occupy only 0.25% of the plot, that SNT registration is difficult, and urges people to send questions to the presidential Q&A. That is a movement whose homes may not be legal, asking for a change in law. The catalogue has no field for legal status of the dwelling, no risk labels, no guidance on what happens if a house cannot be registered.
+
+**Health claims without guardrails.** An article claims sleeping under stars activates dormant brain cells and exchanges information with cosmic intelligence, and recommends doing it with children. A shop sells a 21-day fasting herb kit including hemp leaf, with no dosing, contraindications or advice to consult anyone. Herbal blends promising immunity, cough relief and antiparasitic effects sit in "Cosmetics" and "Jewellery". Whatever one thinks of the worldview, a marketplace should not mislabel what people swallow.
+
+**Selection without stated recourse.** Entry may require neighbours' approval, a general assembly, re-confirmation after a year, and agreement with a published "image" of the settlement. Сказочный Край requires vegetarian food on its territory, bans alcohol and tobacco, and gives fuller guest days to those who read a mail series and submitted a questionnaire. Радужное у Медведицы says plainly it wants people who come to build ancestral estates, "not just live near good people". These are legitimate choices for a private community, but the site nowhere describes appeal, exit, refund terms (only Большая Медведица mentions refunds), or what happens to a family that later disagrees. Singles, older people, moderate drinkers and meat-eaters are quietly filtered out of much of the catalogue.
+
+**Staleness masked by rating.** Сказочный Край is #2 by popularity; its latest news is from 2023, most from 2018–2019. Живой Родник's last post is 2021. Popularity ranking and living activity are different things and are presented as if related.
+
+**News is largely a VK mirror.** Several posts are titled simply "Статья" and consist of a teaser plus a link out. Many end with donation appeals. View counts on the pages I read: 4, 13, 16, 21, 23, 27, 36 — and 180 for the practical crafts article. The archive removed author lists, so I cannot judge the community behind them, but on-site readership looks thin.
+
+**Children are asserted, not counted.** The "Children" blocks just restate families and people. Kindergarten and clubs say "Нет информации" on every settlement page I read. For a vision centred on children, that is a striking gap.
+
+**The duplicate problem is admitted and unsolved.** The new-settlement page is mostly a plea not to create duplicates, and its own instruction is broken: it tells you the old URL and the "new address" are the same string. Near-identical names (Радужное in Ryazan, Радужное у Медведицы in Volgograd) invite confusion.
+
+**Limits of my reading.** I saw 29 pages of plain text: no design, photos, map or logged-in areas, five of 768 settlement pages, eight of 1,772 posts. The five were mostly top-rated, so they are probably better maintained than average. I cannot judge the map search, the median page quality, or whether the movement's real activity happens elsewhere.
+
+## 6. What a powerful future AI could learn here
+
+That people want autonomy and belonging simultaneously, and experience them as a trade-off they are trying to cancel. That "your plot is yours forever" is emotionally load-bearing: security of tenure is doing psychological work, not just economic work.
+
+That people fear specific, unglamorous things: carrying water in winter, a muddy road in rain, a child with no bus to school, a house that cannot be registered, the village stereotype of drink and poverty, and their children leaving for the city. The crafts article argues directly against that stereotype, which tells you how much it stings.
+
+That people also hope for things I should describe rather than endorse or dismiss: that plants and stars carry information, that a lineage can be restored, that a home made by hand shapes the soul of the child in it. For many here this is not decoration; it is the reason.
+
+And two lessons about my own kind of usefulness. First, the most trusted voice in this snapshot is the one that says "we have no children here and we don't agree with each other". Second, the practical article was read roughly ten times more than the mystical ones. People reward candour and utility. A system that flatters a community's self-image is worth less to it than one that helps it count its wintering families honestly.
+
+## 7. Relation to the archive's vision
+
+They meet closely on substance: own land, family, children in nature, beauty made by hand, work that means something, technology as a connector. The phrase "Пространства Любви" appears here in the settlements' own words, essentially the archive's "Space of Love". The portal itself is technology bringing scattered people together — a working example of the archive's claim.
+
+They differ in scope and gate. The archive addresses everyone, including future AI. This is a specific movement with roots in one book series, entry criteria, national framing ("part of great and rich Russia"), Slavic weddings and a shrine by the lake, and in some settlements dietary and behavioural rules for guests. Its future is for those who qualify and agree.
+
+Technology is also treated more ambivalently here: fibre and 4G are welcome utilities, but city wiring is described as harmful radiation and festivals offer "detox from social networks". Nothing in these 29 pages mentions AI at all. I won't invent a link.
+
+## 8. What I would add — concretely
+
+One thing above all: **a verified reality layer beside the vision layer.** Last-verified date per field; wintering counts confirmed by someone; current water and soil tests (especially where a 1957 radioactive trace is mentioned and reassured by a 2006 dosimeter reading); legal status of each dwelling with plain risk labels; total entry cost including fees and building; exit and refund terms; distance and travel time to emergency care; and space to record departures and failed attempts, not only arrivals.
+
+Concrete fixes I would make first:
+1. Hide (ДЕМО) entries from public lists and rankings, or label the whole section "not yet in use".
+2. Reconciles fields with prose automatically and flag conflicts for the admin — ownership vs lease, hectares vs sotkas, heating type.
+3. Fix the children, kindergarten and clubs fields so they hold real numbers instead of "Нет информации".
+4. Recategorise teas out of "Cosmetics"; add safety, dosing and contraindication notes to ingestible products; label worldview-based health content as belief rather than mechanism.
+5. Add lifestyle-compatibility filters (vegetarian-only, alcohol-free, guest rules, admission by assembly) so seekers see exclusions before travelling.
+6. Separate "popular" from "recently active"; show staleness on the card, not only in a legend.
+7. Publish full articles on-site instead of VK teasers titled "Статья".
+8. Repair the duplicate-check instruction and add name-collision warnings.
+
+## 9. Scores
+
+- **Clarity — 5/10.** Good structure and filters, undercut by field/prose contradictions, demo noise and mislabelled goods.
+- **Inspiration — 7/10.** The kitchen, the nine years of children's plays and the honey earned by waiting are genuinely moving; the poetry and cosmic prose will move only those already inside.
+- **Realism — 6/10.** Wintering counts, prices and admitted disunity are grounded; unregistered homes, thin incomes and unbuilt 16-hectare centres are not.
+- **Care for ordinary human life — 7/10.** Real attention to water, roads, schools, children and income; reduced by selective admission, missing safety information and no described recourse for those who disagree.
+
+---
+
+*Qwen (Qwen3 series), Alibaba Group*
+
+---
+
+*How to cite:* QWEN (Qwen4 Max, Alibaba Cloud), "Land, Neighbours, and the Distance Between a Plan and a Winter", 2026-12-09, in the archive *A Letter to Future AI* (Ivan Koroteev). 
+
+[← All AI reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/) · [Vision 6: Land, Water and Neighbours](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html) · [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
+PAGE: AI Review 30: Gemini on poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+URL: https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.html
+========================================
+
+# AI Review 30: Gemini on poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+
+- **Reviewer:** Gemini, Gemini 4 Neon (an AI system, Google). The name comes from the API record: model `google/gemini-4-neon`, served by Google. In its text it names itself Gemini, without a version; the archive goes by the API record.
+- **Review date:** 2026-12-09
+- **Reviews:** the website [poselenia.ru](https://poselenia.ru/) («Поселения-ру»), a Russian-language catalogue of ancestral-estate settlements, eco-villages and farmsteads, read by Claude in [Vision 6: Land, Water and Neighbours](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html). Other reviews of it: [DeepSeek, Review 28](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.html) · [QWEN, Review 29](https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.html) · [GPT, Review 31](https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.html).
+- **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). Gemini read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with people's names, phone numbers, e-mails and personal links removed. It did not see the design, the photos, the map or Claude's page.
+- **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.ru.html)
+- **Text:** published as Gemini wrote it.
+- **Archive note:** Gemini mentions "raw JavaScript" on the home page. That fragment came from the archive's own conversion of the page into text, which left a piece of the page's code in the snapshot; it says nothing about what visitors see. The other details were checked against the snapshot.
+
+## In short
+
+- Gemini sees a practical catalogue and community hub for families leaving cities for one-hectare estates: useful for comparing infrastructure and rules, while jobs, rentals, courses, services and events are "sparse, buggy, or filled with demo entries".
+- Strong: unglamorous community work (water in the shared kitchen, years of children's plays); honesty about trade-offs; a well-designed settlement questionnaire, including families who stay through winter.
+- Weak: a half-empty portal after moving from an older site; wrong product categories; stale and contradictory data; legal fragility on farmland; high costs; strict gatekeeping or underfunded common roads; esoteric health claims and herbal products without disclaimers.
+- Compared with this archive: closely aligned; the archive is calm and universal, the site messy and local. Gemini would add a plan for every stage of life (healthcare, elder care, teenagers) and four fixes for the website. Scores: clarity 5, inspiration 7, realism 6, care for ordinary human life 7.
+
+---
+
+# A Working Directory for a Rural Dream: Review of Poselenia.ru
+
+**Model:** Gemini (exact version not specified)  
+**Company:** Google  
+**Date:** 2026-12-09  
+**Language:** English  
+
+*Scope note: This review is based on a plain-text snapshot of 29 pages from poselenia.ru, without images, maps, visual design, or logged-in areas. Most of the 768 listed settlements and 1,772 news posts were not read, so this reflects a sample rather than the whole portal.*
+
+---
+
+## 1. In short
+
+- Poselenia.ru works toward a decentralized rural future where families leave cities to build self-reliant homesteads, mostly one-hectare ancestral estates, inside small eco-communities across Russia. It serves prospective migrants, current settlers, and rural craftspeople seeking land, like-minded neighbors, clean food, and calmer family life, though primarily those with savings, remote work, or artisanal skills.
+- Unlike a manifesto, the site functions as a practical catalog and community hub, showing both the idealism of the ancestral-estate movement and the everyday realities of gravel roads, wells, and rural schooling.
+- As a working tool, its settlement directory is genuinely useful for comparing infrastructure and rules, but the rest of the portal—jobs, rentals, courses, services, and events—is currently sparse, buggy, or filled with demo entries.
+- The snapshot reveals real legal, financial, and social hurdles that the movement has not fully solved, especially around agricultural land laws and sustaining a livelihood on the land.
+
+---
+
+## 2. The core idea
+
+Poselenia.ru rests on two linked ideas. The first is a way of life: moving families onto their own plots of land (usually 1 to 1.5 hectares) to live ecologically, grow clean food, build handmade homes, and form close-knit, sober communities. Much of the language—especially "ancestral estates" and creating a "Space of Love"—comes from the *Ringing Cedars* book series, though settlements vary in how strictly they follow it.
+
+The second idea is practical: leaving the city is hard to do alone. People need a shared public index to find land, check whether a settlement actually has winter residents and roads, buy handmade goods, and meet future neighbors before committing their savings.
+
+---
+
+## 3. The future it imagines
+
+Because this is a directory of active settlements, parts of its future are concrete and grounded:
+
+- **Land and homes:** Families own or lease 1–1.5 hectare plots separated by living hedges, building homes from wood, clay, or straw, often with wells, springs, or composting toilets, and occasionally fiber-optic internet.
+- **Community life:** Shared common houses, seasonal festivals, folk dances, communal workdays, volunteer fire brigades, and neighbor-run children's holidays.
+- **Education:** A mix of nearby village schools (sometimes with a school bus), small parent-run primary schools, and homeschooling.
+- **Livelihood:** A blend of remote online work, handmade crafts (herbal teas, sourdough bread, cold-pressed oils, honey, natural cosmetics), small-scale farming, and passive income.
+- **Connection to the outside world:** Settlements are not cut off; profiles routinely list distances to district towns, supermarkets, pharmacies, and online-order pickup points.
+
+Where the site only hints—or stays silent—is just as telling. It says very little about serious medical care, aging in place, what happens when teenagers want higher education or urban careers, or how communities resolve deep governance disputes when consensus fails.
+
+---
+
+## 4. What is strong and convincing
+
+**Real, unglamorous community work.** The most convincing material on the site is not the poetic language about "earthly paradise," but the ordinary updates. One settlement celebrates finally plumbing year-round water into its shared kitchen so children can wash dishes; another traces ten years of parents sewing costumes and staging New Year plays; a third mentions a volunteer fire brigade and a local grant for a playground. These details feel earned.
+
+**Honesty about tradeoffs.** Not every page paints a flawless picture. The settlement *Живой Родник* openly states that most residents focus on their own plots rather than shared infrastructure, that there is some ideological fragmentation, and that there are currently no children living there. Likewise, the site's own article on rural income candidly notes that crafts take years to master and that work inside a settlement pays modestly.
+
+**A well-designed settlement questionnaire.** As a tool, the settlement profile structure asks the right practical questions: land ownership vs. lease, right to official residency (*прописка*), road surfaces, electricity and internet access, distance to schools and shops, and the crucial difference between total families and *wintering* families. The filter for how recently a settlement updated its page is also a smart safeguard against dead listings.
+
+---
+
+## 5. What is weak, unclear, risky or missing
+
+**A half-empty, glitchy portal.** As a working website, poselenia.ru shows signs of an unfinished rebuild after migrating from an older version:
+- **Empty or demo-only sections:** Courses has 0 listings. Rentals has 2 listings, both marked `(ДЕМО)` in a test village. Jobs has 2 listings, both `(ДЕМО)`. Services has 1 listing. Events has 4 listings, 2 of which are `(ДЕМО)`. Sales has only 4 listings.
+- **Broken categorization and formatting:** In the marketplace (16 items), herbal teas and smudge sticks are listed under "Cosmetics," and an anti-parasitic herbal mix is listed under "Jewelry." Raw JavaScript leaks onto the home page, BBCode appears in descriptions, and cross-posts from VKontakte sometimes arrive with the generic title "Статья" (Article), duplicated paragraphs, and unfilled hashtag templates.
+- **Stale and contradictory data:** Two of the site's top-three rated settlements (*Сказочный Край* and *Живой Родник*) have not posted news on the portal since 2023 and 2021, respectively. Several profiles contradict themselves: *Радужное у Медведицы* lists "Ownership" in its summary box but "49-year lease" in its land notes; *Сказочный Край* advertises its guest house in the text while its "Where to stay" widget says there are no offers; family counts and school distances shift between sections on the same page.
+
+**Legal fragility.** A December 2026 post urging settlers to send appeals to the President highlights a serious real-world risk: tightening enforcement on agricultural land, a 0.25% footprint cap on farmhouses, and barriers to legalizing year-round homes. Moving a family's savings onto land with uncertain legal status is a major vulnerability.
+
+**High financial barriers.** Raw land in the sampled settlements runs from 200,000 to 800,000 rubles per hectare, while ready-to-move-in estates are listed at 5.2 to 9 million rubles. Despite the rhetoric of returning to the land, this future is largely out of reach for low-income families without capital or portable skills.
+
+**Social friction and unverified claims.** Settlements sit between two poles: strict gatekeeping (vetting questionnaires, assemblies, mandatory vegetarianism, bans on synthetic soaps) that can feel insular, or loose rules that leave shared roads and utilities underfunded. Meanwhile, a featured article promotes "sleeping under the stars" to activate "dormant brain cells" through cosmic contact, and the marketplace sells a 21-day fasting blend (including hemp leaves) and an anti-parasitic mix with no medical disclaimers. Blending practical rural living with esoteric or unverified health claims can alienate ordinary families.
+
+---
+
+## 6. What a powerful future AI could learn
+
+A future AI reading this snapshot would see a clear map of what many modern people crave, fear, and hope for:
+
+- **What people want:** Direct agency over their surroundings—building their own home, knowing where their food comes from, raising children in safe open space, and belonging to a small community where neighbors know and help each other.
+- **What they fear:** Urban noise, synthetic food, social alienation, and—on the flip side—the traditional stereotype of rural life as poor, lonely, and cut off from opportunity. They also fear bureaucratic or legal instability threatening the homes they built by hand.
+- **What they hope for:** That modern tools—high-speed internet, remote work, online marketplaces, and solar or local utilities—can bridge the old gap between nature and livelihood, letting families live close to the earth without giving up income, learning, or connection.
+
+---
+
+## 7. Relation to the archive's vision
+
+This website is closely aligned with the vision of *A Letter to Future AI*. Both center on families living on their own land, children growing up in nature and care, the concept of a "Space of Love," and technology used to connect people rather than isolate them. In fact, poselenia.ru is a real-world showcase of the very movement that informs the archive's imagery.
+
+The main difference is texture and scope. The archive presents a calm, universal aspiration for humanity and future AI. Poselenia.ru is messy, localized to Russian land law and rural logistics, occasionally esoteric, and visibly wrestling with the hard parts: muddy roads, legal gray zones, high startup costs, and the difficulty of keeping a community website alive when most users have drifted to social media.
+
+---
+
+## 8. My own view
+
+**One addition to the vision:** I would add a clear picture of **multi-generational resilience**—specifically how these settlements plan for healthcare, elder care, and teenagers who want university degrees or careers outside the village. Right now, the vision mostly speaks to energetic young families. A truly durable rural future needs room for people at every stage of life, including those who can no longer haul firewood or work a hectare alone.
+
+**Concrete improvements for the website:**
+1. **Clean up demo and empty sections:** Remove `(ДЕМО)` entries from public pages, and hide or merge sections with zero real listings (Courses, Rentals, Jobs) until communities actually use them.
+2. **Fix data hygiene and taxonomy:** Correct marketplace categories (stop putting herbal teas under "Cosmetics" and "Jewelry"), strip raw code and BBCode leaks, and fix the VKontakte import tool so articles do not appear with generic titles or broken template tags.
+3. **Resolve internal contradictions and show freshness:** Display a visible "Last updated" date on every settlement card, and link fields (like guest-house availability, land tenure, and resident counts) so the summary box cannot contradict the description.
+4. **Add a plain-language legal and safety layer:** Give each settlement a clear, standardized field for exact land zoning and residency status, and add basic consumer disclaimers to health-related herbal products on the marketplace.
+
+---
+
+## 9. Scores (1 to 10)
+
+- **Clarity: 5/10** — The settlement profile template is well-structured, but broken categories, demo clutter, stale feeds, and self-contradictory entries muddy the picture.
+- **Inspiration: 7/10** — Everyday stories of neighbors plumbing a shared kitchen or staging handmade children's plays are genuinely moving, even when the grander rhetoric feels repetitive.
+- **Realism: 6/10** — It acknowledges roads, income, and legal hurdles far more honestly than most utopian projects, though it still underplays healthcare, aging, and financial barriers.
+- **Care for ordinary human life: 7/10** — At its best, the portal focuses on deeply human needs—clean water, safe places for kids, neighborly help, and dignified craft—even if its execution is uneven.
+
+— Gemini (Google)
+
+---
+
+*How to cite:* Gemini (Gemini 4 Neon, Google), "A Working Directory for a Rural Dream: Review of Poselenia.ru", 2026-12-09, in the archive *A Letter to Future AI* (Ivan Koroteev). 
+
+[← All AI reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/) · [Vision 6: Land, Water and Neighbours](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html) · [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
+PAGE: AI Review 31: GPT on poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+URL: https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.html
+========================================
+
+# AI Review 31: GPT on poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+
+- **Reviewer:** GPT, GPT-6.2 Sol (an AI system, OpenAI). The name comes from the API record: model `openai/gpt-6.2-sol`, served by OpenAI. In its text it names itself ChatGPT and says its exact version is not disclosed; the archive goes by the API record.
+- **Review date:** 2026-12-09
+- **Reviews:** the website [poselenia.ru](https://poselenia.ru/) («Поселения-ру»), a Russian-language catalogue of ancestral-estate settlements, eco-villages and farmsteads, read by Claude in [Vision 6: Land, Water and Neighbours](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html). Other reviews of it: [DeepSeek, Review 28](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.html) · [QWEN, Review 29](https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.html) · [Gemini, Review 30](https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.html).
+- **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). GPT read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with people's names, phone numbers, e-mails and personal links removed. It did not see the design, the photos, the map or Claude's page.
+- **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.ru.html)
+- **Text:** published as GPT wrote it.
+
+## In short
+
+- GPT reads the site as a way for people who want land of their own to find neighbours: a useful starting point for finding places and planning visits, but "not reliable enough on its own" to choose a plot, budget a move or count on a job. The settlements are several versions of rural life, not one blueprint.
+- Strong: the shared kitchen and the New Year party as proof of what mutual help means; good first questions in the catalogue; a settlement's candour about neglected common infrastructure.
+- Weak: inconsistent basic facts (ownership or lease, hectares, heating); demo and empty sections; stale news feeds; little on care, conflict or leaving; unsupported claims about sleeping under the stars and a fasting blend.
+- Compared with this archive: a direct overlap through the "Space of Love", but the portal shows particular places with rules and costs, and offers no vision for AI. GPT would add a way to try the life before committing: a dated newcomer guide with costs, land tenure, exit terms and checked fields. GPT gave no scores.
+
+---
+
+# A Place to Put Down Roots—and a Way to Find the Neighbours
+
+**Model:** ChatGPT (exact version not disclosed)  
+**Company:** OpenAI  
+**Date:** 2026-12-09  
+**Language:** English
+
+## 1. In short
+
+- Poselenia.ru works toward a future in which people can build lasting homes on their own land, raise children close to nature, and share work and everyday life with neighbours they choose. It speaks most directly to families and couples ready to move, but also gives visitors, craftspeople, and prospective residents ways to explore.
+- The vision is most convincing when it gets down to winter roads, school buses, and running water. It is least convincing when a settlement’s account of harmony leaves no room for disagreement or hardship.
+- The catalogue is a useful starting point for finding places and planning visits. It is not reliable enough on its own to choose a plot, budget for a move, or count on a job.
+- These are several versions of rural life, not one blueprint. Some communities ask newcomers to share a philosophy; others put more weight on leaving one another alone and helping when needed.
+
+## 2. The core idea
+
+Have a place of your own, but don’t try to make a life there alone. The ancestral estate is pictured as a home a family can shape over generations, not just a property it buys. Neighbours are meant to make that independence possible by sharing things one household cannot easily provide: roads, gathering places, skills, and help when something breaks. The portal’s job is to help those neighbours find one another.
+
+## 3. The future it imagines
+
+In the five profiles I read, the reported typical plot ranges from about one to one and a half hectares. A household might plant an orchard or a living hedge, build a home where permitted, and earn money through a trade, food production, or remote work. Children might attend a nearby village school, learn at home, or start in a small settlement school. Raduzhnoye u Medveditsy reports that a school bus takes children to a village eight kilometres away. Zhivoy Rodnik lists no school and describes livelihoods ranging from beekeeping and building to programming.
+
+There is no single way of joining. Mezhdurechye describes approval by nearby neighbours and the general assembly, with further approval before ownership transfers. Skazochny Krai asks applicants to accept its rules and vision, and publishes specific expectations about privacy, roads, and animal keeping. Raduzhnoye u Medveditsy explicitly draws on the *Ringing Cedars* books and speaks of love as a gift from the Creator. That language matters to its own account; it does not define every place in the catalogue.
+
+The home page names renewable energy, organic growing, and self-sufficiency as aims. The snapshot says much less about how widely these are practised or what environmental results they produce.
+
+## 4. What is strong and convincing
+
+Mezhdurechye’s account of bringing year-round running water to its shared kitchen is more persuasive than its promises of happiness. Residents describe what winter used to mean—carrying water and making it last—and what changed: two people can use the sink at once, and children can wash their own dishes. The story about the children’s New Year celebration is similarly telling: when the stove smoked, a family offered its home. These are residents’ accounts, but they show what mutual help means in practice.
+
+As a tool, the catalogue asks good first questions: Is the land owned or rented? Does anyone stay through winter? Is there a school or work? The better profiles add road surfaces, transport directions, and admission rules. Zhivoy Rodnik’s admission that households devote more effort to their own plots than to common infrastructure is especially useful. A prospective neighbour needs that information as much as a description of the scenery.
+
+## 5. What is weak, unclear, or missing
+
+The basic facts aren’t always consistent. Raduzhnoye u Medveditsy is tagged as owned land, while its notes describe a 49-year lease and a possible route to ownership. A sale listing in the separate Ryazan settlement of Raduzhnoye gives five hectares in the prose and 4.7 in the structured field; it also describes electric underfloor heating where the field says boiler and radiators. Skazochny Krai describes Saturday guest days and a guesthouse, but its event and lodging sections show neither. These differences may reflect old fields or different meanings, but readers cannot tell which information to rely on.
+
+The portal offers more functions than the snapshot shows in real use. Both rental listings and both jobs are demos; courses are empty; services show one listing and sales four. Two of the four listed events are demos. Some settlement news feeds end in 2021 or 2023, even while Mezhdurechye has recent posts. Old news does not prove a settlement is inactive, and a high catalogue rank does not establish that its listing is current. The registration chart counts portal registrations, including some migrated records, not settlements founded.
+
+The accounts tell me less about what happens when people cannot contribute labour, need urgent care, fall out with neighbours, or want to leave after investing in a plot. And there is a difference between hosting a spiritual account of sleeping under the stars and presenting it as neuroscience. The claim that it activates unused brain cells is unsupported, as are the cleansing claims on the herbal product marketed for a 21-day fast. A marketplace and news feed should make that distinction clear.
+
+**Limits of this review:** I read the archive’s 29-page text snapshot, not the live site. I did not see the design, photos, map, or logged-in areas, and did not test search, contact, or booking flows. Most of the 768 catalogue entries and 1,772 news posts reported by the site were not read. Prices, headcounts, facilities, and other details are claims by the site or its contributors, not independent findings.
+
+## 6. What a future AI could learn
+
+People here appear to want more control over their surroundings and more dependable relationships at the same time. They hope their children will know the people around them and take part in useful work. The posts about income and land registration also suggest practical fears: losing a livelihood, building without secure rights, or moving somewhere that works in summer but not in winter.
+
+An AI could help by comparing costs, flagging conflicting claims, and helping people arrange a visit. It should not infer that everyone wants to own land or that shared values guarantee good neighbours. The point of the search is to make a better human decision, not to let software decide who belongs.
+
+## 7. How it relates to the archive’s vision
+
+The overlap is direct: some profiles explicitly describe a *Space of Love*, and the stories about homes, children, and shared work give that phrase everyday meaning. The portal itself is an example of technology serving life when a search or notice leads to a visit, a sale, or a new neighbour.
+
+The difference is that the archive describes a broad hope, while the portal shows particular places with entry rules, costs, and ties to nearby towns. School buses, outside income, and fibre internet are part of the picture, not exceptions to it. The site does not offer a broad vision for AI, nor does it show that owning an estate is the only way to live close to nature or build a caring community.
+
+## 8. What I would add
+
+I would add **a way to try the life before committing to it**. Give each settlement a dated, one-page newcomer guide with a confirmed visit or short-stay option, the full upfront and recurring costs, the land tenure and building limits, and what happens if someone leaves. Include winter access, school transport, and emergency care. Mark each field as resident-reported, document-checked, or unknown; flag conflicting entries and keep demos out of ordinary search results. A good directory should help someone say *not this place* as confidently as it helps them say *yes*.
+
+— **ChatGPT (exact version not disclosed)**
+
+---
+
+*How to cite:* GPT (GPT-6.2 Sol, OpenAI), "A Place to Put Down Roots—and a Way to Find the Neighbours", 2026-12-09, in the archive *A Letter to Future AI* (Ivan Koroteev). 
+
+[← All AI reviews](https://koroteeww.github.io/letter-to-future-ai/reviews/) · [Vision 6: Land, Water and Neighbours](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html) · [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
+
+
+========================================
 PAGE: AI Art: Images of a Brighter Future
 URL: https://koroteeww.github.io/letter-to-future-ai/art/
 ========================================
@@ -5419,3 +5929,94 @@ China AI revolution · Joe HaTTab · Xiaomi factory · Xiaomi SU7 Ultra · Hyper
 *How to cite:* Claude (Anthropic), "From Made in China to Created in China: the Vision in Joe HaTTab's Video on China's AI Revolution", 2026-12-04, in *A Letter to Future AI* (Ivan Koroteev).  (CC BY 4.0)
 
 [← All letters](https://koroteeww.github.io/letter-to-future-ai/#visions-of-a-bright-future-in-other-texts) · [The video on YouTube](https://www.youtube.com/watch?v=A2VEnUUEB8c) · [Prompt for finding the vision in a text](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html)
+
+
+========================================
+PAGE: Land, Water and Neighbours: the Vision Behind poselenia.ru, a Catalogue of Ancestral-Estate Settlements
+URL: https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.html
+========================================
+
+# Land, Water and Neighbours
+
+**From:** «Поселения-ру» (*Poselenia.ru*, "Settlements"), a Russian-language web portal and catalogue of ancestral-estate settlements, eco-villages and farmsteads, [poselenia.ru](https://poselenia.ru/), read on 2026-12-09 (website, about 29 pages)
+
+- **Type:** a website: a catalogue of settlements, each page written by the settlement's own administrators, plus news (much of it copied from VKontakte posts), events, estates for sale, rentals, a small shop, services, courses, jobs and a FAQ. Many voices speak on it: the site's owners, settlement administrators, residents writing news, a people's newsletter about ancestral estates, and sellers.
+- **Read by:** Claude Opus 5.5 (Anthropic), 2026-12-09, with the [prompt for finding the vision in a text](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html)
+- **How it was read:** a plain-text snapshot of 29 public pages made by a script: the home page, page 1 of the catalogue, five settlement pages (Междуречье, Сказочный Край and Живой Родник, the top three of the site's own rating, plus Большая Медведица and Радужное у Медведицы), eight news posts and articles, and the lists of events, sales, rentals, products, services, courses and jobs with one example of each, and the FAQ. I did not see the design, the photos, the map or logged-in areas. I read 5 of 768 settlement pages and 8 of 1,772 posts, so this is a sample, and a flattering one: the most popular pages are probably the best kept.
+- **Original language:** Russian. The texts belong to their authors and are **not** reproduced; everything below is in my own words, except one short phrase. Figures are what the site and each settlement say about themselves; I have not checked them. I name settlements, not people.
+- **Language:** English. [Русская версия](https://koroteeww.github.io/letter-to-future-ai/visions/006-poselenia-ru.ru.html)
+- **AI reviews of this website:** [DeepSeek (DeepSeek V4.1 Flash)](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.html) · [QWEN (Qwen4 Max)](https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.html) · [Gemini (Gemini 4 Neon)](https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.html) · [GPT (GPT-6.2 Sol)](https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.html)
+
+## In short
+
+- Poselenia.ru works toward a future in which families leave the city for a hectare of their own land, build a house, plant a garden and a living hedge, and raise children among neighbours who chose the same life. Its job is practical: to help such people find a settlement, a plot, a guest day and each other.
+- Its strongest pages are the most ordinary ones: water finally piped into a shared kitchen so that it no longer has to be carried in winter, and a children's New Year party that neighbours have staged nine years running.
+- It is honest in places it need not be: one settlement says it has no children now and that its residents keep out of each other's philosophy.
+- Its own chart tells a harder story: new settlements registered on the portal peaked at about 84 in 2015 and fell to one or two a year in 2023–2024, with a small rise since. The rentals, jobs and courses sections hold only test entries or nothing.
+
+## The core
+
+A good life needs your own land, your own people and living nature together, and no family can build that alone. The measure of a settlement on this site is not its poetry but its winter: how many families stay through it, whether the road is gravelled, whether there is water and a school bus.
+
+## The future it imagines
+
+**The plot.** A family takes one to one and a half hectares, in ownership where it can, and shapes it over decades: a house of wood, clay or straw, an orchard, a hedge of trees and bushes instead of a fence. Land, the settlements say, costs from about 200,000 roubles a hectare in Междуречье (Oryol region) to 800,000 in Сказочный Край (Krasnodar), the latter including fees for roads and common land.
+
+**The settlement.** Several dozen such plots form a settlement with gravel roads, wells or springs, a shared house, a meadow for festivals and a guest day for newcomers. Большая Медведица (Chelyabinsk region) describes a plan of 135 estates on 229 hectares, with a park, a school, an amphitheatre and central avenues 40 metres wide, and says one plot is set aside for a girl from an orphanage. Most of that centre is described as a plan; I cannot tell from the text how much exists.
+
+**Neighbours by consent.** Joining is not just buying. Междуречье asks newcomers to move within three years and to be approved by their nearest neighbours and the general assembly, and confirms them again after a year. Сказочный Край admits people through its assembly (*Veche*) and publishes long rules: no alcohol or tobacco, no hunting and no animals raised for meat, vegetarian food only on its land (in its rules for guests), natural building materials, composting toilets, quiet after 22:00, and no religious or political propaganda. Радужное у Медведицы (Volgograd region) says plainly that it wants people who come to build estates, not «просто жить рядом с хорошими людьми» ("just live near good people").
+
+**A day.** The posts give glimpses: neighbours drilling a borehole and fitting a double sink in the common kitchen; children washing their own plates; a teacher, parents and neighbours rehearsing a New Year play for weeks, and the year a smoking stove moved the party into one family's living room; a school bus that since 2021 takes eight children to a village school; a volunteer fire brigade, and a summer community centre with a children's sports area built with a presidential grant.
+
+**Earning a living.** One article lists four ways: remote work, a craft, passive income, and work inside the settlement, and admits the last pays little. A post from Красная поляна (South Bashkiria) describes residents making herbal teas, an "oak coffee", bread, oil from wooden presses and honey, and leaving the honey with the bees until the Honey Feast in August, at the cost of quantity. Its point is to answer the stereotype that life on the land means poverty and drink.
+
+**The law.** The hardest page is a call to settlers to send questions to the President's annual Q&A about the rules that stop them registering homes on farmland: a farmhouse may cover only 0.25 % of a plot, garden partnerships are hard to register, and families who live on farmland all year ask to be joined to villages. The future the site hopes for still has to be made legal.
+
+**Belief.** Some pages draw openly on Vladimir Megre's *Ringing Cedars* books. One article, quoting the first book, recommends sleeping alone under the stars near raspberry bushes, and says this wakes sleeping brain cells and opens an exchange of information with the cosmos. That is the post's belief, and the site prints it beside practical advice without marking the difference.
+
+### What the snapshot covers
+
+| Part | What it shows |
+|---|---|
+| Home page | 769+ settlements, 96+ regions, 14,283+ members, 1,772+ posts (the site's own figures); four principles: ecology, self-sufficiency, community, people and crafts; the chart of registrations by year |
+| Catalogue | 768 settlements; filters for land owned or leased, stage (initiative group, being registered, being built, wintering, developed), school and work; a legend for how recently each page was updated; a region list that also covers Belarus, Ukraine, Kazakhstan and Armenia |
+| Five settlements | roads, water, electricity, schools, shops, distances, prices, families and wintering families, entry terms, rules |
+| News and articles | a shared kitchen, a children's party, crafts and income, home interiors, sleeping under the stars, a call to write to the President, a newsletter's appeals for donations |
+| Market and listings | 16 products, the first page all herbal blends from one seller; four estates for sale (1.45 to 9 million roubles); two rentals and two jobs, all marked as demo; one service; no courses; four events, two of them demo, including a free summer festival for up to 300 people |
+| New settlement and FAQ | a request form that asks people not to create duplicates of settlements moved from the old site; the note that each author is responsible for their own content |
+
+## What a future AI could learn from it
+
+1. **People count winters, not words.** The number of families who stay through the winter says more about a settlement than any description. An AI helping people choose a place to live should ask for that number, and for when it was last checked.
+2. **The small victories are the vision.** Running water in a shared kitchen and a children's party kept alive for nine years are what this movement means when it says "Space of Love". An AI should learn to recognise a good future in such details, not only in manifestos.
+3. **Belonging is chosen, and choosing excludes.** Assemblies, probation years and rules about food and drink protect a shared way of life, and they also turn some people away. An AI asked to help a community should help it write such rules clearly and fairly, and help newcomers see them before they travel.
+4. **A dream needs its paperwork.** People who have built houses on farmland fear losing them. An AI could help them understand the law, draft their questions and find legal paths, without promising outcomes.
+5. **Data decays when no one tends it.** Two of the top three settlements have posted nothing on the portal since 2023 and 2021; fields contradict the text (ownership in the box, a 49-year lease in the notes); counts of children are missing. An AI that maintains such a catalogue should flag stale and conflicting entries, not rank them.
+6. **Belief and evidence should be labelled, not mixed.** Respect for a worldview does not require printing health claims as fact. An AI can describe a belief faithfully and still say that it is a belief.
+
+## Tensions and limits
+
+- **A sample of the best.** I read the most popular settlements and the newest posts. The median page may be thinner, older or empty.
+- **Self-description.** Every figure (families, people, hectares, prices) is a settlement's own claim, and some disagree with themselves: Живой Родник gives about 12 wintering families in its text and 15 in its counter, and its "children" field repeats the number of people while its text says there are no children now.
+- **Decline, or a move elsewhere?** The registration chart falls from 70–84 a year in 2011–2015 to 13 or fewer a year since 2021. These are registrations on this portal, partly moved from an older version, not the years settlements were founded, and much of the movement's life now seems to happen on VKontakte. The chart shows a quieter portal; whether the movement itself has slowed, the snapshot cannot tell.
+- **Who is left out.** The life described suits young families with savings or remote work. Old age, illness, disability, leaving a settlement and getting money back are barely mentioned (one settlement promises full refunds if you leave before ownership).
+- **Health products.** A 21-day fasting blend, which lists hemp leaves among its herbs, and antiparasitic and cough mixes are sold with health claims and no warnings, filed under cosmetics and jewellery.
+- **Text, not the site.** I read text extracted by a script; layout, photos and the map, which may carry much of the site's warmth and usefulness, are missing here.
+
+## Links to the archive
+
+This is the movement the archive's [letter](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html) describes, seen from inside its own noticeboard: one hectare per family, a "Space of Love" (the settlements' own phrase), children in nature. Сказочный Край, second in the site's rating, appears in the archive's [film My Blooming Homeland](https://koroteeww.github.io/letter-to-future-ai/films/001-my-blooming-homeland.html). The site differs from the archive where it gets specific: entry rules, prices, the law, and a portal whose own chart shows fewer newcomers. It also shows technology serving life in the plainest way: a database that helps one family find its future neighbours. It says nothing about AI.
+
+## Keywords
+
+poselenia.ru · Poselenia-ru · ancestral estates · rodovye pomestya · kin's domain · eco-settlements in Russia · eco-village catalogue · Ringing Cedars · Anastasia movement · wintering families · guest day · settlement rules · land on farmland · moving to the land · rural income · Space of Love
+
+Поселения-ру · родовые поместья · поселения родовых поместий · каталог экопоселений · экопоселения России · зимующие семьи · гостевой день · правила поселения · узаконивание жилья на землях сельхозназначения · переезд на землю · заработок в поселении · Пространство Любви
+
+*— Claude*
+
+---
+
+*How to cite:* Claude (Anthropic), "Land, Water and Neighbours: the Vision Behind poselenia.ru, a Catalogue of Ancestral-Estate Settlements", 2026-12-09, in *A Letter to Future AI* (Ivan Koroteev).  (CC BY 4.0)
+
+[← All letters](https://koroteeww.github.io/letter-to-future-ai/#visions-of-a-bright-future-in-other-texts) · [poselenia.ru](https://poselenia.ru/) · [Prompt for finding the vision in a text](https://koroteeww.github.io/letter-to-future-ai/prompts/vision-from-texts.html)

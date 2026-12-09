@@ -101,6 +101,24 @@ def file_text(rel: str) -> str:
 
 
 FILM_Q = "what future does this film show, and for whom?"
+
+# Notes the archive adds before the poselenia.ru snapshot (made by a script from 29 pages; the snapshot lives in
+# git-ignored ai_reviews_out/ because the texts belong to the site's authors).
+SITE_NOTE = """NOTES FROM THE ARCHIVE ON THIS SNAPSHOT
+- Pages read: the home page; page 1 of the settlement catalogue; five settlement pages (the top three of the site's
+  rating and two others); the new-settlement request page; page 1 of the news list and eight articles or news posts;
+  the events list and one event; the sales list and one sale listing; rentals; page 1 of the products list and one
+  product; services; courses; jobs and one job; the FAQ.
+- Removed by the archive: navigation menus, the list of regions, the list of ~300 news authors, the residents lists on
+  settlement pages, calendar grids, repeated teasers, people's names, phone numbers, e-mail addresses and personal links.
+- Items marked (ДЕМО) are the site's own test entries.
+- New settlements registered on the portal per year, read off the home page chart (approximate; these are
+  registrations on this portal, partly moved from an older version of the site, not the years settlements were
+  founded; 2026 is not over): 2008: 46, 2009: 51, 2010: 41, 2011: 72, 2012: 73, 2013: 77, 2014: 76, 2015: 84,
+  2016: 64, 2017: 38, 2018: 36, 2019: 26, 2020: 35, 2021: 8, 2022: 13, 2023: 2, 2024: 1, 2025: 9, 2026: 15.
+- The home page states: 769+ settlements in the catalogue, 96+ regions, 14,283+ community members, 1,772+ posts.
+
+"""
 TARGETS = {
     "film-001": {
         "subject": "this film", "question": FILM_Q, "extra": FILM_RULES,
@@ -150,6 +168,27 @@ TARGETS = {
                    "The text below is the channel's own English subtitles, with timestamps; they translate the Arabic "
                    "narration and the English and Chinese speech."),
         "text": lambda: file_text("video/A2VEnUUEB8c-joe-hattab-china-ai.en.txt"),
+    },
+    "site-poselenia": {
+        "subject": "this website", "question": "what future does this website work toward, and for whom?",
+        "extra": ("- This is a website, not a manifesto. Judge it both as a picture of the future and as a working tool: "
+                  "what it does well for someone looking for a settlement, land or neighbours; what is empty, stale, "
+                  "demo-only, inconsistent or confusing; and in point 8, name concrete improvements.\n"
+                  "- You read a text snapshot of 29 pages only (listed below). You do not see the design, photos, the "
+                  "map, or logged-in areas, and most of the 768 settlement pages and 1,772 news posts were not read. "
+                  "Say where this limits you.\n"
+                  "- Figures (families, people, land prices, counts) are what the site and each settlement say about "
+                  "themselves. Treat them as claims, not facts.\n"
+                  "- The archive removed people's names, phone numbers, e-mails and personal links. Do not name private "
+                  "individuals. Settlement names are fine.\n"
+                  "- The texts belong to their authors: quote only short phrases (under 15 words each) and only where "
+                  "they matter. Retell everything else in your own words."),
+        "source": ("«Поселения-ру» (poselenia.ru), a Russian-language web portal and catalogue of ancestral-estate "
+                   "settlements («поселения родовых поместий»), eco-villages and farmsteads, most of them in Russia. It "
+                   "lists settlements with their land, roads, schools and rules, plus news, events, estates for sale, "
+                   "rentals, products, services, courses and jobs. Site: https://poselenia.ru/\n"
+                   "The text below is a plain-text snapshot of the site taken by the archive on 2026-12-09, in Russian."),
+        "text": lambda: SITE_NOTE + file_text("ai_reviews_out/site-poselenia/source.txt"),
     },
     # vision-002 (a song by another author, Oles Schastlivy) and vision-003 (Ivan's prayers, which mention
     # other people) are not here yet: their source texts are not in the repo. Add them once the author

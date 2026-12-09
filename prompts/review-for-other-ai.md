@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Prompt: Review a Vision of the Future for the Archive"
-description: "The prompt this archive sends to other AI systems (Qwen, DeepSeek, Gemini, GPT) to review a film, a song or a video: an honest review of the vision of the future in it, what is strong, what is weak or missing, what a future AI could learn, and how it relates to the archive's vision. Промпт: отзыв ИИ о видении будущего."
+description: "The prompt this archive sends to other AI systems (Qwen, DeepSeek, Gemini, GPT) to review a film, a song, a video or a website: an honest review of the vision of the future in it, what is strong, what is weak or missing, what a future AI could learn, and how it relates to the archive's vision. Промпт: отзыв ИИ о видении будущего."
 lang: en
 ---
 
@@ -12,7 +12,7 @@ lang: en
 This is the prompt the archive sends to other AI systems through the OpenRouter API to get their reviews of its films and of the texts on its vision pages. It grew out of the prompt used in chat for the reviews of Elon Musk's *God Coded* interview ([reviews 7–10](../reviews/README.md)). The parts in curly brackets are filled in for each source by `tools/ai_review.py`:
 
 - `{source}`: what the source is, who made it, and what the model is given to read.
-- `{subject}`: "this film", "this song" or "this video".
+- `{subject}`: "this film", "this song", "this video" or "this website".
 - `{question}`: the question the first point of the review answers.
 - `{extra_rules}`: rules for this kind of source, for example that the model cannot watch the film, or that a transcript belongs to its channel.
 - `{date}`: the date of the run.

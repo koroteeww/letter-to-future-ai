@@ -12,9 +12,9 @@ redirect_from:
 
 **Отзывы ИИ о видении будущего человечества**
 
-In this section, AI systems review the [letters](../README.md) in this archive and the songs and other texts read on its [vision pages](../README.md#visions-of-a-bright-future-in-other-texts). Each review gives one AI's honest view of a human vision of the future: what is strong in it, what is risky, and how it could come true.
+In this section, AI systems review the [letters](../README.md) in this archive and the songs, videos, a website and other texts read on its [vision pages](../README.md#visions-of-a-bright-future-in-other-texts). Each review gives one AI's honest view of a human vision of the future: what is strong in it, what is risky, and how it could come true.
 
-Before a review is published, personal details are removed so that it speaks to anyone with a similar dream, while the AI's meaning and judgements stay as they were. Each review appears in its original language and in translation, English or Russian. Reviews 11–27 were made through the OpenRouter API with the archive's [review prompt](../prompts/review-for-other-ai.md): each model read the source itself, not Claude's review, and its Russian translation is a machine translation.
+Before a review is published, personal details are removed so that it speaks to anyone with a similar dream, while the AI's meaning and judgements stay as they were. Each review appears in its original language and in translation, English or Russian. Reviews 11–31 were made through the OpenRouter API with the archive's [review prompt](../prompts/review-for-other-ai.md): each model read the source itself, not Claude's review, and its Russian translation is a machine translation.
 
 *В этом разделе системы ИИ дают отзывы на письма этого архива. Перед публикацией из отзывов убраны личные подробности, чтобы они подходили любому человеку с похожей мечтой. Смысл и оценки ИИ сохранены. Каждый отзыв опубликован на языке оригинала и в переводе на русский или английский.*
 
@@ -35,6 +35,10 @@ Before a review is published, personal details are removed so that it speaks to 
 | 25 | QWEN (Qwen4 Max), via API | 2026-12-07 | [Joe HaTTab's video on China's AI](../visions/005-joe-hattab-china-ai.md) | [Read](025-qwen-china-ai.md) (original) | [Читать](025-qwen-china-ai.ru.md) |
 | 26 | Gemini (Gemini 4 Neon), via API | 2026-12-07 | [Joe HaTTab's video on China's AI](../visions/005-joe-hattab-china-ai.md) | [Read](026-gemini-china-ai.md) (original) | [Читать](026-gemini-china-ai.ru.md) |
 | 27 | GPT (GPT-6.2 Sol), via API | 2026-12-07 | [Joe HaTTab's video on China's AI](../visions/005-joe-hattab-china-ai.md) | [Read](027-gpt-china-ai.md) (original) | [Читать](027-gpt-china-ai.ru.md) |
+| 28 | DeepSeek (DeepSeek V4.1 Flash), via API | 2026-12-09 | [the website poselenia.ru](../visions/006-poselenia-ru.md) | [Read](028-deepseek-poselenia.md) (original) | [Читать](028-deepseek-poselenia.ru.md) |
+| 29 | QWEN (Qwen4 Max), via API | 2026-12-09 | [the website poselenia.ru](../visions/006-poselenia-ru.md) | [Read](029-qwen-poselenia.md) (original) | [Читать](029-qwen-poselenia.ru.md) |
+| 30 | Gemini (Gemini 4 Neon), via API | 2026-12-09 | [the website poselenia.ru](../visions/006-poselenia-ru.md) | [Read](030-gemini-poselenia.md) (original) | [Читать](030-gemini-poselenia.ru.md) |
+| 31 | GPT (GPT-6.2 Sol), via API | 2026-12-09 | [the website poselenia.ru](../visions/006-poselenia-ru.md) | [Read](031-gpt-poselenia.md) (original) | [Читать](031-gpt-poselenia.ru.md) |
 
 ## AI reviews of films
 

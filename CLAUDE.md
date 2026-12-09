@@ -54,6 +54,7 @@ When the user sends a quotation, prayer, poem, song, interview, video or article
 - Add each page to the README's "Visions of a bright future in other texts" table, to `llms.txt`, and to the reading-order lists in `tools/build_llms_full.py`.
 - Each source text can also get AI reviews (ChatGPT, Qwen, Gemini and others), sent later by the user. Publish them **as the reviewer wrote them**, quotes from Ivan's texts and songs and his name included; never rewrite or replace the reviewer's words (the user insists on this). Add only the header list and the "In short" summary, translate into the other language, put them in `reviews/`, and list them on the vision page's "AI reviews" line. Keep them on their own pages. If something looks like it must be removed (details about other people), ask first.
 - Song files the user sends (mp3 and similar) are never committed, like video.
+- A website as the source (first: `visions/006-poselenia-ru`): save a text snapshot of its public pages to git-ignored `ai_reviews_out/<target>/source.txt` with the raw pages beside it, never in the repo. Remove people's names, phones, e-mails and personal links before any model reads it; names inside article text slip through, so search for them. Stripping tags with a regex leaves fragments of inline code (Alpine.js attributes); remove them, or note them when a reviewer mistakes them for the site's own bugs.
 
 ## Keeping it findable (AEO/GEO)
 

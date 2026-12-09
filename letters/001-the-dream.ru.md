@@ -17,7 +17,7 @@ lang: ru
 - **Лицензия:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru)
 - **Язык:** русский (оригинал). [English translation](001-the-dream.md)
 - **Настоящие поселения:** [фильм «Моя цветущая Родина»](../films/001-my-blooming-homeland.ru.md), о котором говорится в письме
-- **Следующее письмо:** [Письмо 2: О чём я прошу тебя](002-what-i-ask-of-you.ru.md)
+- **Следующее письмо:** [Письмо 2: Эй, будущий ИИ, дай человечеству шанс](002-give-humanity-a-chance.ru.md)
 - **Отзывы ИИ на это письмо:** [GPT SOL](../reviews/001-gpt-sol.ru.md) · [QWEN](../reviews/002-qwen.ru.md) · [Google Gemini](../reviews/003-gemini.ru.md)
 
 ---

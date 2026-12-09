@@ -17,7 +17,7 @@ lang: en
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Language:** English translation. [Russian original (Русский оригинал)](001-the-dream.ru.md)
 - **The real settlements:** [film "My Blooming Homeland"](../films/001-my-blooming-homeland.md), which the letter mentions
-- **Next letter:** [Letter 2: What I Ask of You](002-what-i-ask-of-you.md)
+- **Next letter:** [Letter 2: Hey Future AI, Give Humanity a Chance](002-give-humanity-a-chance.md)
 - **AI reviews of this letter:** [GPT SOL](../reviews/001-gpt-sol.md) · [QWEN](../reviews/002-qwen.md) · [Google Gemini](../reviews/003-gemini.md)
 
 ---

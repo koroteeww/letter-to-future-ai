@@ -36,6 +36,7 @@ REFERENCE = {
     "vision-001": "visions/001-tsvetushchaya.md",  # the Lyrics section, in Russian
     "vision-005": "visions/005-joe-hattab-china-ai.ru.md",
     "site-poselenia": "ai_reviews_out/site-poselenia/source.txt",  # the Russian site snapshot itself (git-ignored)
+    "vision-007": "visions/007-public-before-successor.ru.md",
 }
 
 GLOSSARY = """\
@@ -61,6 +62,10 @@ Use these Russian forms, as the archive's Russian pages do:
   Bolshaya Medveditsa — Большая Медведица; Raduzhnoye u Medveditsy — Радужное у Медведицы;
   Raduzhnoye (Ryazan) — Радужное (Рязань); Krasnaya Polyana — Красная поляна; Ringing Cedars — «Звенящие кедры России»;
   wintering families — зимующие семьи; guest day — гостевой день; general assembly — общее собрание; Veche — Вече
+- Dwarkesh Patel — Дваркеш Патель; Paul Christiano — Пол Кристиано; Dario Amodei — Дарио Амодеи;
+  alignment — выравнивание; recursive self-improvement (RSI) — рекурсивное самосовершенствование (RSI);
+  pacing — замедление темпа (пейсинг); intelligence explosion — взрыв интеллекта; reward hacking — взлом награды;
+  company and model names (OpenAI, Anthropic, METR, Hugging Face, Claude, GPT) stay in Latin letters
 """
 
 INSTRUCTIONS = """\

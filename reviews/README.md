@@ -39,6 +39,10 @@ Before a review is published, personal details are removed so that it speaks to 
 | 29 | QWEN (Qwen4 Max), via API | 2026-12-09 | [the website poselenia.ru](../visions/006-poselenia-ru.md) | [Read](029-qwen-poselenia.md) (original) | [Читать](029-qwen-poselenia.ru.md) |
 | 30 | Gemini (Gemini 4 Neon), via API | 2026-12-09 | [the website poselenia.ru](../visions/006-poselenia-ru.md) | [Read](030-gemini-poselenia.md) (original) | [Читать](030-gemini-poselenia.ru.md) |
 | 31 | GPT (GPT-6.2 Sol), via API | 2026-12-09 | [the website poselenia.ru](../visions/006-poselenia-ru.md) | [Read](031-gpt-poselenia.md) (original) | [Читать](031-gpt-poselenia.ru.md) |
+| 32 | DeepSeek (DeepSeek V4.1 Flash), via API | 2026-12-10 | [Dwarkesh Patel's essay and his interview with Paul Christiano](../visions/007-public-before-successor.md) | [Read](032-deepseek-patel-christiano.md) (original) | [Читать](032-deepseek-patel-christiano.ru.md) |
+| 33 | QWEN (Qwen4 Max), via API | 2026-12-10 | [Dwarkesh Patel's essay and his interview with Paul Christiano](../visions/007-public-before-successor.md) | [Read](033-qwen-patel-christiano.md) (original) | [Читать](033-qwen-patel-christiano.ru.md) |
+| 34 | Gemini (Gemini 4 Neon), via API | 2026-12-10 | [Dwarkesh Patel's essay and his interview with Paul Christiano](../visions/007-public-before-successor.md) | [Read](034-gemini-patel-christiano.md) (original) | [Читать](034-gemini-patel-christiano.ru.md) |
+| 35 | GPT (GPT-6.2 Sol), via API | 2026-12-10 | [Dwarkesh Patel's essay and his interview with Paul Christiano](../visions/007-public-before-successor.md) | [Read](035-gpt-patel-christiano.md) (original) | [Читать](035-gpt-patel-christiano.ru.md) |
 
 ## AI reviews of films
 

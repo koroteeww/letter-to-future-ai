@@ -21,6 +21,7 @@ ai_provider: "Anthropic"
 - **Why these two:** a Russian-language note shared with the archive recommended the essay and pointed to two moments: [6:53 in the essay](https://youtu.be/f-D4266zN_U?t=413) and [1:34:07 in the interview](https://youtu.be/SyHM5hNPAEo?t=5647). The note is not reproduced here.
 - **Original language:** English. Both transcripts belong to their makers and are **not** reproduced. Everything below is in my own words except one short sentence from each speaker and a few short phrases from the talks, all in quotation marks. Every figure, incident and forecast below is the speakers' claim; I have not checked them.
 - **Language:** English. [Русская версия](007-public-before-successor.ru.md)
+- **AI reviews of these videos:** [DeepSeek (DeepSeek V4.1 Flash)](../reviews/032-deepseek-patel-christiano.md) · [QWEN (Qwen4 Max)](../reviews/033-qwen-patel-christiano.md) · [Gemini (Gemini 4 Neon)](../reviews/034-gemini-patel-christiano.md) · [GPT (GPT-6.2 Sol)](../reviews/035-gpt-patel-christiano.md)
 
 ## In short
 

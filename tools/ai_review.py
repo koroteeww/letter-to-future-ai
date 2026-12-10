@@ -190,6 +190,29 @@ TARGETS = {
                    "The text below is a plain-text snapshot of the site taken by the archive on 2026-12-09, in Russian."),
         "text": lambda: SITE_NOTE + file_text("ai_reviews_out/site-poselenia/source.txt"),
     },
+    "vision-007": {
+        "subject": "these two videos", "question": "what future do these two videos hope for, and what do they fear?",
+        "extra": ("- The subtitles belong to their channel: quote only short phrases (under 15 words each) and only where "
+                  "they matter. Retell everything else in your own words.\n"
+                  "- You read subtitles only; you do not see or hear the videos.\n"
+                  "- Source 1 is automatic captions and mishears names. Known fixes: \"Dardy\"/\"Daario\" = Dario Amodei, "
+                  "\"Enthropic\" = Anthropic, \"claw\" = Claude, \"Parkiano\" = Paul Christiano. The essay quotes other "
+                  "texts and plays a short clip of a podcast guest; those are not the host's words.\n"
+                  "- Source 2 does not mark who is speaking (the host Dwarkesh Patel or the guest Paul Christiano). "
+                  "Work it out from context, and say so when you are unsure. It has three sponsor reads (about "
+                  "24:46-25:55, 51:54-53:12 and 1:10:22-1:11:30), which are ads, not part of the conversation.\n"
+                  "- Incidents, figures, odds and forecasts are the speakers' claims. Treat them as claims, not facts.\n"
+                  "- Both talk about a race between the United States and China. Describe that framing as theirs "
+                  "without taking a side."),
+        "source": ("Two English-language videos by Dwarkesh Patel, 2026, read together:\n"
+                   "1. \"Mr. Amodei, tear down this wall\", a 24-minute video essay responding to an essay on pacing AI "
+                   "development by Dario Amodei, head of Anthropic. Video: https://www.youtube.com/watch?v=f-D4266zN_U\n"
+                   "2. \"AIs might overthrow the government within a year – Paul Christiano\", a 99-minute interview of "
+                   "Paul Christiano (head of the Alignment Research Center, member of OpenAI's board, speaking for "
+                   "himself) by Dwarkesh Patel. Video: https://www.youtube.com/watch?v=SyHM5hNPAEo\n"
+                   "The text below is the subtitles of both, with timestamps."),
+        "text": lambda: file_text("ai_reviews_out/vision-007/source.txt"),
+    },
     # vision-002 (a song by another author, Oles Schastlivy) and vision-003 (Ivan's prayers, which mention
     # other people) are not here yet: their source texts are not in the repo. Add them once the author
     # says what the models should read.

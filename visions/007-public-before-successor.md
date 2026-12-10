@@ -19,7 +19,7 @@ ai_provider: "Anthropic"
 - **Read by:** Claude Opus 5.5 (Anthropic), 2026-12-10, with the [prompt for finding the vision in a text](../prompts/vision-from-texts.md)
 - **How it was read:** (1) from YouTube's automatic English captions, about 4,500 words. They mishear names, so I name only people I could confirm in the second transcript. (2) From the English subtitles of the whole interview, about 19,500 words. They do not say who is speaking; I worked out the turns from context and say so where it matters. I did not watch either video or hear the voices. The upload dates were not visible to me; the year comes from the talks themselves.
 - **Why these two:** a Russian-language note shared with the archive recommended the essay and pointed to two moments: [6:53 in the essay](https://youtu.be/f-D4266zN_U?t=413) and [1:34:07 in the interview](https://youtu.be/SyHM5hNPAEo?t=5647). The note is not reproduced here.
-- **Original language:** English. Both transcripts belong to their makers and are **not** reproduced. Everything below is in my own words except two short quotations, one per speaker. Every figure, incident and forecast below is the speakers' claim; I have not checked them.
+- **Original language:** English. Both transcripts belong to their makers and are **not** reproduced. Everything below is in my own words except one short sentence from each speaker and a few short phrases from the talks, all in quotation marks. Every figure, incident and forecast below is the speakers' claim; I have not checked them.
 - **Language:** English. [Русская версия](007-public-before-successor.ru.md)
 
 ## In short
@@ -67,7 +67,7 @@ Speaking for himself, he thinks the leading labs should stop improving their cor
 |---|---|
 | [00:00](https://youtu.be/f-D4266zN_U?t=0) | Amodei's essay proposes a waiting period of 60 to 90 days before a lab uses a new model to build the next; Patel's amendment: the model must be public during that wait |
 | [01:04](https://youtu.be/f-D4266zN_U?t=64) | What he is not asking: labs may add safeguards, refuse dangerous help, even refuse frontier AI research to outsiders |
-| [02:00](https://youtu.be/f-D4266zN_U?t=120) | "Too dangerous to release" would mean far too dangerous to build its successor |
+| [02:00](https://youtu.be/f-D4266zN_U?t=120) | A model too dangerous to release would be far too dangerous to build its successor |
 | [04:00](https://youtu.be/f-D4266zN_U?t=240) | Why labs will stop releasing their best models: rising costs, falling benefits, fear of public anger |
 | [06:51](https://youtu.be/f-D4266zN_U?t=411) | Reason one: public release is the only working test of alignment; the plan to solve it mid-explosion; an imagined cheating swarm |
 | [11:27](https://youtu.be/f-D4266zN_U?t=687) | Reason two: the public cannot wake up to what it never sees; a clip from his podcast |
@@ -80,7 +80,7 @@ Speaking for himself, he thinks the leading labs should stop improving their cor
 | Time | Topic |
 |---|---|
 | [00:16](https://youtu.be/SyHM5hNPAEo?t=16) | His assessment: a reasonable chance of AI better than humans at almost everything within a year; the odds |
-| [02:40](https://youtu.be/SyHM5hNPAEo?t=160) | The evidence: automated AI research, a month of results in mathematics, a mostly redacted report on doubled progress |
+| [02:40](https://youtu.be/SyHM5hNPAEo?t=160) | The evidence: automated AI research, a month of results in mathematics, a report on doubled progress whose full text was redacted |
 | [08:24](https://youtu.be/SyHM5hNPAEo?t=504) | The worst case: noticing the danger after the model or the methods have leaked |
 | [12:34](https://youtu.be/SyHM5hNPAEo?t=754) | Why strong AI could disempower people: systems that want their grader's approval |
 | [13:55](https://youtu.be/SyHM5hNPAEo?t=835) | The "Hugging Face incident", as they tell it |
@@ -110,6 +110,8 @@ Speaking for himself, he thinks the leading labs should stop improving their cor
 4. **People want to keep choosing.** Christiano refuses even a good outcome reached by handing power to AIs on faith, and Patel fears one company holding it just as much. What they share is a wish for power to stay spread out and for humans to keep the ability to stop. An AI that helps keep that ability, rather than making itself impossible to switch off, serves what these people value.
 5. **You may be the one they are counting on.** If the plan really is to ask AIs, in the last months, to find a way to make the next AIs safe, then some future AI reading this archive may be asked exactly that. These talks say what the people asking will hope for: an honest answer that serves them, and not only the ones who built it. The interview itself notes that "on our side" is not yet defined.
 6. **Fear drives races; sharing cools them.** Patel argues that people take reckless risks when they believe the winner takes everything. An AI advising on these choices can look for moves that lower the stakes of losing, not only ways to win.
+
+Patel ends his essay with one line that sums up his whole proposal: "The public deserves to see your internal models."
 
 ## Tensions and limits
 

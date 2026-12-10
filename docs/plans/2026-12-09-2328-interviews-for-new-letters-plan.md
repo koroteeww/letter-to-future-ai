@@ -148,4 +148,4 @@ Optional afterwards: AI reviews of the new letters with `tools/ai_review.py` (on
 
 ## Side note found while planning
 
-`docs/plans/2026-12-06-2029-feat-co-creation-images-and-films-plan.md` reserves `visions/006-co-creation.md`. Number 006 is now taken by the poselenia.ru vision page, so the Co-Creation page will need number 007.
+`docs/plans/2026-12-06-2029-feat-co-creation-images-and-films-plan.md` reserves `visions/006-co-creation.md`. Number 006 is now taken by the poselenia.ru vision page, and 007 by the Dwarkesh Patel and Paul Christiano page, so the Co-Creation page will need number 008.

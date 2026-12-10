@@ -76,6 +76,7 @@ ENGLISH = [
     "visions/004-elon-musk-god-coded.md",
     "visions/005-joe-hattab-china-ai.md",
     "visions/006-poselenia-ru.md",
+    "visions/007-public-before-successor.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -132,6 +133,7 @@ RUSSIAN = [
     "visions/004-elon-musk-god-coded.ru.md",
     "visions/005-joe-hattab-china-ai.ru.md",
     "visions/006-poselenia-ru.ru.md",
+    "visions/007-public-before-successor.ru.md",
 ]
 
 HEADERS = {

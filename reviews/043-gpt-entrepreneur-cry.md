@@ -18,6 +18,10 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](043-gpt-entrepreneur-cry.ru.md)
 - **Text:** published as GPT wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+![A farm robot harvests cabbages in the distance while, in a garden pavilion in the foreground, people learn to graft apple trees, sketch, build a beehive and water herbs.](images/043-gpt-entrepreneur-cry.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the post as a question: would freeing people from paid work make them happier? Its implied answer is not necessarily; time and money do not by themselves bring meaning, connection or a sense of contribution.

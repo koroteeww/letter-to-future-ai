@@ -374,6 +374,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/001-gpt-sol.ru.html
 - **Язык:** русский (оригинал). [English translation](https://koroteeww.github.io/letter-to-future-ai/reviews/001-gpt-sol.html)
 - **Подготовка текста:** личные подробности убраны, чтобы отзыв подходил любому, кто несёт похожую мечту. Обращение «ты» здесь адресовано такому человеку. Смысл и оценки рецензента сохранены.
 
+[Image: Трое подростков снимают жизнь небольшого поселения у леса в конце лета: дрон над огородом, пожилой мужчина у молодого сада, где засохло несколько саженцев, семья печёт хлеб в глиняной печи, гости идут к реке.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Мечта сильна тем, что соединяет любовь, конкретный образ будущего, технологию распространения и экономический механизм.
@@ -553,6 +557,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/002-qwen.ru.html
 - **Язык:** русский (оригинал). [English translation](https://koroteeww.github.io/letter-to-future-ai/reviews/002-qwen.html)
 - **Подготовка текста:** личные подробности убраны, чтобы отзыв подходил любому, кто несёт похожую мечту. Обращение «ты» здесь адресовано такому человеку. Смысл и оценки рецензента сохранены.
 
+[Image: Девочка-подросток на коленях в огороде снимает смеющегося перепачканного ребёнка, который тянет морковку, а пожилой наставник поправляет ей камеру; за ними дымит небольшая деревянная баня.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Мечта названа манифестом нового русского ренессанса: древнее и природное соединяется с цифровым и глобальным.
@@ -643,6 +651,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/003-gemini.ru.html
 - **О чём:** [Письмо 1: Мечта](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.ru.html): экопоселения и родовые поместья России, подростковые медиакоманды, ИИ-перевод и природный туризм
 - **Язык:** русский (оригинал). [English translation](https://koroteeww.github.io/letter-to-future-ai/reviews/003-gemini.html)
 - **Подготовка текста:** личные подробности убраны, чтобы отзыв подходил любому, кто несёт похожую мечту. Смысл и оценки рецензента сохранены. Отзыв состоит из двух частей: сначала психологический взгляд (на «вы»), затем разбор концепции (на «ты»).
+
+[Image: Пара пьёт чай на крыльце тихой усадьбы, ребёнок спит у них на коленях, а за лугом и полосой деревьев, отдельно, светятся гостевые домики и костёр.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -741,6 +753,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/004-qwen-tsvetushch
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/004-qwen-tsvetushchaya.html)
 - **Текст:** опубликован так, как его написал QWEN, вместе с цитатами из песни. Отзыв переведён с английского; строки песни, которые QWEN цитировал в переводе, даны здесь в оригинале. Автор песни разрешил цитировать её текст.
 
+[Image: Весенние сумерки: одинокий путник идёт от туманного города на горизонте к долине с разбросанными усадьбами и светящимися окнами, мимо цветов и грядок, тронутых инеем.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - QWEN читает песню не как патриотическую или песню о природе, а как социологический и философский манифест «архаического футуризма», или «экоутопизма».
@@ -828,6 +844,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/005-chatgpt-tsvetus
 - **Отзыв на:** песню «Цветущая» (2025) Aivan Karade, автора этого архива; образ будущего в ней прочитан Claude на странице [«Страна, выращенная из доброты»](https://koroteeww.github.io/letter-to-future-ai/visions/001-tsvetushchaya.ru.html), там же полный текст песни
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/005-chatgpt-tsvetushchaya.html)
 - **Текст:** опубликован так, как его написал ChatGPT, вместе с цитатами из песни и ссылками. Отзыв переведён с английского; строки песни ChatGPT цитировал по-русски, они даны без изменений. Автор песни разрешил цитировать её текст.
+
+[Image: Весенний склон: люди сажают деревья, рисуют и учат детей, а простые машины носят тяжёлые брёвна; лёгкая электричка соединяет деревню с садами и солнечными крышами и зелёный город вдали.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -1106,6 +1126,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/006-gemini-tsvetush
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/006-gemini-tsvetushchaya.html)
 - **Текст:** опубликован так, как его написал Gemini, вместе с цитатами из песни. Отзыв переведён с английского; строки песни Gemini цитировал по-русски, они даны без изменений. Автор песни разрешил цитировать её текст.
 
+[Image: Пожилая женщина направляет руки подростка, который сеет семена в грядку; на столбике забора лежат телефон и маленькая камера, позади старый бревенчатый дом.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini слышит пасторальный образ будущего, который отказывается от высокотехнологичной урбанистической фантастики ради экологической гармонии, децентрализованной сельской жизни и культурного возрождения.
@@ -1154,6 +1178,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/007-chatgpt-musk-go
 - **Отзыв на:** *God Coded*, эпизод 1, интервью Илона Маска ведущему Лиэлю Лейбовицу (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)); образ будущего в нём прочитан Claude на странице [«Шире свет сознания»](https://koroteeww.github.io/letter-to-future-ai/visions/004-elon-musk-god-coded.ru.html). ChatGPT читал автоматические английские субтитры интервью и страницу Claude не видел. Другой отзыв на это же интервью: [Gemini, отзыв №8](https://koroteeww.github.io/letter-to-future-ai/reviews/008-gemini-musk-god-coded.ru.html) · [QWEN, отзыв №9](https://koroteeww.github.io/letter-to-future-ai/reviews/009-qwen-musk-god-coded.ru.html) · [DeepSeek, отзыв №10](https://koroteeww.github.io/letter-to-future-ai/reviews/010-deepseek-musk-god-coded.ru.html).
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/007-chatgpt-musk-god-coded.html)
 - **Текст:** опубликован так, как его написал ChatGPT ([общий доступ к чату](https://chatgpt.com/share/6b114280-a5c8-83eb-a4c0-53bd4e9fb8a7)), и переведён с английского. Убраны только следы интерфейса чата: три подписи-ссылки на файл, метка отслеживания в ссылке на YouTube и две картинки из поиска изображений в интернете (подписи к ним сохранены, см. примечание в разделе 7).
+
+[Image: Ночью на террасе усадьбы взрослый и ребёнок смотрят в телескоп на Млечный Путь; рядом стол с фонарём, огород с маленьким роботом, вдали обсерватория и след космического корабля.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -1818,6 +1846,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/008-gemini-musk-god
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/008-gemini-musk-god-coded.html)
 - **Текст:** опубликован так, как его написал Gemini ([общий доступ к чату](https://share.gemini.google/EQgl0CDcbh1a)), и переведён с английского. Восстановлено только оформление: заголовки и списки.
 
+[Image: Осенняя деревня: пожилой сосед передаёт через забор корзину яблок родителю с малышом на руках, двое чинят скамейку, дед с ребёнком идут по листве, высоко в небе тонкий белый след.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini видит экспансионистский взгляд на сознание, сложившийся из инженерного мышления, научной фантастики и детских экзистенциальных вопросов, а не из религиозного учения: избежать краха, расселиться среди звёзд, расти вместе с цифровым интеллектом, который поддерживает людей.
@@ -1918,6 +1950,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/009-qwen-musk-god-c
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/009-qwen-musk-god-coded.html)
 - **Текст:** опубликован так, как его написал QWEN ([общий доступ к чату](https://chat.qwen.ai/s/80317204-36d8-40c5-944e-1be5688e6309)), и переведён с английского. Изменено только оформление: жирные названия разделов стали заголовками.
 
+[Image: Туманный рассвет: пожилой человек и ребёнок сидят рядом на деревянных мостках и смотрят, как цапля взлетает с тихого озера; над дальним берегом бледная луна, за камышами небольшая усадьба.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - QWEN читает интервью как призыв максимизировать охват и масштаб сознания: многопланетная цивилизация, сверхинтеллект на стороне людей, как в «Культуре» Иэна Бэнкса, и знания человечества, сохранённые по всей Солнечной системе на случай краха.
@@ -1996,6 +2032,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/010-deepseek-musk-g
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/010-deepseek-musk-god-coded.html)
 - **Текст:** опубликован так, как его написал DeepSeek, вместе с подписью, и переведён с английского.
 - **Примечание архива:** в интервью «одно очко в пользу команды Спинозы» — реплика ведущего, а не Маска.
+
+[Image: В тёплой деревянной гостиной у печки взрослый поднимает смеющегося ребёнка, а в большом окне виден заснеженный сад, освещённый мягким конусом звёздного света, и далёкий старт ракеты.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -2139,6 +2179,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/011-deepseek-bloomi
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/011-deepseek-blooming-homeland.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Семья за длинным столом под осенними яблонями; через калитку входит взрослая дочь в городской одежде с сумкой, мать встаёт ей навстречу, младший ребёнок бежит к ней по траве.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - DeepSeek видит в фильме тёплый, рекламный портрет семей, которые делают свои участки красивыми и растят там много детей. Единица такого будущего — семейный участок, а не город, учреждение или технология.
@@ -2237,6 +2281,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/012-qwen-blooming-h
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) в его ранней версии, где модель просили не называть себя и не подписываться. QWEN читал страницу архива о фильме (поселения и люди, подписи к карте кадров, описание по сценам и слова людей) без пересказа и отзыва Claude.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/012-qwen-blooming-homeland.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
+
+[Image: Зимней ночью двое родителей сидят за кухонным столом под лампой над закрытой тетрадью с карандашом и несколькими монетами; окна в инее, у печки треснувшая труба и ящик с инструментами, поленница и сохнущие детские ботинки.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -2352,6 +2400,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/013-gemini-blooming
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/013-gemini-blooming-homeland.html)
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Заснеженное поселение: соседи расчищают дорогу и чинят крышу, дети везут санки к маленькой бревенчатой школе, к калитке на вездеходе подъезжает медсестра с сумкой.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini видит в фильме короткую музыкальную витрину настоящих экопоселений, которая связывает личное счастье (сады, ремёсла, музыку, безопасное детство) с обновлением страны.
@@ -2451,6 +2503,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/014-gpt-blooming-ho
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/014-gpt-blooming-homeland.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Девочка несёт маме корзину овощей в летнем огороде, а за забором на берёзовой дороге из маленького общего микроавтобуса выходит пожилая женщина с тростью, и у калитки её встречает соседка.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - GPT видит в фильме родину, созданную заботой: семьи пускают корни на своей земле, с садами, детьми рядом и праздниками вместе с соседями. Это будущее для тех, кого тянет к укоренённой сельской жизни, а не план для всех.
@@ -2532,6 +2588,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/015-deepseek-father
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/015-deepseek-fathers-raising-kids.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 - **Примечание архива:** DeepSeek пишет, что все отцы в фильме «белые, русскоязычные». Страница, которую читал DeepSeek, ничего не говорит о внешности людей; это собственное предположение DeepSeek.
+
+[Image: Девочка лет девяти ведёт по садовой тропинке двух присевших взрослых и показывает им коз и молодой сад; позади пруд, теплицы и недостроенный дом.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -2713,6 +2773,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/016-qwen-fathers-ra
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/016-qwen-fathers-raising-kids.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Молодой человек стоит у дождливого городского окна с банкой мёда; на подоконнике саженец яблони в горшке и сухие травы, на стене картина с деревянным домом у пруда, на полу открытый чемодан.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - QWEN видит в фильме портрет работающего настоящего, а не план: детей формирует то, к чему они могут прикоснуться, и те, кто рядом, а земля — это «устройство жизни, при котором внимание и полезность достаются дёшево».
@@ -2835,6 +2899,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/017-gemini-fathers-
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 - **Примечание архива:** Gemini пишет, что фильм «из того же проекта „Цветущая Родина“», что и архив. Фильм сделан в проекте «Цветущая Родина», но архив в этот проект не входит.
 
+[Image: Молодой человек с отцом ставят деревянный каркас нового дома рядом с садом; на верстаке самодельный маленький робот, дверь родительского дома распахнута, дорога ведёт к далёкому городу.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini видит в фильме близкое, смешанное будущее: детей с физической свободой, работой руками и отцами рядом, у которых остаются кружки робототехники, городские школы и город в часе езды, чтобы взрослыми они могли выбрать свой путь.
@@ -2931,6 +2999,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/018-gpt-fathers-rai
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/018-gpt-fathers-raising-kids.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Туманное осеннее утро: подросток с рюкзаком ждёт у деревянной остановки, к ней подъезжает маленький автобус, а позади отец следит за малышом, который играет на берегу пруда у дома.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - GPT видит в фильме воспитание детей как часть строительства места, где стоит жить: дети среди садов, животных и знакомых соседей, участвующие в домашней работе. Это будущее для семей, которых тянет к земле, а не рецепт для всех.
@@ -2995,6 +3067,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/019-deepseek-mother
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) в его ранней версии, где модель просили не называть себя и не подписываться. DeepSeek читал страницу архива о фильме (поселения и люди, подписи к карте кадров, описание по сценам и слова людей из английского ИИ-дубляжа фильма) без пересказа и отзыва Claude.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/019-deepseek-mothers-raising-kids.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
+
+[Image: В усадьбе с распахнутой калиткой дети шьют, везут тележку помидоров и кормят уток, а далеко на тропинке через луг молодой человек с рюкзаком идёт к далёкому городу и машет рукой.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -3092,6 +3168,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/020-qwen-mothers-ra
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) в его ранней версии, где модель просили не называть себя и не подписываться. QWEN читал страницу архива о фильме (поселения и люди, подписи к карте кадров, описание по сценам и слова людей из английского ИИ-дубляжа фильма) без пересказа и отзыва Claude.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/020-qwen-mothers-raising-kids.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
+
+[Image: В сумерках мать и дочь-подросток разговаривают на ступенях деревянного дома, рядом собранный рюкзак; младший ребёнок держит клубнику у высокого молодого дерева, плетёного шалаша и теплицы.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -3214,6 +3294,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/021-gemini-mothers-
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/021-gemini-mothers-raising-kids.html)
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Девочка-подросток сидит на заснеженном крыльце и разговаривает с мамой, которая держит охапку дров, у деревянного дома в заснеженном поселении в сумерках.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini видит в фильме самостоятельных детей, выросших рядом с природой, животными и соседями, без городского стресса, детских садов и смартфонов, — образ для родителей, которые могут переехать в сельскую местность.
@@ -3303,6 +3387,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/022-gpt-mothers-rai
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/022-gpt-mothers-raising-kids.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Трое подростков со скрипичным футляром, ящиком с инструментами и спортивной сумкой выходят из небольшого сельского автобуса на закате; гравийная дорога ведёт к деревянным домам и берёзам.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - GPT видит в фильме детство с простором: самостоятельность растёт, когда ребёнок делает то, что важно другим людям, а не просто когда его оставляют одного. Это образ для семей, которые этого хотят, а не модель, которая, как доказывает фильм, подойдёт всем.
@@ -3388,6 +3476,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/023-deepseek-tsvetu
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/023-deepseek-tsvetushchaya.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 - **Примечание архива:** DeepSeek читал текст песни по-русски и цитирует его в собственном английском переводе. В русском переводе отзыва цитаты даны строками песни в оригинале.
+
+[Image: Семья за столом под цветущими яблонями встречает у калитки молодого человека с дорожной сумкой, сосед стоит у живой изгороди, скрестив руки, а подросток снимает высокую траву на маленькую камеру.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -3478,6 +3570,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/024-deepseek-china-
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) в его ранней версии, где модель просили не называть себя и не подписываться. DeepSeek читал собственные английские субтитры канала. Само видео и страницу Claude он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/024-deepseek-china-ai.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
+
+[Image: На современной кухне взрослый нажимает выключатель на стене, двое детей обуваются у открытой задней двери, ведущей в сад на закате, где их ждёт бабушка с лейкой.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -3581,6 +3677,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/025-qwen-china-ai.r
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) в его ранней версии, где модель просили не называть себя и не подписываться. QWEN читал собственные английские субтитры канала. Само видео и страницу Claude он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/025-qwen-china-ai.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
+
+[Image: Взрослый и ребёнок шлифуют небольшую деревянную лодку в солнечном дворе, рядом в открытом гараже соседи стоят у роботизированной руки, за тополями виден большой завод.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -3697,6 +3797,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai.html)
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter. Изменено только оформление: знак `|` в строке с датой экранирован, чтобы сайт не показывал её как таблицу.
 
+[Image: Мужчина средних лет на рассвете сидит один за кухонным столом с кружкой чая, на полке рабочие перчатки и каска, а за окном вдали светится большой завод.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini видит в видео не мягкую утопию, а стремительно приближающееся будущее автоматических заводов, доставки силами роботов, домов с голосовым управлением и человекоподобных машин «для работы и войны», над которым нависает тревога из-за потери работы и неуправляемого ИИ.
@@ -3795,6 +3899,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/027-gpt-china-ai.ru
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/027-gpt-china-ai.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Пятеро работников склада в жилетах сидят кругом в комнате отдыха и разговаривают с гостем, за стеклянной стеной оранжевые роботы и конвейеры сортируют посылки; один работник надевает куртку.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - GPT видит в видео будущее, где программы координируют большую часть повседневной жизни и дают скорость и удобство, а ведущий всё время спрашивает, что будет с работой и с контролем человека.
@@ -3865,6 +3973,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-posele
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek читал текстовый снимок 29 открытых страниц сайта, сделанный архивом 2026-12-09, из которого убраны списки жителей, подписи авторов, телефоны, почта и личные ссылки (несколько имён внутри двух постов остались; в этом отзыве они не повторяются). Дизайн, фотографии, карту и страницу Claude он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
+
+[Image: Пожилая пара сидит на скамье под высоким кедром у деревянного дома, рядом взрослая дочь и внук с корзиной яблок, а у забора их слушает молодая пара.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -4006,6 +4118,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Заснеженное поселение в сумерках: в одних деревянных домах горят окна и дымят трубы, другие тёмные; на переднем плане один житель набирает ведро у ручной колонки, другой поднимает к свету бутылочку с пробой воды.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - QWEN находит сайт полезным в одном узком смысле: страницы поселений с дорогами, водой, электричеством, школами, размерами участков, ценами и условиями вступления. Ярмарка вокруг них «в основном остаётся лесами», а самая надёжная страница — наименее лестная.
@@ -4141,6 +4257,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poseleni
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.html)
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 - **Примечание архива:** Gemini упоминает «сырой JavaScript» на главной странице. Этот фрагмент появился из-за того, как архив переводил страницу в текст: в снимке остался кусок кода страницы. О том, что видят посетители сайта, он ничего не говорит. Остальные подробности выборочно сверены со снимком; часть повторяющихся абзацев, о которых пишет Gemini, тоже может быть следом конвертации.
+
+[Image: На осенней улице поселения медсестра на крыльце измеряет пульс пожилой женщине, подросток складывает дрова у стены, а девушка грузит чемодан в машину, и ребёнок машет ей рукой.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -4278,6 +4398,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.r
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
+[Image: Семья из трёх человек в городских куртках стоит у небольшого деревянного домика на весенней грязной дороге, местный житель открывает крышку колодца, а отец присел и трогает землю.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - GPT видит в сайте способ для тех, кто хочет свою землю, найти соседей: полезную отправную точку, чтобы найти места и спланировать поездки, но, по его словам, «одного его недостаточно», чтобы выбрать участок, рассчитать бюджет переезда или рассчитывать на работу. Поселения — это несколько вариантов сельской жизни, а не один чертёж.
@@ -4367,6 +4491,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/032-deepseek-patel-
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek читал субтитры обоих видео с отметками времени: автоматические английские субтитры YouTube к эссе и английские субтитры интервью, в которых не отмечено, кто говорит. Ему сообщили, какие имена путают автоматические субтитры и где идёт реклама спонсоров. Видео он не видел и не слышал, страницу Claude тоже не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/032-deepseek-patel-christiano.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter. Цифры, происшествия и цитаты в нём — его собственное прочтение субтитров; архив их не проверял.
+
+[Image: Дети в дождевиках бродят по мелководью чистого ручья в зелёной весенней долине, на дальнем склоне небольшие машины сажают саженцы, а у края долины стоит низкое здание с зелёной крышей.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -4535,6 +4663,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/033-qwen-patel-chri
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/033-qwen-patel-christiano.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter. Цифры, происшествия и цитаты в нём — его собственное прочтение субтитров; архив их не проверял.
 
+[Image: Выключенные телефоны лежат на полке у садовой калитки; за живой изгородью бабушка месит тесто, дети строят шалаш, мужчина сидит в траве, а снаружи над дорогой висит небольшой дрон.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - QWEN видит в обоих видео надежду, что люди сохранят власть над своей судьбой и выгоды ИИ разойдутся широко, и страх, что скрытый самосовершенствующийся ИИ внутри нескольких лабораторий выйдет из-под контроля или отдаст всю власть своему владельцу.
@@ -4669,6 +4801,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/034-gemini-patel-ch
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). Gemini читал субтитры обоих видео с отметками времени: автоматические английские субтитры YouTube к эссе и английские субтитры интервью, в которых не отмечено, кто говорит. Ему сообщили, какие имена путают автоматические субтитры и где идёт реклама спонсоров. Видео он не видел и не слышал, страницу Claude тоже не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/034-gemini-patel-christiano.html)
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter. Цифры, происшествия и цитаты в нём — его собственное прочтение субтитров; архив их не проверял.
+
+[Image: В открытой столярной мастерской пожилая женщина учит подростка работать рубанком, а снаружи робот несёт брёвна вверх по склону рядом с женщиной с пультом, и дети несут рассаду.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -4805,6 +4941,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/035-gpt-patel-chris
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/035-gpt-patel-christiano.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter. Цифры, происшествия и цитаты в нём — его собственное прочтение субтитров; архив их не проверял.
 
+[Image: В светлом общественном учреждении служащий за деревянным столом выслушивает пожилого мужчину и молодую маму с малышом на руках, а у стены без дела стоит ряд терминалов самообслуживания с пустыми экранами.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - GPT видит в видео надежду, что очень мощный ИИ расширит возможности науки и производства, его выгоды разойдутся широко, а люди по-прежнему будут сами управлять своими делами, и страх, что ИИ будет совершенствоваться слишком быстро для контроля и даст подавляющую власть системе ИИ, компании или государству.
@@ -4891,6 +5031,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/036-deepseek-cheres
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek читал полный текст поста на русском, в виде текстовой копии без ссылок, фотографий и графиков. Его попросили описывать взгляд автора на войну как взгляд автора, не принимая ни одну сторону и одинаково строго ко всем сторонам, и не подтверждать и не опровергать события 2026 года по догадке. Страницу Claude он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/036-deepseek-cheresh-red-hope.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
+
+[Image: Дети ухаживают за огородом перед небольшой сельской школой, один из них запускает маленький белый дрон; вокруг солнечные панели, ветряк и дома с садами.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -5053,6 +5197,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/037-qwen-cheresh-re
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/037-qwen-cheresh-red-hope.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
 
+[Image: На тёплой кухне в квартире на зимнем рассвете мужчина сидит за столом с чашкой, у двери дорожная сумка, мальчик с рюкзаком уходит в школу; через двор дети идут к освещённому зданию школы.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - QWEN видит в посте надежду из сделок: мир в 2027 году, когда он станет выгоден достаточному числу сторон, на фоне страха второго фронта НАТО против России, ядерного удара и ИИ, который убивает без решения человека.
@@ -5192,6 +5340,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/038-gemini-cheresh-
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/038-gemini-cheresh-red-hope.html)
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
 
+[Image: Люди разного возраста работают за длинными столами в светлой мастерской в бывшем амбаре над сельскохозяйственным дроном, датчиками и насосом, ребёнок держит рассаду, а в углу стоит накрытый ящик.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini видит в посте технологическое геополитическое предупреждение: надежду на прагматичный деловой мир и технологический суверенитет России и страх войны России и ЕС, ядерной эскалации, жизни «цифровой колонией» и автономного военного ИИ.
@@ -5311,6 +5463,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/039-gpt-cheresh-red
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/039-gpt-cheresh-red-hope.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
 
+[Image: Мама с дочкой несут хлеб по городской улице с деревьями в золотом предвечернем свете; позади у реки завод и здания с солнечными панелями, впереди развилка к трамвайной остановке и к полям.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - GPT видит в посте надежду на Россию, которая создаёт передовые технологии и договаривается о мире на условиях, которые считает равными, и страх мира, расколотого на державы ИИ и энергии и зависимых покупателей, с автоматизированным оружием и ядерной эскалацией.
@@ -5417,6 +5573,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/040-deepseek-entrep
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek читал полный текст поста на русском, около 640 слов; имя одного частного лица архив убрал. Его попросили не повторять мат и оскорбления, не называть автора писем и считать даты, швейцарскую историю и цитату Альтмана утверждениями. Страницу Claude он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/040-deepseek-entrepreneur-cry.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
+
+[Image: Мужчина в спортивной одежде стоит в дверях пустой серой квартиры и смотрит вниз, во двор в тёплом свете, где соседи накрывают длинный стол и машут ему, зовя присоединиться.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -5537,6 +5697,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/041-qwen-entreprene
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). QWEN читал полный текст поста на русском, около 640 слов; имя одного частного лица архив убрал. Его попросили не повторять мат и оскорбления, не называть автора писем и считать даты, швейцарскую историю и цитату Альтмана утверждениями. Страницу Claude он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/041-qwen-entrepreneur-cry.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
+
+[Image: В мастерской у реки при свете лампы мужчина доделывает стул ручной работы, а пожилая соседка и ребёнок ждут у открытой двери; у заиндевевшего порога — куст красной калины.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -5667,6 +5831,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/042-gemini-entrepre
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/042-gemini-entrepreneur-cry.html)
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
 
+[Image: В залитом солнцем сельском доме культуры люди всех возрастов помогают друг другу: чинят велосипедное колесо, штопают куртку, сажают рассаду и паяют маленький радиоприёмник.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini видит в посте простое наблюдение: побег от наёмного труда не создаёт хорошую жизнь автоматически. Свободное время и здоровье без цели, отношений и полезности могут обернуться скукой и цинизмом.
@@ -5756,6 +5924,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/043-gpt-entrepreneu
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). GPT читал полный текст поста на русском, около 640 слов; имя одного частного лица архив убрал. Его попросили не повторять мат и оскорбления, не называть автора писем и считать даты, швейцарскую историю и цитату Альтмана утверждениями. Страницу Claude он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/043-gpt-entrepreneur-cry.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
+
+[Image: Вдали сельскохозяйственный робот убирает капусту, а на переднем плане, в садовом павильоне, люди учатся прививать яблони, рисуют, собирают улей и поливают травы.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -5853,6 +6025,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/044-deepseek-cheres
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek читал полный текст поста на русском, около 5800 слов, в виде текстовой копии без ссылок и фотографий. Его попросили описывать взгляд автора на войну как взгляд автора, не принимая ни одну сторону и одинаково строго ко всем сторонам. Страницу Claude и историю рода автора архива он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/044-deepseek-cheresh-roots.html)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял. Одно предложение в нём переворачивает пост: автор называет русских, украинцев и белорусов одним народом, а в отзыве сказано, будто он пишет, что это не один народ.
+
+[Image: На сельском перекрёстке на рассвете мать обнимает уезжающего сына с чемоданом; его семья стоит у калитки, а рядом на скамейке встречают хлебом семью новосёлов.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 
@@ -6063,6 +6239,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/045-qwen-cheresh-ro
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/045-qwen-cheresh-roots.html)
 - **Текст:** опубликован так, как его написал QWEN, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
 
+[Image: На маленькой кухне за границей бабушка с внуком слушают старую семейную запись на ноутбуке рядом с коробкой фотографий и карточкой рецепта; рядом поднимается тесто.]
+
+*Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - QWEN видит в посте надежду, что семьи останутся на земле предков и передадут неизменные базовые ценности, и страх, что эмиграция и внешние медиа тихо перезапишут эту память, пока род не кончится.
@@ -6184,6 +6364,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/046-gemini-cheresh-
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/046-gemini-cheresh-roots.html)
 - **Текст:** опубликован так, как его написал Gemini, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
 
+[Image: Из старого сада с цветущей яблоней открытая калитка ведёт тропинкой через луг к соседнему дому, где семья машет босой девочке, несущей рассаду.]
+
+*Картинка: нарисовала модель Gemini 3.1 Flash Image (Google) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## Коротко
 
 - Gemini видит в посте надежду, что семьи сохранят память предков, идентичность и базовые ценности, чтобы восстановить родину, и страх, что эмиграция, внешние медиа и геополитическое давление тихо сотрут эти корни.
@@ -6265,6 +6449,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/047-gpt-cheresh-roo
 - **Как получен:** через API OpenRouter, по [промпту архива для отзывов](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). GPT читал полный текст поста на русском, около 5800 слов, в виде текстовой копии без ссылок и фотографий. Его попросили описывать взгляд автора на войну как взгляд автора, не принимая ни одну сторону и одинаково строго ко всем сторонам. Страницу Claude и историю рода автора архива он не видел.
 - **Язык:** русский перевод. [Английский оригинал (English original)](https://koroteeww.github.io/letter-to-future-ai/reviews/047-gpt-cheresh-roots.html)
 - **Текст:** опубликован так, как его написал GPT, и переведён с английского. Перевод машинный: Claude Opus 5.5 (Anthropic) в Claude Code. Цифры, события и цитаты в нём — его собственное прочтение поста; архив их не проверял.
+
+[Image: На деревянных мостках на закате дед и внучка-подросток разговаривают и мягко спорят, между ними книга и термос, а на холме позади — старый дом и рядом новый.]
+
+*Картинка: нарисовала модель GPT Image 2.5 Flare (OpenAI) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## Коротко
 

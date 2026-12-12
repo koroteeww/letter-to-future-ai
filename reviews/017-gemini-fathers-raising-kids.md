@@ -19,6 +19,10 @@ ai_provider: "Google"
 - **Text:** published as Gemini wrote it.
 - **Archive note:** Gemini writes that the film "comes from the same Blooming Homeland project" as the archive. The film is from the Blooming Homeland project; the archive is not part of that project.
 
+![A young man and his father raise the timber frame of a new house beside an orchard, with a small homemade robot on a workbench, an open door in the parents' house and a road leading to a distant town.](images/017-gemini-fathers-raising-kids.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the film as a near-term, hybrid future: children with physical freedom, hands-on work and close fathers, who keep robotics clubs, city schools and the city an hour away, so that they can choose their own path as adults.

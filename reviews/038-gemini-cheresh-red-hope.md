@@ -18,6 +18,10 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](038-gemini-cheresh-red-hope.ru.md)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+![People of different ages work at long tables in a bright barn workshop on a farm drone, sensors and a water pump, a child holds seedlings, and a covered crate sits in a corner.](images/038-gemini-cheresh-red-hope.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the post as a tech-centric geopolitical warning: it hopes for a pragmatic, business-driven peace and Russian technological sovereignty, and fears a Russia–EU war, nuclear escalation, life as a "digital colony" and autonomous military AI.

@@ -18,6 +18,10 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](018-gpt-fathers-raising-kids.ru.md)
 - **Text:** published as GPT wrote it.
 
+![On a foggy autumn morning a teenager with a backpack waits at a wooden roadside shelter as a small shuttle approaches, while behind, a father watches a toddler playing on the bank of a homestead pond.](images/018-gpt-fathers-raising-kids.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the film as raising children as part of building a place worth living in: children among gardens, animals and familiar neighbours, sharing the household's work. It is a future for families drawn to the land, not a prescription for everyone.

@@ -18,6 +18,10 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](026-gemini-china-ai.ru.md)
 - **Text:** published as Gemini wrote it. Only the formatting is changed: the `|` in the date line is escaped, so that the site does not show the line as a table.
 
+![A middle-aged man sits alone at a kitchen table with a mug of tea at dawn, work gloves and a hard hat on a shelf, looking out at a large lit factory in the distance.](images/026-gemini-china-ai.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the video as no gentle utopia but a fast-approaching future of automated factories, robot-run delivery, voice-controlled homes and humanoid machines "built for work and war", shadowed by anxiety over lost jobs and runaway AI.

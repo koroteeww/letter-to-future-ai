@@ -18,6 +18,10 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](024-deepseek-china-ai.ru.md)
 - **Text:** published as DeepSeek wrote it.
 
+![In a modern kitchen a parent presses a wall switch while two children put on boots at an open back door leading to a garden at sunset, where a grandmother waits with a watering can.](images/024-deepseek-china-ai.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads the video as "a tour of elegant automation, not a vision of a good life": corporate ecosystems that join phone, car, home, warehouse and robot into one stack, offering awe more than a social vision.

@@ -17,6 +17,10 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](009-qwen-musk-god-coded.ru.md)
 - **Text:** published as QWEN wrote it ([shared chat](https://chat.qwen.ai/s/80317204-36d8-40c5-944e-1be5688e6309)). Only the formatting is changed: the bold section titles are now headings.
 
+![At a misty dawn an elderly person and a child sit together on a wooden pier watching a heron rise from a still lake, with a pale moon above the far shore and a small homestead beyond the reeds.](images/009-qwen-musk-god-coded.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the interview as a call to maximize the scope and scale of consciousness: a multi-planetary civilization, a pro-human superintelligence like Iain Banks's *Culture*, and human knowledge archived across the solar system against collapse.

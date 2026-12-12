@@ -18,6 +18,10 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](029-qwen-poselenia.ru.md)
 - **Text:** published as QWEN wrote it.
 
+![A snowy settlement at dusk where some wooden houses have lit windows and smoking chimneys and others are dark; in front, one resident fills a bucket at a hand pump and another holds up a water sample bottle.](images/029-qwen-poselenia.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN finds the site useful in one narrow way: settlement pages with roads, water, electricity, schools, plot sizes, prices and entry terms. The marketplace around them is "mostly scaffolding", and the most trustworthy page is the least flattering one.

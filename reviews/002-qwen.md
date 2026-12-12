@@ -17,6 +17,10 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English translation. [Russian original (Русский оригинал)](002-qwen.ru.md)
 - **Editing:** personal details were removed so the review speaks to anyone who carries a similar dream; "you" means that person. The reviewer's meaning and judgements are kept. Translated from Russian.
 
+![A teenage girl kneels in a vegetable bed filming a laughing, muddy child pulling carrots, while an older mentor guides her camera; smoke rises from a small wooden bathhouse behind them.](images/002-qwen.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - The dream is called a manifesto of a new Russian renaissance, where the ancient and natural meet the digital and global.

@@ -375,6 +375,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/001-gpt-sol.html
 - **Language:** English translation. [Russian original (Русский оригинал)](https://koroteeww.github.io/letter-to-future-ai/reviews/001-gpt-sol.ru.html)
 - **Editing:** personal details were removed so the review speaks to anyone who carries a similar dream; "you" means that person. The reviewer's meaning and judgements are kept. Translated from Russian.
 
+[Image: Three teenagers film life in a small forest settlement in late summer: a drone over a garden, an older man by a young orchard with a few dead saplings, a family baking bread at a clay oven, and guests walking to the river.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - The dream is strong because it joins love, a concrete picture of the future, a way to spread it, and an economic mechanism.
@@ -554,6 +558,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/002-qwen.html
 - **Language:** English translation. [Russian original (Русский оригинал)](https://koroteeww.github.io/letter-to-future-ai/reviews/002-qwen.ru.html)
 - **Editing:** personal details were removed so the review speaks to anyone who carries a similar dream; "you" means that person. The reviewer's meaning and judgements are kept. Translated from Russian.
 
+[Image: A teenage girl kneels in a vegetable bed filming a laughing, muddy child pulling carrots, while an older mentor guides her camera; smoke rises from a small wooden bathhouse behind them.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - The dream is called a manifesto of a new Russian renaissance, where the ancient and natural meet the digital and global.
@@ -644,6 +652,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/003-gemini.html
 - **Reviews:** [Letter 1: The Dream](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html): Russia's eco-settlements and ancestral estates, teenage media teams, AI translation and nature-based tourism
 - **Language:** English translation. [Russian original (Русский оригинал)](https://koroteeww.github.io/letter-to-future-ai/reviews/003-gemini.ru.html)
 - **Editing:** personal details were removed so the review speaks to anyone who carries a similar dream. The reviewer's meaning and judgements are kept. Translated from Russian. The review has two parts: first a psychological view (formal in Russian), then an analysis of the concept (informal).
+
+[Image: A couple drinks tea on the porch of a quiet homestead with a sleeping child, while across a meadow and a line of trees a separate group of guest cabins glows around a campfire.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -742,6 +754,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/004-qwen-tsvetushch
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/004-qwen-tsvetushchaya.ru.html)
 - **Text:** published as QWEN wrote it, including its quotations from the song. The song's author gave permission to quote his lyrics.
 
+[Image: At spring twilight a lone traveler walks from a hazy city on the horizon toward a valley of scattered homesteads with lit windows, past frost-covered blossoms and garden beds.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the song not as a patriotic or nature song but as a sociological and philosophical manifesto of "Archaic Futurism" or "Eco-Utopianism".
@@ -829,6 +845,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/005-chatgpt-tsvetus
 - **Reviews:** the song «Цветущая» (Blooming, 2025) by Aivan Karade, the author of this archive, read by Claude in [Vision 1: A Country Grown from Kindness](https://koroteeww.github.io/letter-to-future-ai/visions/001-tsvetushchaya.html), where the full lyrics are given
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/005-chatgpt-tsvetushchaya.ru.html)
 - **Text:** published as ChatGPT wrote it, including its quotations from the song and its links. The song's author gave permission to quote his lyrics.
+
+[Image: On a spring hillside people plant trees, paint and teach children while simple machines carry heavy logs; a light-rail line links a village of solar-roofed garden homes with a green city in the distance.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -1107,6 +1127,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/006-gemini-tsvetush
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/006-gemini-tsvetushchaya.ru.html)
 - **Text:** published as Gemini wrote it, including its quotations from the song. The song's author gave permission to quote his lyrics.
 
+[Image: An elderly woman guides a teenager's hands as they sow seeds in a garden bed, with a phone and a small camera resting on a fence post and an old log house behind them.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini hears a pastoral vision of the future that rejects high-tech, urbanized sci-fi in favor of ecological harmony, decentralized rural living and cultural revival.
@@ -1155,6 +1179,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/007-chatgpt-musk-go
 - **Reviews:** *God Coded*, Episode 1, an interview of Elon Musk by Liel Leibovitz (Tablet Studios, 2026-12-01, [YouTube](https://www.youtube.com/watch?v=-c2zvob2TN0)), read by Claude in [Vision 4: A Wider Light of Consciousness](https://koroteeww.github.io/letter-to-future-ai/visions/004-elon-musk-god-coded.html). ChatGPT read the interview's automatic English captions and did not see Claude's page. Another review of the same interview: [Gemini, Review 8](https://koroteeww.github.io/letter-to-future-ai/reviews/008-gemini-musk-god-coded.html) · [QWEN, Review 9](https://koroteeww.github.io/letter-to-future-ai/reviews/009-qwen-musk-god-coded.html) · [DeepSeek, Review 10](https://koroteeww.github.io/letter-to-future-ai/reviews/010-deepseek-musk-god-coded.html).
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/007-chatgpt-musk-god-coded.ru.html)
 - **Text:** published as ChatGPT wrote it ([shared chat](https://chatgpt.com/share/6b114280-a5c8-83eb-a4c0-53bd4e9fb8a7)). Only leftovers of the chat interface are removed: three file-citation labels, a tracking tag in the YouTube link, and two pictures from a web image search (their captions are kept, see the note in section 7).
+
+[Image: On a homestead terrace at night a parent and child look through a telescope at the Milky Way, beside a lantern-lit table, a garden with a small robot, and a distant observatory and spacecraft trail.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -1819,6 +1847,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/008-gemini-musk-god
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/008-gemini-musk-god-coded.ru.html)
 - **Text:** published as Gemini wrote it ([shared chat](https://share.gemini.google/EQgl0CDcbh1a)). Only the formatting is restored: headings and lists.
 
+[Image: In an autumn village an older neighbor passes apples over a fence to a parent holding a toddler, two people mend a bench, and a grandfather walks with a child through leaves under a faint vapor trail.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini sees an expansionist view of consciousness shaped by an engineering mindset, science fiction and childhood existential questions rather than religious doctrine: avoid collapse, expand among the stars, grow alongside digital intelligence that supports people.
@@ -1919,6 +1951,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/009-qwen-musk-god-c
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/009-qwen-musk-god-coded.ru.html)
 - **Text:** published as QWEN wrote it ([shared chat](https://chat.qwen.ai/s/80317204-36d8-40c5-944e-1be5688e6309)). Only the formatting is changed: the bold section titles are now headings.
 
+[Image: At a misty dawn an elderly person and a child sit together on a wooden pier watching a heron rise from a still lake, with a pale moon above the far shore and a small homestead beyond the reeds.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the interview as a call to maximize the scope and scale of consciousness: a multi-planetary civilization, a pro-human superintelligence like Iain Banks's *Culture*, and human knowledge archived across the solar system against collapse.
@@ -1997,6 +2033,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/010-deepseek-musk-g
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/010-deepseek-musk-god-coded.ru.html)
 - **Text:** published as DeepSeek wrote it, signature included.
 - **Archive note:** in the interview, "one point for team Spinoza" is the interviewer's remark, not Musk's.
+
+[Image: In a warm wooden living room a parent lifts a laughing child by a stove, while through a large window a snowy garden lit by a soft cone of starlight and a distant rocket launch are visible.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -2140,6 +2180,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/011-deepseek-bloomi
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/011-deepseek-blooming-homeland.ru.html)
 - **Text:** published as DeepSeek wrote it.
 
+[Image: A family sits at a long outdoor table under autumn apple trees as a grown daughter in city clothes walks in through the gate with a bag, her mother rising to embrace her and a child running to meet her.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads the film as a warm, promotional portrait of families who make their own plots beautiful and raise many children there. The unit of this future is the family plot, not the city, the institution or technology.
@@ -2238,6 +2282,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/012-qwen-blooming-h
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) in its earlier version, which asked the model not to name itself or sign. QWEN read the archive's page about the film (settlements and people, shot-map captions, the scene-by-scene description and the people's words), without Claude's summary and review.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/012-qwen-blooming-homeland.ru.html)
 - **Text:** published as QWEN wrote it.
+
+[Image: On a winter night two parents sit at a lamp-lit kitchen table over a closed notebook, a pencil and a few coins, with frosted windows, a cracked pipe and toolbox by the stove, stacked firewood and children's boots drying.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -2353,6 +2401,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/013-gemini-blooming
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/013-gemini-blooming-homeland.ru.html)
 - **Text:** published as Gemini wrote it.
 
+[Image: In a snowy settlement neighbors shovel the road and fix a roof, children pull sleds to a small log schoolhouse, and a nurse with a bag arrives at a family's gate in a small vehicle.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the film as a short, music-driven showcase of real eco-settlements that ties personal happiness (gardens, crafts, music, safe childhoods) to national renewal.
@@ -2452,6 +2504,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/014-gpt-blooming-ho
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/014-gpt-blooming-homeland.ru.html)
 - **Text:** published as GPT wrote it.
 
+[Image: A girl carries a basket of vegetables to her mother in a summer garden, while beyond the fence an elderly woman with a cane steps off a small shared minibus on a birch-lined lane and is met at the gate by a neighbor.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the film as a homeland made through care: families putting down roots on their own land, with gardens, children close by and celebrations shared with neighbours. It is a future for people drawn to rooted rural life, not a plan for everyone.
@@ -2533,6 +2589,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/015-deepseek-father
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/015-deepseek-fathers-raising-kids.ru.html)
 - **Text:** published as DeepSeek wrote it.
 - **Archive note:** DeepSeek writes that every father in the film is "white, Russian-speaking". The page DeepSeek read says nothing about anyone's appearance; this is DeepSeek's own assumption.
+
+[Image: A girl of about nine leads two crouching adults along a garden path, pointing at goats and a young orchard, with a pond, greenhouses and a half-built house behind them.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -2714,6 +2774,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/016-qwen-fathers-ra
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/016-qwen-fathers-raising-kids.ru.html)
 - **Text:** published as QWEN wrote it.
 
+[Image: A young adult stands at a rainy city window holding a jar of honey, beside a potted apple sapling and dried herbs, with a painting of a wooden house by a pond on the wall and an open suitcase on the floor.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the film as a portrait of a working present, not a plan: children shaped by what they can touch and who is near, with the land as "the arrangement that makes attention and usefulness cheap".
@@ -2836,6 +2900,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/017-gemini-fathers-
 - **Text:** published as Gemini wrote it.
 - **Archive note:** Gemini writes that the film "comes from the same Blooming Homeland project" as the archive. The film is from the Blooming Homeland project; the archive is not part of that project.
 
+[Image: A young man and his father raise the timber frame of a new house beside an orchard, with a small homemade robot on a workbench, an open door in the parents' house and a road leading to a distant town.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the film as a near-term, hybrid future: children with physical freedom, hands-on work and close fathers, who keep robotics clubs, city schools and the city an hour away, so that they can choose their own path as adults.
@@ -2932,6 +3000,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/018-gpt-fathers-rai
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/018-gpt-fathers-raising-kids.ru.html)
 - **Text:** published as GPT wrote it.
 
+[Image: On a foggy autumn morning a teenager with a backpack waits at a wooden roadside shelter as a small shuttle approaches, while behind, a father watches a toddler playing on the bank of a homestead pond.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the film as raising children as part of building a place worth living in: children among gardens, animals and familiar neighbours, sharing the household's work. It is a future for families drawn to the land, not a prescription for everyone.
@@ -2996,6 +3068,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/019-deepseek-mother
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) in its earlier version, which asked the model not to name itself or sign. DeepSeek read the archive's page about the film (settlements and people, shot-map captions, the scene-by-scene description and the people's words, taken from the film's English AI dub), without Claude's summary and review.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/019-deepseek-mothers-raising-kids.ru.html)
 - **Text:** published as DeepSeek wrote it.
+
+[Image: Inside a homestead with its garden gate wide open, children sew, push a cart of tomatoes and feed ducks, while far along a meadow path a young adult with a backpack walks toward a distant town and waves back.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -3093,6 +3169,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/020-qwen-mothers-ra
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) in its earlier version, which asked the model not to name itself or sign. QWEN read the archive's page about the film (settlements and people, shot-map captions, the scene-by-scene description and the people's words, taken from the film's English AI dub), without Claude's summary and review.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/020-qwen-mothers-raising-kids.ru.html)
 - **Text:** published as QWEN wrote it.
+
+[Image: At dusk a mother and her teenage daughter talk on the steps of a wooden house, a packed rucksack beside them, while a younger child holds strawberries near a tall young tree, a willow hut and a greenhouse.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -3215,6 +3295,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/021-gemini-mothers-
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/021-gemini-mothers-raising-kids.ru.html)
 - **Text:** published as Gemini wrote it.
 
+[Image: A teenage girl sits on a snowy porch step talking with her mother, who holds an armful of firewood, outside a wooden house in a snowbound settlement at dusk.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the film as self-reliant children raised close to nature, animals and neighbours, free from city stress, kindergartens and smartphones, for parents who can move to the countryside.
@@ -3304,6 +3388,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/022-gpt-mothers-rai
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/022-gpt-mothers-raising-kids.ru.html)
 - **Text:** published as GPT wrote it.
 
+[Image: Three teenagers with a violin case, a toolbox and a sports bag step off a small country bus at sunset, with a gravel lane leading back to wooden houses and birches.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the film as a childhood with room to roam: independence grows through doing things that matter to other people, not just through being left alone. It is a vision for families who want it, not a model the film proves will work for everyone.
@@ -3389,6 +3477,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/023-deepseek-tsvetu
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/023-deepseek-tsvetushchaya.ru.html)
 - **Text:** published as DeepSeek wrote it.
 - **Archive note:** DeepSeek read the lyrics in Russian and quotes them in its own English translation. The Russian translation of the review uses the song's original lines.
+
+[Image: A family at a table under flowering apple trees welcomes a young man with a travel bag at the gate, a neighbour leans on the hedge with folded arms, and a teenager films tall grass with a small camera.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -3479,6 +3571,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/024-deepseek-china-
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) in its earlier version, which asked the model not to name itself or sign. DeepSeek read the channel's own English subtitles. It did not see the video or Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/024-deepseek-china-ai.ru.html)
 - **Text:** published as DeepSeek wrote it.
+
+[Image: In a modern kitchen a parent presses a wall switch while two children put on boots at an open back door leading to a garden at sunset, where a grandmother waits with a watering can.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -3582,6 +3678,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/025-qwen-china-ai.h
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html) in its earlier version, which asked the model not to name itself or sign. QWEN read the channel's own English subtitles. It did not see the video or Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/025-qwen-china-ai.ru.html)
 - **Text:** published as QWEN wrote it.
+
+[Image: A parent and child sand a small wooden boat in a sunny courtyard while neighbours stand by a robotic arm in an open garage, with a large factory visible behind poplar trees.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -3698,6 +3798,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai.ru.html)
 - **Text:** published as Gemini wrote it. Only the formatting is changed: the `|` in the date line is escaped, so that the site does not show the line as a table.
 
+[Image: A middle-aged man sits alone at a kitchen table with a mug of tea at dawn, work gloves and a hard hat on a shelf, looking out at a large lit factory in the distance.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the video as no gentle utopia but a fast-approaching future of automated factories, robot-run delivery, voice-controlled homes and humanoid machines "built for work and war", shadowed by anxiety over lost jobs and runaway AI.
@@ -3796,6 +3900,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/027-gpt-china-ai.ht
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/027-gpt-china-ai.ru.html)
 - **Text:** published as GPT wrote it.
 
+[Image: Five warehouse workers in vests sit in a circle in a break room talking with a visitor, while behind a glass wall orange robots and conveyors sort parcels; one worker puts on a coat.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the video as a future in which software coordinates much of everyday life, offering speed and convenience while the host keeps asking what happens to work and human control.
@@ -3866,6 +3974,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-posele
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek read a plain-text snapshot of 29 public pages of the site, made by the archive on 2026-12-09, with the residents lists, bylines, phone numbers, e-mails and personal links removed (a few names inside two posts remained; this review does not repeat them). It did not see the design, the photos, the map or Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.ru.html)
 - **Text:** published as DeepSeek wrote it.
+
+[Image: An elderly couple sit on a bench under a tall cedar beside a wooden house, with their grown daughter and a grandchild holding apples, while a younger couple listens at the fence.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -4007,6 +4119,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/029-qwen-poselenia.ru.html)
 - **Text:** published as QWEN wrote it.
 
+[Image: A snowy settlement at dusk where some wooden houses have lit windows and smoking chimneys and others are dark; in front, one resident fills a bucket at a hand pump and another holds up a water sample bottle.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN finds the site useful in one narrow way: settlement pages with roads, water, electricity, schools, plot sizes, prices and entry terms. The marketplace around them is "mostly scaffolding", and the most trustworthy page is the least flattering one.
@@ -4142,6 +4258,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poseleni
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/030-gemini-poselenia.ru.html)
 - **Text:** published as Gemini wrote it.
 - **Archive note:** Gemini mentions "raw JavaScript" on the home page. That fragment came from the archive's own conversion of the page into text, which left a piece of the page's code in the snapshot; it says nothing about what visitors see. The other details were spot-checked against the snapshot; some of the repeated paragraphs Gemini notes may also come from the conversion.
+
+[Image: On an autumn settlement lane a nurse takes an elderly woman's pulse on her porch, a teenage boy stacks firewood by the wall, and a young woman loads a suitcase into a car as a child waves.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -4279,6 +4399,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.h
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/031-gpt-poselenia.ru.html)
 - **Text:** published as GPT wrote it.
 
+[Image: A family of three in city jackets stands by a small wooden cabin on a muddy spring track while a resident opens a well lid and the father crouches to touch the soil.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the site as a way for people who want land of their own to find neighbours: a useful starting point for finding places and planning visits, but "not reliable enough on its own" to choose a plot, budget a move or count on a job. The settlements are several versions of rural life, not one blueprint.
@@ -4368,6 +4492,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/032-deepseek-patel-
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek read the subtitles of both videos with timestamps: YouTube's automatic English captions of the essay and the English subtitles of the interview, which do not mark who is speaking. It was told which names the automatic captions mishear and where the sponsor reads are. It did not see or hear the videos, and it did not see Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/032-deepseek-patel-christiano.ru.html)
 - **Text:** published as DeepSeek wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
+
+[Image: Children in rain jackets wade in a clear stream in a green spring valley, small machines plant saplings on a far hillside, and a low building with a green roof sits at the valley's edge.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -4536,6 +4664,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/033-qwen-patel-chri
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/033-qwen-patel-christiano.ru.html)
 - **Text:** published as QWEN wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
+[Image: Switched-off phones rest on a shelf by a garden gate; inside the hedge a grandmother kneads dough, children build a stick hut and a man sits in the grass, while a small drone hovers outside.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN sees both videos hoping that humans keep control of their fate and the gains of AI are widely spread, and fearing that hidden, self-improving AI inside a few labs escapes control or hands total power to its owner.
@@ -4670,6 +4802,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/034-gemini-patel-ch
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). Gemini read the subtitles of both videos with timestamps: YouTube's automatic English captions of the essay and the English subtitles of the interview, which do not mark who is speaking. It was told which names the automatic captions mishear and where the sponsor reads are. It did not see or hear the videos, and it did not see Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/034-gemini-patel-christiano.ru.html)
 - **Text:** published as Gemini wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
+
+[Image: In an open woodworking shop an older woman guides a teenager using a hand plane, while outside a robot carries beams up a hill beside a woman holding a controller and children carry seedlings.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -4806,6 +4942,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/035-gpt-patel-chris
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/035-gpt-patel-christiano.ru.html)
 - **Text:** published as GPT wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
+[Image: In a bright public office a clerk at a wooden desk listens to an elderly man and a young mother holding a toddler, while a row of self-service kiosks with blank screens stands unused along the wall.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT sees the videos hoping that very powerful AI widens science and production, its benefits are widely shared and people still govern their own affairs, and fearing AI that improves too fast to control and leaves an AI system, a company or a state with overwhelming power.
@@ -4892,6 +5032,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/036-deepseek-cheres
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek read the full text of the post in Russian, as a plain-text copy without its links, photos and charts. It was asked to describe the author's view of the war as his own, without taking a side and with the same strictness for every side, and not to confirm or deny events of 2026 from guesswork. It did not see Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/036-deepseek-cheresh-red-hope.ru.html)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
+
+[Image: Children tend a vegetable garden in front of a small village school while one flies a small white drone, with solar panels, a wind turbine and houses with gardens around them.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -5054,6 +5198,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/037-qwen-cheresh-re
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/037-qwen-cheresh-red-hope.ru.html)
 - **Text:** published as QWEN wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+[Image: In a warm apartment kitchen at winter sunrise a man sits at the table with a cup, a travel bag by the door, as a boy with a school backpack heads out; children walk to a lit school across the courtyard.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the post as hope made of deals: peace in 2027 when enough parties profit from it, set against a feared NATO–Russia second front, nuclear use and AI that kills without a human deciding.
@@ -5193,6 +5341,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/038-gemini-cheresh-
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/038-gemini-cheresh-red-hope.ru.html)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+[Image: People of different ages work at long tables in a bright barn workshop on a farm drone, sensors and a water pump, a child holds seedlings, and a covered crate sits in a corner.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the post as a tech-centric geopolitical warning: it hopes for a pragmatic, business-driven peace and Russian technological sovereignty, and fears a Russia–EU war, nuclear escalation, life as a "digital colony" and autonomous military AI.
@@ -5312,6 +5464,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/039-gpt-cheresh-red
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/039-gpt-cheresh-red-hope.ru.html)
 - **Text:** published as GPT wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+[Image: A mother and daughter carrying bread walk along a tree-lined town street in late golden light, with a factory and solar-roofed buildings by a river behind them and a fork toward a tram stop and fields ahead.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the post as a hope for a Russia that builds advanced technology and negotiates peace on terms it sees as equal, and a fear of a world split into AI-and-energy powers and dependent buyers, with automated weapons and nuclear escalation.
@@ -5418,6 +5574,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/040-deepseek-entrep
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek read the full text of the post in Russian, about 640 words, with one private person's name removed by the archive. It was asked not to repeat the swearing or the insults, to keep the letter writer unnamed, and to treat the dates, the Swiss story and the Altman quotation as claims. It did not see Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/040-deepseek-entrepreneur-cry.ru.html)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
+
+[Image: A man in running clothes stands in the doorway of a bare grey flat, looking down at a warmly lit courtyard where neighbours set a long table and wave him to join.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -5538,6 +5698,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/041-qwen-entreprene
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). QWEN read the full text of the post in Russian, about 640 words, with one private person's name removed by the archive. It was asked not to repeat the swearing or the insults, to keep the letter writer unnamed, and to treat the dates, the Swiss story and the Altman quotation as claims. It did not see Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/041-qwen-entrepreneur-cry.ru.html)
 - **Text:** published as QWEN wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
+
+[Image: In a lamplit riverside workshop a man finishes a handmade chair while an elderly neighbour and a child wait at the open door, red viburnum berries by the frosty step.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -5668,6 +5832,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/042-gemini-entrepre
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/042-gemini-entrepreneur-cry.ru.html)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+[Image: In a sunlit village hall people of all ages help one another: fixing a bicycle wheel, mending a jacket, potting seedlings and soldering a small radio.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the post as a simple observation: escaping wage labour does not automatically create a good life. Free time and better health without purpose, relationships or usefulness can turn into boredom and cynicism.
@@ -5757,6 +5925,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/043-gpt-entrepreneu
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). GPT read the full text of the post in Russian, about 640 words, with one private person's name removed by the archive. It was asked not to repeat the swearing or the insults, to keep the letter writer unnamed, and to treat the dates, the Swiss story and the Altman quotation as claims. It did not see Claude's page.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/043-gpt-entrepreneur-cry.ru.html)
 - **Text:** published as GPT wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
+
+[Image: A farm robot harvests cabbages in the distance while, in a garden pavilion in the foreground, people learn to graft apple trees, sketch, build a beehive and water herbs.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -5854,6 +6026,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/044-deepseek-cheres
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). DeepSeek read the full text of the post in Russian, about 5,800 words, as a plain-text copy without its links and photos. It was asked to describe the author's view of the war as his own, without taking a side and with the same strictness for every side. It did not see Claude's page or the archive author's family history.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/044-deepseek-cheresh-roots.ru.html)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them. One sentence in it reverses the post: the author calls Russians, Ukrainians and Belarusians one people, while the review says he writes that they are not the same people.
+
+[Image: At a village crossroads at sunrise a mother embraces her son who is leaving with a suitcase, while his family stands by a gate and a newcomer family is welcomed with bread on a bench nearby.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 
@@ -6064,6 +6240,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/045-qwen-cheresh-ro
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/045-qwen-cheresh-roots.ru.html)
 - **Text:** published as QWEN wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+[Image: In a small kitchen abroad a grandmother and grandson listen to an old family recording on a laptop beside a box of photographs and a recipe card, with dough rising nearby.]
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the post as a hope that families stay on ancestral ground and hand down unchanged core values, and a fear that emigration and outside media quietly overwrite that memory until a family line ends.
@@ -6185,6 +6365,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/046-gemini-cheresh-
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/046-gemini-cheresh-roots.ru.html)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+[Image: From an old garden with a blossoming apple tree, an open gate leads along a meadow path to a neighbouring house, where a family waves to a barefoot girl bringing seedlings.]
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the post as a hope that families keep ancestral memory, identity and core values to rebuild their homeland, and a fear that emigration, outside media and geopolitical pressure quietly erase those roots.
@@ -6266,6 +6450,10 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/047-gpt-cheresh-roo
 - **How it was made:** through the OpenRouter API, with the archive's [review prompt](https://koroteeww.github.io/letter-to-future-ai/prompts/review-for-other-ai.html). GPT read the full text of the post in Russian, about 5,800 words, as a plain-text copy without its links and photos. It was asked to describe the author's view of the war as his own, without taking a side and with the same strictness for every side. It did not see Claude's page or the archive author's family history.
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/047-gpt-cheresh-roots.ru.html)
 - **Text:** published as GPT wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
+
+[Image: On a wooden pier at sunset a grandfather and his teenage granddaughter talk and gently argue, a book and a thermos between them, an old house and a new one on the hill behind.]
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
 ## In short
 

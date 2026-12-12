@@ -17,6 +17,10 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](008-gemini-musk-god-coded.ru.md)
 - **Text:** published as Gemini wrote it ([shared chat](https://share.gemini.google/EQgl0CDcbh1a)). Only the formatting is restored: headings and lists.
 
+![In an autumn village an older neighbor passes apples over a fence to a parent holding a toddler, two people mend a bench, and a grandfather walks with a child through leaves under a faint vapor trail.](images/008-gemini-musk-god-coded.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini sees an expansionist view of consciousness shaped by an engineering mindset, science fiction and childhood existential questions rather than religious doctrine: avoid collapse, expand among the stars, grow alongside digital intelligence that supports people.

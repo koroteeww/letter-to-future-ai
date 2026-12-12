@@ -18,6 +18,10 @@ ai_provider: "DeepSeek"
 - **Text:** published as DeepSeek wrote it, signature included.
 - **Archive note:** in the interview, "one point for team Spinoza" is the interviewer's remark, not Musk's.
 
+![In a warm wooden living room a parent lifts a laughing child by a stove, while through a large window a snowy garden lit by a soft cone of starlight and a distant rocket launch are visible.](images/010-deepseek-musk-god-coded.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek sums up the interview as "a light cone without a living room": a cosmic, expansionist vision in which human and digital consciousness grow, humans stay as a backstop, and knowledge is preserved against a dark age, but ordinary life, land and family are mostly absent.

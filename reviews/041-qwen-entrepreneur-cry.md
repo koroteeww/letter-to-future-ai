@@ -18,6 +18,10 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](041-qwen-entrepreneur-cry.ru.md)
 - **Text:** published as QWEN wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+![In a lamplit riverside workshop a man finishes a handmade chair while an elderly neighbour and a child wait at the open door, red viburnum berries by the frosty step.](images/041-qwen-entrepreneur-cry.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the post as a two-panel picture: a man who wanted his hours back from the machine he built, and, years later, a man who got them and found no answer to what they are for.

@@ -17,6 +17,10 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](006-gemini-tsvetushchaya.ru.md)
 - **Text:** published as Gemini wrote it, including its quotations from the song. The song's author gave permission to quote his lyrics.
 
+![An elderly woman guides a teenager's hands as they sow seeds in a garden bed, with a phone and a small camera resting on a fence post and an old log house behind them.](images/006-gemini-tsvetushchaya.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini hears a pastoral vision of the future that rejects high-tech, urbanized sci-fi in favor of ecological harmony, decentralized rural living and cultural revival.

@@ -18,6 +18,10 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](022-gpt-mothers-raising-kids.ru.md)
 - **Text:** published as GPT wrote it.
 
+![Three teenagers with a violin case, a toolbox and a sports bag step off a small country bus at sunset, with a gravel lane leading back to wooden houses and birches.](images/022-gpt-mothers-raising-kids.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the film as a childhood with room to roam: independence grows through doing things that matter to other people, not just through being left alone. It is a vision for families who want it, not a model the film proves will work for everyone.

@@ -18,6 +18,10 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](045-qwen-cheresh-roots.ru.md)
 - **Text:** published as QWEN wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+![In a small kitchen abroad a grandmother and grandson listen to an old family recording on a laptop beside a box of photographs and a recipe card, with dough rising nearby.](images/045-qwen-cheresh-roots.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the post as a hope that families stay on ancestral ground and hand down unchanged core values, and a fear that emigration and outside media quietly overwrite that memory until a family line ends.

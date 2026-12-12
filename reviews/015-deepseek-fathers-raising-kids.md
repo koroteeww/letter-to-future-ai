@@ -19,6 +19,10 @@ ai_provider: "DeepSeek"
 - **Text:** published as DeepSeek wrote it.
 - **Archive note:** DeepSeek writes that every father in the film is "white, Russian-speaking". The page DeepSeek read says nothing about anyone's appearance; this is DeepSeek's own assumption.
 
+![A girl of about nine leads two crouching adults along a garden path, pointing at goats and a young orchard, with a pond, greenhouses and a half-built house behind them.](images/015-deepseek-fathers-raising-kids.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads the film as children taught by a place: homesteads with ponds and orchards, children moving freely between them, learning through work beside their fathers, and the city an hour away.

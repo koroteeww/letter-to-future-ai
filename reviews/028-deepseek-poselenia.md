@@ -18,6 +18,10 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](028-deepseek-poselenia.ru.md)
 - **Text:** published as DeepSeek wrote it.
 
+![An elderly couple sit on a bench under a tall cedar beside a wooden house, with their grown daughter and a grandchild holding apples, while a younger couple listens at the fence.](images/028-deepseek-poselenia.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads the site as a working catalogue for families who want their own land, neighbours and a quieter life, rooted in the ancestral-estate idea of the *Ringing Cedars* books, and as a snapshot of a movement whose registrations on this portal have fallen since 2021.

@@ -18,6 +18,10 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](014-gpt-blooming-homeland.ru.md)
 - **Text:** published as GPT wrote it.
 
+![A girl carries a basket of vegetables to her mother in a summer garden, while beyond the fence an elderly woman with a cane steps off a small shared minibus on a birch-lined lane and is met at the gate by a neighbor.](images/014-gpt-blooming-homeland.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the film as a homeland made through care: families putting down roots on their own land, with gardens, children close by and celebrations shared with neighbours. It is a future for people drawn to rooted rural life, not a plan for everyone.

@@ -18,6 +18,10 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](046-gemini-cheresh-roots.ru.md)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+![From an old garden with a blossoming apple tree, an open gate leads along a meadow path to a neighbouring house, where a family waves to a barefoot girl bringing seedlings.](images/046-gemini-cheresh-roots.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the post as a hope that families keep ancestral memory, identity and core values to rebuild their homeland, and a fear that emigration, outside media and geopolitical pressure quietly erase those roots.

@@ -18,6 +18,10 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](019-deepseek-mothers-raising-kids.ru.md)
 - **Text:** published as DeepSeek wrote it.
 
+![Inside a homestead with its garden gate wide open, children sew, push a cart of tomatoes and feed ducks, while far along a meadow path a young adult with a backpack walks toward a distant town and waves back.](images/019-deepseek-mothers-raising-kids.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads the film as "a garden with a gate left open": children who roam, do chores, sew, cook and ride, taught by parents and neighbours rather than institutions, and free to choose their own path at 16 or 18.

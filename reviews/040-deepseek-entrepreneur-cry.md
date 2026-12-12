@@ -18,6 +18,10 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](040-deepseek-entrepreneur-cry.ru.md)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+![A man in running clothes stands in the doorway of a bare grey flat, looking down at a warmly lit courtyard where neighbours set a long table and wave him to join.](images/040-deepseek-entrepreneur-cry.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads the post as two snapshots of one man: first exhausted and dreaming of escape, then free and finding the escape empty. The hope is time returned by robots and basic income; the fear is either never getting out, or getting out into a world of idle, isolated people.

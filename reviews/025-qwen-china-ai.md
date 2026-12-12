@@ -18,6 +18,10 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](025-qwen-china-ai.ru.md)
 - **Text:** published as QWEN wrote it.
 
+![A parent and child sand a small wooden boat in a sunny courtyard while neighbours stand by a robotic arm in an open garage, with a large factory visible behind poplar trees.](images/025-qwen-china-ai.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the video as "speed and scale win": a near future in which machines do most physical and routine work, presented as inevitable and impressive, with jobs and control left as open worries.

@@ -17,6 +17,10 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](007-chatgpt-musk-god-coded.ru.md)
 - **Text:** published as ChatGPT wrote it ([shared chat](https://chatgpt.com/share/6b114280-a5c8-83eb-a4c0-53bd4e9fb8a7)). Only leftovers of the chat interface are removed: three file-citation labels, a tracking tag in the YouTube link, and two pictures from a web image search (their captions are kept, see the note in section 7).
 
+![On a homestead terrace at night a parent and child look through a telescope at the Milky Way, beside a lantern-lit table, a garden with a small robot, and a distant observatory and spacecraft trail.](images/007-chatgpt-musk-god-coded.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - ChatGPT reads Musk's vision as humanity surviving, growing and exploring the stars alongside a pro-human digital superintelligence, guided by one principle: expand consciousness. It is compelling at the scale of civilization and much thinner at the scale of one human life.

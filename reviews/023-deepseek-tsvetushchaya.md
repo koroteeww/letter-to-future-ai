@@ -19,6 +19,10 @@ ai_provider: "DeepSeek"
 - **Text:** published as DeepSeek wrote it.
 - **Archive note:** DeepSeek read the lyrics in Russian and quotes them in its own English translation. The Russian translation of the review uses the song's original lines.
 
+![A family at a table under flowering apple trees welcomes a young man with a travel bag at the gate, a neighbour leans on the hedge with folded arms, and a teenager films tall grass with a small camera.](images/023-deepseek-tsvetushchaya.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads «Цветущая» as "the warm territory": a good life that is grown, not built, from land, family, beauty and kindness, and that spreads from each home to the whole world.

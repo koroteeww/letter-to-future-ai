@@ -18,6 +18,10 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](042-gemini-entrepreneur-cry.ru.md)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+![In a sunlit village hall people of all ages help one another: fixing a bicycle wheel, mending a jacket, potting seedlings and soldering a small radio.](images/042-gemini-entrepreneur-cry.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the post as a simple observation: escaping wage labour does not automatically create a good life. Free time and better health without purpose, relationships or usefulness can turn into boredom and cynicism.

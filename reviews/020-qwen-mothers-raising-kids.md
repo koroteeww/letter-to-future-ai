@@ -18,6 +18,10 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](020-qwen-mothers-raising-kids.ru.md)
 - **Text:** published as QWEN wrote it.
 
+![At dusk a mother and her teenage daughter talk on the steps of a wooden house, a packed rucksack beside them, while a younger child holds strawberries near a tall young tree, a willow hut and a greenhouse.](images/020-qwen-mothers-raising-kids.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the film as "childhood is not a waiting room": children who live inside real life gain capability and calm, and the effect may show decades later, like the seed in Yulia's story.

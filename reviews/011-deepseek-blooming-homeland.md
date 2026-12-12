@@ -18,6 +18,10 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](011-deepseek-blooming-homeland.ru.md)
 - **Text:** published as DeepSeek wrote it.
 
+![A family sits at a long outdoor table under autumn apple trees as a grown daughter in city clothes walks in through the gate with a bag, her mother rising to embrace her and a child running to meet her.](images/011-deepseek-blooming-homeland.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads the film as a warm, promotional portrait of families who make their own plots beautiful and raise many children there. The unit of this future is the family plot, not the city, the institution or technology.

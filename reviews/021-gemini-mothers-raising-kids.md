@@ -18,6 +18,10 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](021-gemini-mothers-raising-kids.ru.md)
 - **Text:** published as Gemini wrote it.
 
+![A teenage girl sits on a snowy porch step talking with her mother, who holds an armful of firewood, outside a wooden house in a snowbound settlement at dusk.](images/021-gemini-mothers-raising-kids.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini reads the film as self-reliant children raised close to nature, animals and neighbours, free from city stress, kindergartens and smartphones, for parents who can move to the countryside.

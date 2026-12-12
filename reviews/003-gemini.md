@@ -17,6 +17,10 @@ ai_provider: "Google"
 - **Language:** English translation. [Russian original (Русский оригинал)](003-gemini.ru.md)
 - **Editing:** personal details were removed so the review speaks to anyone who carries a similar dream. The reviewer's meaning and judgements are kept. Translated from Russian. The review has two parts: first a psychological view (formal in Russian), then an analysis of the concept (informal).
 
+![A couple drinks tea on the porch of a quiet homestead with a sleeping child, while across a meadow and a line of trees a separate group of guest cabins glows around a campfire.](images/003-gemini.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - The dream reflects values everyone understands: family warmth, roots, building on one's native land, peace of mind, and a happy legacy for one's children.

@@ -18,6 +18,10 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](044-deepseek-cheresh-roots.ru.md)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them. One sentence in it reverses the post: the author calls Russians, Ukrainians and Belarusians one people, while the review says he writes that they are not the same people.
 
+![At a village crossroads at sunrise a mother embraces her son who is leaving with a suitcase, while his family stands by a gate and a newcomer family is welcomed with bread on a bench nearby.](images/044-deepseek-cheresh-roots.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - DeepSeek reads the post as a defence of continuity with the past rather than a vision of the future: families rooted where their ancestors lie, memory passed down, and emigration seen as cultural death.

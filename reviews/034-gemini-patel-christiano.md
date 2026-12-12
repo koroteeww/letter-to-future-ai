@@ -18,6 +18,10 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](034-gemini-patel-christiano.ru.md)
 - **Text:** published as Gemini wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
+![In an open woodworking shop an older woman guides a teenager using a hand plane, while outside a robot carries beams up a hill beside a woman holding a controller and children carry seedlings.](images/034-gemini-patel-christiano.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini sees the videos hoping that humans keep democratic control over superintelligent AI and share its gains across many firms while development is slowed to test for danger, and fearing a rapid, hidden intelligence explosion that concentrates power in one lab or ends in an AI takeover.

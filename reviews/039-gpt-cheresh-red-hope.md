@@ -18,6 +18,10 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](039-gpt-cheresh-red-hope.ru.md)
 - **Text:** published as GPT wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
+![A mother and daughter carrying bread walk along a tree-lined town street in late golden light, with a factory and solar-roofed buildings by a river behind them and a fork toward a tram stop and fields ahead.](images/039-gpt-cheresh-red-hope.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the post as a hope for a Russia that builds advanced technology and negotiates peace on terms it sees as equal, and a fear of a world split into AI-and-energy powers and dependent buyers, with automated weapons and nuclear escalation.

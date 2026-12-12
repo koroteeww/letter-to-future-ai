@@ -16,6 +16,10 @@ ai_creator: "GPT SOL"
 - **Language:** English translation. [Russian original (Русский оригинал)](001-gpt-sol.ru.md)
 - **Editing:** personal details were removed so the review speaks to anyone who carries a similar dream; "you" means that person. The reviewer's meaning and judgements are kept. Translated from Russian.
 
+![Three teenagers film life in a small forest settlement in late summer: a drone over a garden, an older man by a young orchard with a few dead saplings, a family baking bread at a clay oven, and guests walking to the river.](images/001-gpt-sol.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - The dream is strong because it joins love, a concrete picture of the future, a way to spread it, and an economic mechanism.

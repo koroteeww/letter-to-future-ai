@@ -18,6 +18,10 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](031-gpt-poselenia.ru.md)
 - **Text:** published as GPT wrote it.
 
+![A family of three in city jackets stands by a small wooden cabin on a muddy spring track while a resident opens a well lid and the father crouches to touch the soil.](images/031-gpt-poselenia.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the site as a way for people who want land of their own to find neighbours: a useful starting point for finding places and planning visits, but "not reliable enough on its own" to choose a plot, budget a move or count on a job. The settlements are several versions of rural life, not one blueprint.

@@ -18,6 +18,10 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](027-gpt-china-ai.ru.md)
 - **Text:** published as GPT wrote it.
 
+![Five warehouse workers in vests sit in a circle in a break room talking with a visitor, while behind a glass wall orange robots and conveyors sort parcels; one worker puts on a coat.](images/027-gpt-china-ai.webp)
+
+*Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - GPT reads the video as a future in which software coordinates much of everyday life, offering speed and convenience while the host keeps asking what happens to work and human control.

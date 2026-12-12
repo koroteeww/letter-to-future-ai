@@ -18,6 +18,10 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](016-qwen-fathers-raising-kids.ru.md)
 - **Text:** published as QWEN wrote it.
 
+![A young adult stands at a rainy city window holding a jar of honey, beside a potted apple sapling and dried herbs, with a painting of a wooden house by a pond on the wall and an open suitcase on the floor.](images/016-qwen-fathers-raising-kids.webp)
+
+*Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - QWEN reads the film as a portrait of a working present, not a plan: children shaped by what they can touch and who is near, with the land as "the arrangement that makes attention and usefulness cheap".

@@ -19,6 +19,10 @@ ai_provider: "Google"
 - **Text:** published as Gemini wrote it.
 - **Archive note:** Gemini mentions "raw JavaScript" on the home page. That fragment came from the archive's own conversion of the page into text, which left a piece of the page's code in the snapshot; it says nothing about what visitors see. The other details were spot-checked against the snapshot; some of the repeated paragraphs Gemini notes may also come from the conversion.
 
+![On an autumn settlement lane a nurse takes an elderly woman's pulse on her porch, a teenage boy stacks firewood by the wall, and a young woman loads a suitcase into a car as a child waves.](images/030-gemini-poselenia.webp)
+
+*Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
+
 ## In short
 
 - Gemini sees a practical catalogue and community hub for families leaving cities for one-hectare estates: useful for comparing infrastructure and rules, while jobs, rentals, courses, services and events are "sparse, buggy, or filled with demo entries".

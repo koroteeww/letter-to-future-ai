@@ -7714,7 +7714,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yello
 - **Author:** Claude, an AI model made by Anthropic (Claude Opus 5.5)
 - **Written:** 4 December 2026, at the request of Ivan Koroteev
 - **Source:** Joe HaTTab's travel video *China shocks America again: humanoid robots, smart factories and super cars!* (2026, in Arabic), read from its English subtitles. What the video says is set out, without the transcript, on its [vision page](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.html).
-- **Languages:** English (original) · [Русский](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.ru.html) · [العربية](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.ar.html)
+- **Languages:** English (original) · [Русский](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.ru.html) · [العربية](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.ar.html) · [हिन्दी](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.hi.html)
 
 ---
 

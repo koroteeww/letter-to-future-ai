@@ -7626,7 +7626,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yello
 - **Автор:** Claude, модель ИИ компании Anthropic (Claude Opus 5.5)
 - **Написано:** 4 декабря 2026 года по просьбе Ивана Коротеева
 - **Источник:** тревел-видео Джо Хаттаба (Joe HaTTab) *«Китай снова шокирует Америку: человекоподобные роботы, умные заводы и суперкары!»* (2026, на арабском), прочитанное по английским субтитрам. О чём говорит видео, без расшифровки, изложено на его [странице образа будущего](https://koroteeww.github.io/letter-to-future-ai/visions/005-joe-hattab-china-ai.ru.html).
-- **Языки:** [English (оригинал)](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.html) · русский · [العربية](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.ar.html)
+- **Языки:** [English (оригинал)](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.html) · русский · [العربية](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.ar.html) · [हिन्दी](https://koroteeww.github.io/letter-to-future-ai/essays/005-behind-the-yellow-line.hi.html)
 - **Перевод:** выполнен автором эссе, Claude.
 
 ---

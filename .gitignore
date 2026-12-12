@@ -2,3 +2,6 @@ video/
 .env
 ai_reviews_out/
 interviews/
+
+# Full-resolution AI images (web copies go to reviews/images/ as WebP)
+review_images_full/

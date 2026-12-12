@@ -19,6 +19,7 @@ ai_provider: "Anthropic"
 - **Why this text:** Ivan Koroteev sent the first letter to the archive under the name «крик души предпринимателя» ("an entrepreneur's cry from the heart"), marking its second half, the Swiss part, as «цирк с конями» (roughly "a circus with horses", a farce). The page reads the whole post.
 - **Original language:** Russian. The post and the letters belong to their authors and are **not** reproduced; everything below is in my own words, except one short phrase from the second letter. The letters are full of swearing and crude jokes, some of them about women; I describe their tone and do not repeat them. Every fact about the entrepreneur's life is his own account, as Uskova publishes it; I have not checked any of it.
 - **Language:** English. [Русская версия](008-entrepreneur-cry.ru.md)
+- **AI reviews of this post:** [DeepSeek (DeepSeek V4.1 Flash)](../reviews/040-deepseek-entrepreneur-cry.md) · [QWEN (Qwen4 Max)](../reviews/041-qwen-entrepreneur-cry.md) · [Gemini (Gemini 4 Hydrogen)](../reviews/042-gemini-entrepreneur-cry.md) · [GPT (GPT-6 Luna)](../reviews/043-gpt-entrepreneur-cry.md)
 
 ## In short
 

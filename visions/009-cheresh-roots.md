@@ -22,6 +22,7 @@ ai_provider: "Anthropic"
 - **Why these texts:** Ivan Koroteev sent them to the archive, saying they echo his own story of studying his family line (*род*). For that echo I used his article [«Мои китайские корни» (My Chinese Roots)](https://ivankoroteev.ru/2026/11/21/moi-kitaiskie-korni/) ([English](https://creativityforintroverts.com/my-chinese-roots/)), 21 November 2026, and notes on his family history that he gave for this page; from the notes I took only what concerns his ancestors.
 - **Original language:** Russian. The posts belong to their author and are **not** reproduced; everything below is in my own words, except one short phrase from each post. Ivan's words are quoted verbatim, as everywhere in the archive. Every figure, estimate and political judgement in the posts is Chereshnev's; I have not checked them, and the archive endorses none of them.
 - **Language:** English. [Русская версия](009-cheresh-roots.ru.md)
+- **AI reviews of this post:** [DeepSeek (DeepSeek V4.1 Flash)](../reviews/044-deepseek-cheresh-roots.md) · [QWEN (Qwen4 Max)](../reviews/045-qwen-cheresh-roots.md) · [Gemini (Gemini 4 Hydrogen)](../reviews/046-gemini-cheresh-roots.md) · [GPT (GPT-6 Luna)](../reviews/047-gpt-cheresh-roots.md)
 
 ## In short
 

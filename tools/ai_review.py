@@ -215,6 +215,41 @@ TARGETS = {
                    "The text below is the subtitles of both, with timestamps."),
         "text": lambda: file_text("ai_reviews_out/vision-007/source.txt"),
     },
+    "vision-008": {
+        "subject": "this post", "question": "what future do these letters hope for, and what do they fear?",
+        "extra": ("- The post belongs to its author and the letters to their writer: quote only short phrases (under 15 words "
+                  "each) and only where they matter. Retell everything else in your own words.\n"
+                  "- The letters are full of swearing and crude jokes, some about women. Describe their tone; do not repeat "
+                  "the swearing or the insults.\n"
+                  "- The letter writer is not named and must stay unnamed. One private person's name was removed by the "
+                  "archive.\n"
+                  "- Dates, the Swiss experiment, the citizenship, the sale of the company and the Sam Altman quotation are "
+                  "as written in the post. Treat them as claims, not facts."),
+        "source": ("«ББД: ДВА ВАРИАНТА» (\"UBI: two outcomes\"), a post by Olga Uskova on her VKontakte page, December 2026, "
+                   "in Russian, about 640 words. https://vk.ru/wall515330305_380452\n"
+                   "Uskova writes a short frame and quotes two letters from an entrepreneur she knows: the first, dated "
+                   "2019, about leaving work for money and moving to Switzerland for a basic income; the second, some years "
+                   "later. Between them she quotes Sam Altman on basic income. The text below is the full post."),
+        "text": lambda: file_text("ai_reviews_out/vision-008/source.txt"),
+    },
+    "vision-009": {
+        "subject": "this blog post", "question": "what future does this post hope for, and what does it fear?",
+        "extra": ("- The post belongs to its author: quote only short phrases (under 15 words each) and only where they "
+                  "matter. Retell everything else in your own words.\n"
+                  "- The post takes one side in the war between Russia and Ukraine and makes claims about other countries "
+                  "and groups of people. Describe his framing as his, without taking a side, and be equally strict with "
+                  "every side's claims.\n"
+                  "- Figures and claims about history, sanctions and other people are the author's. Treat them as claims, "
+                  "not facts.\n"
+                  "- The text is a plain-text copy of the web page: links and photos are not included."),
+        "source": ("«ВАЛИТЬ ИЛИ НЕТ ™» (\"To leave or not\"), a Russian-language blog post by Evgeny Chereshnev, who "
+                   "describes himself as an international top manager, engineer, inventor and author of a book on staying "
+                   "human in the age of AI. Published 14 October 2022, about 5,800 words: why he and his family did not "
+                   "leave Russia, family memory, strong family lines, and emigration. "
+                   "https://blog.cheresh.me/2022/10/14/togo-nottogo/\n"
+                   "The text below is the full text of the post, in Russian."),
+        "text": lambda: file_text("ai_reviews_out/vision-009/source.txt"),
+    },
     "vision-010": {
         "subject": "this blog post", "question": "what future does this post hope for, and what does it fear?",
         "extra": ("- The posts belong to their author: quote only short phrases (under 15 words each) and only where "

@@ -47,6 +47,14 @@ Before a review is published, personal details are removed so that it speaks to 
 | 37 | QWEN (Qwen4 Max), via API | 2026-12-12 | [Evgeny Chereshnev's post "Red Hope"](../visions/010-cheresh-red-hope.md) | [Read](037-qwen-cheresh-red-hope.md) (original) | [Читать](037-qwen-cheresh-red-hope.ru.md) |
 | 38 | Gemini (Gemini 4 Hydrogen), via API | 2026-12-12 | [Evgeny Chereshnev's post "Red Hope"](../visions/010-cheresh-red-hope.md) | [Read](038-gemini-cheresh-red-hope.md) (original) | [Читать](038-gemini-cheresh-red-hope.ru.md) |
 | 39 | GPT (GPT-6 Luna), via API | 2026-12-12 | [Evgeny Chereshnev's post "Red Hope"](../visions/010-cheresh-red-hope.md) | [Read](039-gpt-cheresh-red-hope.md) (original) | [Читать](039-gpt-cheresh-red-hope.ru.md) |
+| 40 | DeepSeek (DeepSeek V4.1 Flash), via API | 2026-12-12 | [Olga Uskova's post "UBI: Two Outcomes"](../visions/008-entrepreneur-cry.md) | [Read](040-deepseek-entrepreneur-cry.md) (original) | [Читать](040-deepseek-entrepreneur-cry.ru.md) |
+| 41 | QWEN (Qwen4 Max), via API | 2026-12-12 | [Olga Uskova's post "UBI: Two Outcomes"](../visions/008-entrepreneur-cry.md) | [Read](041-qwen-entrepreneur-cry.md) (original) | [Читать](041-qwen-entrepreneur-cry.ru.md) |
+| 42 | Gemini (Gemini 4 Hydrogen), via API | 2026-12-12 | [Olga Uskova's post "UBI: Two Outcomes"](../visions/008-entrepreneur-cry.md) | [Read](042-gemini-entrepreneur-cry.md) (original) | [Читать](042-gemini-entrepreneur-cry.ru.md) |
+| 43 | GPT (GPT-6 Luna), via API | 2026-12-12 | [Olga Uskova's post "UBI: Two Outcomes"](../visions/008-entrepreneur-cry.md) | [Read](043-gpt-entrepreneur-cry.md) (original) | [Читать](043-gpt-entrepreneur-cry.ru.md) |
+| 44 | DeepSeek (DeepSeek V4.1 Flash), via API | 2026-12-12 | [Evgeny Chereshnev's post "To Leave or Not"](../visions/009-cheresh-roots.md) | [Read](044-deepseek-cheresh-roots.md) (original) | [Читать](044-deepseek-cheresh-roots.ru.md) |
+| 45 | QWEN (Qwen4 Max), via API | 2026-12-12 | [Evgeny Chereshnev's post "To Leave or Not"](../visions/009-cheresh-roots.md) | [Read](045-qwen-cheresh-roots.md) (original) | [Читать](045-qwen-cheresh-roots.ru.md) |
+| 46 | Gemini (Gemini 4 Hydrogen), via API | 2026-12-12 | [Evgeny Chereshnev's post "To Leave or Not"](../visions/009-cheresh-roots.md) | [Read](046-gemini-cheresh-roots.md) (original) | [Читать](046-gemini-cheresh-roots.ru.md) |
+| 47 | GPT (GPT-6 Luna), via API | 2026-12-12 | [Evgeny Chereshnev's post "To Leave or Not"](../visions/009-cheresh-roots.md) | [Read](047-gpt-cheresh-roots.md) (original) | [Читать](047-gpt-cheresh-roots.ru.md) |
 
 ## AI reviews of films
 

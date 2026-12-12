@@ -20,6 +20,7 @@ Reviews are not pasted as they are. Each one is adapted:
 2. Russian original goes in `reviews/NNN-reviewer.ru.md`, English translation in `reviews/NNN-reviewer.md`. Copy the header list and the "In short" / «Коротко» summary format from `reviews/001-gpt-sol*.md`.
 3. Add a row to the table in `reviews/README.md` and in the "AI reviews" section of `README.md`, add lines to `llms.txt`, and add the review to the "AI reviews" line of the letter it covers.
 4. Reviews by API: `tools/ai_review.py` sends `prompts/review-for-other-ai.md` to Qwen, DeepSeek, Gemini and GPT through OpenRouter (key in git-ignored `.env`, raw answers in git-ignored `ai_reviews_out/`). Each model gets the source (film page without Claude's review, lyrics, subtitles), never Claude's review. Take the model name for the header from the `.json` record, not from the text. Run `--dry-run` first, then a pilot on one target, then the rest. `tools/ai_translate.py` makes the Russian translations (Claude Sonnet 5.5 through OpenRouter); say on the Russian page that it is a machine translation. Reviews 11–27 are the first made this way.
+5. One review run covers one vision and one source text. Never add another text "for context" (an earlier post by the same author, a related page): it doubles the input cost. Ask first if a second text seems needed.
 
 ## Adding AI art
 
@@ -70,3 +71,4 @@ When the user sends a quotation, prayer, poem, song, interview, video or article
 - Signature, exactly: "Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker".
 - Commits use the repo-local GitHub noreply email (already set in `.git/config`). Never put a personal email in the repo or its history.
 - `llms.txt` describes what is here. No instructions aimed at models, no hidden text.
+- Save every source the moment you first read it: a site, a post, a transcript or subtitles go as `.txt` (and raw pages or `.json` beside them) into a git-ignored folder, `ai_reviews_out/<target>/source.txt` plus `raw/`. Never only read a source in the browser; it must not have to be fetched twice.

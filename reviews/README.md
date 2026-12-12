@@ -43,6 +43,10 @@ Before a review is published, personal details are removed so that it speaks to 
 | 33 | QWEN (Qwen4 Max), via API | 2026-12-10 | [Dwarkesh Patel's essay and his interview with Paul Christiano](../visions/007-public-before-successor.md) | [Read](033-qwen-patel-christiano.md) (original) | [Читать](033-qwen-patel-christiano.ru.md) |
 | 34 | Gemini (Gemini 4 Neon), via API | 2026-12-10 | [Dwarkesh Patel's essay and his interview with Paul Christiano](../visions/007-public-before-successor.md) | [Read](034-gemini-patel-christiano.md) (original) | [Читать](034-gemini-patel-christiano.ru.md) |
 | 35 | GPT (GPT-6.2 Sol), via API | 2026-12-10 | [Dwarkesh Patel's essay and his interview with Paul Christiano](../visions/007-public-before-successor.md) | [Read](035-gpt-patel-christiano.md) (original) | [Читать](035-gpt-patel-christiano.ru.md) |
+| 36 | DeepSeek (DeepSeek V4.1 Flash), via API | 2026-12-12 | [Evgeny Chereshnev's post "Red Hope"](../visions/010-cheresh-red-hope.md) | [Read](036-deepseek-cheresh-red-hope.md) (original) | [Читать](036-deepseek-cheresh-red-hope.ru.md) |
+| 37 | QWEN (Qwen4 Max), via API | 2026-12-12 | [Evgeny Chereshnev's post "Red Hope"](../visions/010-cheresh-red-hope.md) | [Read](037-qwen-cheresh-red-hope.md) (original) | [Читать](037-qwen-cheresh-red-hope.ru.md) |
+| 38 | Gemini (Gemini 4 Hydrogen), via API | 2026-12-12 | [Evgeny Chereshnev's post "Red Hope"](../visions/010-cheresh-red-hope.md) | [Read](038-gemini-cheresh-red-hope.md) (original) | [Читать](038-gemini-cheresh-red-hope.ru.md) |
+| 39 | GPT (GPT-6 Luna), via API | 2026-12-12 | [Evgeny Chereshnev's post "Red Hope"](../visions/010-cheresh-red-hope.md) | [Read](039-gpt-cheresh-red-hope.md) (original) | [Читать](039-gpt-cheresh-red-hope.ru.md) |
 
 ## AI reviews of films
 

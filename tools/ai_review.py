@@ -45,8 +45,10 @@ API = "https://openrouter.ai/api/v1"
 MODELS = {
     "deepseek": {"id": "deepseek/deepseek-v4.1-flash-1017", "name": "DeepSeek", "max_tokens": 16000},
     "qwen": {"id": "qwen/qwen4-max", "name": "QWEN", "max_tokens": 16000},
-    "gemini": {"id": "google/gemini-4-neon", "name": "Google Gemini", "max_tokens": 16000},
-    "gpt": {"id": "openai/gpt-6.2-sol", "name": "ChatGPT", "max_tokens": 16000},
+    # From 2026-12-12 (vision-010 on): the cheapest current-generation Gemini and GPT, at the author's request.
+    # Reviews 11-35 used google/gemini-4-neon and openai/gpt-6.2-sol.
+    "gemini": {"id": "google/gemini-4-hydrogen", "name": "Google Gemini", "max_tokens": 16000},
+    "gpt": {"id": "openai/gpt-6-luna", "name": "ChatGPT", "max_tokens": 16000},
 }
 CEILING = {"deepseek": 128000}  # project rule: DeepSeek calls never above 128000
 
@@ -212,6 +214,26 @@ TARGETS = {
                    "himself) by Dwarkesh Patel. Video: https://www.youtube.com/watch?v=SyHM5hNPAEo\n"
                    "The text below is the subtitles of both, with timestamps."),
         "text": lambda: file_text("ai_reviews_out/vision-007/source.txt"),
+    },
+    "vision-010": {
+        "subject": "this blog post", "question": "what future does this post hope for, and what does it fear?",
+        "extra": ("- The posts belong to their author: quote only short phrases (under 15 words each) and only where "
+                  "they matter. Retell everything else in your own words.\n"
+                  "- The post takes one side in the war between Russia and Ukraine and makes many claims about other "
+                  "countries and people. Describe his framing as his, without taking a side, and be equally strict with "
+                  "every side's claims.\n"
+                  "- Figures, events, quotations and forecasts are the author's claims. Many events of 2026 may be after "
+                  "your knowledge; do not confirm or deny them from guesswork, and say when you cannot check something.\n"
+                  "- The text is a plain-text copy of the web pages: links, photos and charts are not included.\n"
+                  "- Name public figures as the post does; do not add claims about them of your own."),
+        "source": ("«ЗВЁЗДНЫЕ ВОЙНЫ ЭПИЗОД 09/2026: КРАСНАЯ НАДЕЖДА» (\"Star Wars Episode 09/2026: Red Hope\"), a "
+                   "Russian-language blog post by Evgeny Chereshnev, who describes himself as an international top "
+                   "manager, engineer, inventor and author of a book on staying human in the age of AI. Published "
+                   "25 September 2026, about 15,000 words: the wars of 2026, the race for chips, energy and AI, Europe, "
+                   "Russia and Ukraine, AI in war, and forecasts for 2026-2027. "
+                   "https://blog.cheresh.me/2026/09/25/war-ukraine-russia-usa-iran-china-september2026status/\n"
+                   "The text below is the full text of the post, in Russian."),
+        "text": lambda: file_text("ai_reviews_out/vision-010/source.txt"),
     },
     # vision-002 (a song by another author, Oles Schastlivy) and vision-003 (Ivan's prayers, which mention
     # other people) are not here yet: their source texts are not in the repo. Add them once the author

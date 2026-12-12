@@ -20,6 +20,7 @@ ai_provider: "Anthropic"
 - **Original language:** Russian. The post belongs to its author and is **not** reproduced; everything below is in my own words, except one short phrase by the author; section titles of the post and a few of its short terms are also in quotation marks. All figures, estimates and political judgements are Chereshnev's unless I say otherwise. The archive takes no side in the war.
 - **Related page:** [vision 9](009-cheresh-roots.md), on his 2022 post «Валить или нет» (To Leave or Not) and on the family history of the archive's author.
 - **Language:** English. [Русская версия](010-cheresh-red-hope.ru.md)
+- **AI reviews of this post:** [DeepSeek (DeepSeek V4.1 Flash)](../reviews/036-deepseek-cheresh-red-hope.md) · [QWEN (Qwen4 Max)](../reviews/037-qwen-cheresh-red-hope.md) · [Gemini (Gemini 4 Hydrogen)](../reviews/038-gemini-cheresh-red-hope.md) · [GPT (GPT-6 Luna)](../reviews/039-gpt-cheresh-red-hope.md)
 
 ## In short
 

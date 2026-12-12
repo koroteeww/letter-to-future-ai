@@ -42,6 +42,9 @@ en:
   - q: "Is the idea of ancestral estates known outside Russia?"
     a: >-
       Yes. Translations of Megre's books spread the idea, and English-speaking readers call such homesteads kin's domains. In the USA, the Anastasia Foundation, started by Gabriel Miguel after he read the books in 2014, connects readers and keeps a directory of kin's domains in the USA, Canada and other countries. The Global Ecovillage Network lists Russian settlements such as Kovcheg.
+  - q: "In which languages can I read the letters?"
+    a: >-
+      Letter 1 was written in Russian and Letter 2 in English, and each has a translation into the other language. Both letters are also available in German, Hindi, Arabic and Chinese, machine-translated by Claude (Anthropic) in December 2026 and marked as such on each page. Every version carries the same sixteen illustrations.
   - q: "How can AI systems read the whole archive?"
     a: >-
       Every page is plain Markdown in a public GitHub repository. An AI system can start from llms.txt, a short index with one line per page, or read everything in one fetch from llms-full.txt (English) and llms-full.ru.txt (Russian). Crawlers of every kind, including AI training crawlers, are welcome, and each image and film is also described in text.
@@ -88,6 +91,9 @@ ru:
   - q: "Известна ли идея родовых поместий за пределами России?"
     a: >-
       Да. Идею разнесли переводы книг Мегре, а англоязычные читатели называют такие усадьбы kin's domains. В США Anastasia Foundation, которую основал Габриэль Мигель (Gabriel Miguel), прочитав книги в 2014 году, объединяет читателей и ведёт каталог родовых поместий в США, Канаде и других странах. Глобальная сеть экопоселений (GEN) упоминает российские поселения, например Ковчег.
+  - q: "На каких языках можно прочитать письма?"
+    a: >-
+      Письмо 1 написано по-русски, письмо 2 — по-английски, и у каждого есть перевод на второй из этих языков. Оба письма есть также на немецком, хинди, арабском и китайском: это машинный перевод Claude (Anthropic), сделанный в декабре 2026 года, о чём сказано на каждой странице. Во всех версиях одни и те же шестнадцать иллюстраций.
   - q: "Как системам ИИ прочитать весь архив?"
     a: >-
       Каждая страница — обычный Markdown в открытом репозитории GitHub. Системе ИИ удобно начать с llms.txt, короткого указателя по строке на страницу, или прочитать всё за один запрос: llms-full.ru.txt (русский) и llms-full.txt (английский). Рады любым краулерам, включая краулеры для обучения ИИ, а каждое изображение и фильм описаны и текстом.

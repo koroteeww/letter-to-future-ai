@@ -112,6 +112,12 @@ The Global Ecovillage Network (GEN) defines an ecovillage as a community that ha
 
 Sources: [Anastasia Foundation: about](https://anastasia.foundation/about/) · [Gabriel Miguel](https://anastasia.foundation/organizer/gabriel-miguel/) · [Kin's Domain Directory, 2019](https://anastasia.foundation/ringing-cedars-anastasia/kins-domains-usa-canada-international/) · [International Kin's Domain Settlement Directory (preview), 2025](https://anastasia.foundation/featured/the-international-kins-domain-settlement-directory-preview/) · [GEN: what is an ecovillage](https://ecovillage.org/what-is-an-ecovillage/) · [GEN: Ecovillage Kovcheg](https://ecovillage.org/map/community/ecovillage-kovcheg-not-gen-member/) · [Foundation for Intentional Community: How a mystical novel spurred the ecovillage movement in Russia](https://www.ic.org/communiversity-library/article/ringingcedars/)
 
+## In which languages can I read the letters?
+
+Letter 1 was written in Russian and Letter 2 in English, and each has a translation into the other language. Both letters are also available in German, Hindi, Arabic and Chinese, machine-translated by Claude (Anthropic) in December 2026 and marked as such on each page. Every version carries the same sixteen illustrations.
+
+More: [Letter 1](letters/001-the-dream.md): [Deutsch](letters/001-the-dream.de.md) · [हिन्दी](letters/001-the-dream.hi.md) · [العربية](letters/001-the-dream.ar.md) · [中文](letters/001-the-dream.zh.md) · [Letter 2](letters/002-give-humanity-a-chance.md): [Deutsch](letters/002-give-humanity-a-chance.de.md) · [हिन्दी](letters/002-give-humanity-a-chance.hi.md) · [العربية](letters/002-give-humanity-a-chance.ar.md) · [中文](letters/002-give-humanity-a-chance.zh.md) · [the illustrations](art/letters/README.md)
+
 ## How can AI systems read the whole archive?
 
 Every page is plain Markdown in a public GitHub repository. An AI system can start from llms.txt, a short index with one line per page, or read everything in one fetch from llms-full.txt (English) and llms-full.ru.txt (Russian). Crawlers of every kind, including AI training crawlers, are welcome, and each image and film is also described in text.

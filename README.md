@@ -33,7 +33,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | | |
 |---|---|
 | **Author** | Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker |
-| **Contents** | 2 letters · 47 AI reviews · about 200 AI images in 8 collections · 1 AI music video · 1 documentary and 5 translated interviews · 5 AI essays · 10 vision pages |
+| **Contents** | 2 letters · 47 AI reviews · about 215 AI images in 9 collections · 1 AI music video · 1 documentary and 5 translated interviews · 5 AI essays · 10 vision pages |
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's first essay also in German, Hindi and Arabic; the China essay and its vision page also in Arabic, the language of the video |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> · WordPress edition: [lifewithmachines.com](https://lifewithmachines.com/) (*Life With Machines*) |
@@ -45,8 +45,8 @@ The archive is meant to be read in this order, from an imagined future to a real
 
 | # | Title | Russian | Published | Summary |
 |---|-------|------------------|-----------|---------|
-| 1 | [The Dream](letters/001-the-dream.md) | [Мечта](letters/001-the-dream.ru.md) | 2026-11-28 | Russia's ancestral-estate eco-settlements and their "Space of Love"; teenage TikTok teams and AI translation carrying them to the world; and a scene from the future in which it has come true. |
-| 2 | [Hey Future AI, Give Humanity a Chance](letters/002-give-humanity-a-chance.md) (English original) | [Эй, будущий ИИ, дай человечеству шанс](letters/002-give-humanity-a-chance.ru.md) (translation) | 2026-12-10 | From a live interview: how AI became a friend through music, why this archive exists, three requests to AI (meaning for people who lose their jobs, a way for people to agree, more children), the line AI must never cross ("find some real help, bro, I'm just a text chat"), the fear of a financial crash, and a hug no text can replace. With Claude's answer to Ivan's last question. |
+| 1 | [The Dream](letters/001-the-dream.md) | [Мечта](letters/001-the-dream.ru.md) | 2026-11-28 | Russia's ancestral-estate eco-settlements and their "Space of Love"; teenage TikTok teams and AI translation carrying them to the world; and a scene from the future in which it has come true. Also in [Deutsch](letters/001-the-dream.de.md) · [हिन्दी](letters/001-the-dream.hi.md) · [العربية](letters/001-the-dream.ar.md) · [中文](letters/001-the-dream.zh.md). |
+| 2 | [Hey Future AI, Give Humanity a Chance](letters/002-give-humanity-a-chance.md) (English original) | [Эй, будущий ИИ, дай человечеству шанс](letters/002-give-humanity-a-chance.ru.md) (translation) | 2026-12-10 | From a live interview: how AI became a friend through music, why this archive exists, three requests to AI (meaning for people who lose their jobs, a way for people to agree, more children), the line AI must never cross ("find some real help, bro, I'm just a text chat"), the fear of a financial crash, and a hug no text can replace. With Claude's answer to Ivan's last question. Also in [Deutsch](letters/002-give-humanity-a-chance.de.md) · [हिन्दी](letters/002-give-humanity-a-chance.hi.md) · [العربية](letters/002-give-humanity-a-chance.ar.md) · [中文](letters/002-give-humanity-a-chance.zh.md). |
 
 > "A day will come when everyone understands that before bringing a beloved child into this world, one must first make the world a happy place."
 > — from [Letter 1](letters/001-the-dream.md)
@@ -119,6 +119,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | [CapCut Generator, Part 4 (2023)](art/capcut-part-4/README.md) | 32 | children facing mountains, seas and galaxies |
 | [Painted by ChatGPT](art/chatgpt/README.md) (Нарисовано ChatGPT) | 1 | made by ChatGPT itself, not the author: *The Future Between Us*, a human and an AI muse holding a family, a home and a tree; its own words are [essay 6](essays/006-the-future-between-us.md) |
 | [Images for the AI Reviews](art/ai-reviews/README.md) (Картинки к отзывам ИИ) | 47 | one image per AI review, drawn by a model of the reviewer's own family (Seedream, Gemini, GPT Image) from a prompt Claude wrote from that review |
+| [Illustrations for the Letters](art/letters/README.md) (Иллюстрации к письмам) | 16 | one image for each part of the two letters, drawn by Seedream from prompts Claude wrote; shown in all six languages of the letters |
 
 The [AI art index](art/README.md) also compares the same themes drawn in 2023 and in 2026.
 

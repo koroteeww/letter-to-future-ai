@@ -15,7 +15,7 @@
 {%- assign license_url = "https://creativecommons.org/licenses/by/4.0/" -%}
 
 {%- comment -%} 1. Language alternates {%- endcomment -%}
-{%- assign langs = "ru,de,hi,ar" | split: "," -%}
+{%- assign langs = "ru,de,hi,ar,zh" | split: "," -%}
 {%- assign base_path = page.path -%}
 {%- for l in langs -%}
   {%- assign suffix = "." | append: l | append: ".md" -%}

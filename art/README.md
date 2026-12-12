@@ -24,6 +24,7 @@ These images, created with AI, show the vision behind the [letters](../README.md
 | [CapCut Generator, Part 4 (2023)](capcut-part-4/README.md) (Генератор CapCut) | 32 | CapCut | children facing mountains, seas and galaxies; eagles over wildflowers |
 | [Painted by ChatGPT](chatgpt/README.md) (Нарисовано ChatGPT) | 1 | ChatGPT, on its own, not by the author | *The Future Between Us*: a human and an AI muse of blue light holding a golden sphere with a family, a home and a tree; ChatGPT's explanation is [essay 6](../essays/006-the-future-between-us.md) |
 | [Images for the AI Reviews](ai-reviews/README.md) (Картинки к отзывам ИИ) | 47 | Seedream 5.0 Flash, Gemini 3.1 Flash Image, GPT Image 2.5 Flare; prompts by Claude | one image per AI review: each reviewer's reading of a letter, song, film, video or post, especially what it would add |
+| [Illustrations for the Letters](letters/README.md) (Иллюстрации к письмам) | 16 | Seedream 5.0 Flash; prompts by Claude | one image for each part of Letter 1 and Letter 2: the blooming homesteads, teenage film crews, the machine that sings, the garden against a crash, the hug in the big city |
 
 Some images appear in more than one collection. The file is stored once and shown from the Chosen collection.
 

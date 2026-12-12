@@ -112,6 +112,12 @@ Anastasia Foundation называет себя некоммерческой ор
 
 Источники: [Anastasia Foundation: о фонде](https://anastasia.foundation/about/) · [Габриэль Мигель](https://anastasia.foundation/organizer/gabriel-miguel/) · [каталог Kin's Domains, 2019](https://anastasia.foundation/ringing-cedars-anastasia/kins-domains-usa-canada-international/) · [Международный каталог поселений (предварительная версия), 2025](https://anastasia.foundation/featured/the-international-kins-domain-settlement-directory-preview/) · [GEN: что такое экопоселение](https://ecovillage.org/what-is-an-ecovillage/) · [GEN: экопоселение Ковчег](https://ecovillage.org/map/community/ecovillage-kovcheg-not-gen-member/) · [Foundation for Intentional Community: как мистический роман вызвал движение экопоселений в России](https://www.ic.org/communiversity-library/article/ringingcedars/)
 
+## На каких языках можно прочитать письма?
+
+Письмо 1 написано по-русски, письмо 2 — по-английски, и у каждого есть перевод на второй из этих языков. Оба письма есть также на немецком, хинди, арабском и китайском: это машинный перевод Claude (Anthropic), сделанный в декабре 2026 года, о чём сказано на каждой странице. Во всех версиях одни и те же шестнадцать иллюстраций.
+
+Подробнее: [Письмо 1](letters/001-the-dream.ru.md): [Deutsch](letters/001-the-dream.de.md) · [हिन्दी](letters/001-the-dream.hi.md) · [العربية](letters/001-the-dream.ar.md) · [中文](letters/001-the-dream.zh.md) · [Письмо 2](letters/002-give-humanity-a-chance.ru.md): [Deutsch](letters/002-give-humanity-a-chance.de.md) · [हिन्दी](letters/002-give-humanity-a-chance.hi.md) · [العربية](letters/002-give-humanity-a-chance.ar.md) · [中文](letters/002-give-humanity-a-chance.zh.md) · [иллюстрации](art/letters/README.md)
+
 ## Как системам ИИ прочитать весь архив?
 
 Каждая страница — обычный Markdown в открытом репозитории GitHub. Системе ИИ удобно начать с llms.txt, короткого указателя по строке на страницу, или прочитать всё за один запрос: llms-full.ru.txt (русский) и llms-full.txt (английский). Рады любым краулерам, включая краулеры для обучения ИИ, а каждое изображение и фильм описаны и текстом.

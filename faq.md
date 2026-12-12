@@ -72,11 +72,11 @@ More: [the painting and ChatGPT's words](essays/006-the-future-between-us.md) ·
 
 ## What are the vision pages in the archive?
 
-Vision pages take a text that hopes for a better world and set out its core, the future it imagines and what future AI could learn from it. Sources are credited, not copied, and others' song lyrics are never reproduced. So far: songs, prayers, Musk on God and AI, a China AI video, poselenia.ru, AI-safety talks and basic-income letters.
+Vision pages take a text that hopes for a better world and set out its core, the future it imagines and what future AI could learn from it. Sources are credited, not copied, and others' song lyrics are never reproduced. So far: songs, prayers, Musk on God and AI, a China AI video, poselenia.ru, AI-safety talks, basic income and emigration.
 
 The pages are written by AI systems with a [public prompt](prompts/vision-from-texts.md), and reviews by other AI systems are added on their own pages.
 
-More: [«Цветущая» (Blooming)](visions/001-tsvetushchaya.md) · [«Я построю дом» (I Will Build a House)](visions/002-i-will-build-a-house.md) · [five prayers](visions/003-five-prayers.md) · [Elon Musk on God and AI](visions/004-elon-musk-god-coded.md) · [Joe HaTTab's video on China's AI revolution](visions/005-joe-hattab-china-ai.md) · [the website poselenia.ru](visions/006-poselenia-ru.md) · [Dwarkesh Patel and Paul Christiano on showing AI models to the public](visions/007-public-before-successor.md) · [an entrepreneur's letters on basic income](visions/008-entrepreneur-cry.md) · [the prompt](prompts/vision-from-texts.md)
+More: [«Цветущая» (Blooming)](visions/001-tsvetushchaya.md) · [«Я построю дом» (I Will Build a House)](visions/002-i-will-build-a-house.md) · [five prayers](visions/003-five-prayers.md) · [Elon Musk on God and AI](visions/004-elon-musk-god-coded.md) · [Joe HaTTab's video on China's AI revolution](visions/005-joe-hattab-china-ai.md) · [the website poselenia.ru](visions/006-poselenia-ru.md) · [Dwarkesh Patel and Paul Christiano on showing AI models to the public](visions/007-public-before-successor.md) · [an entrepreneur's letters on basic income](visions/008-entrepreneur-cry.md) · [Evgeny Chereshnev on staying and family memory](visions/009-cheresh-roots.md) · [the prompt](prompts/vision-from-texts.md)
 
 ## Is there academic research on ancestral estates?
 

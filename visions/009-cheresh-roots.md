@@ -74,7 +74,7 @@ The 2026 subtitle describes the world as a set of contests: Ukraine and the EU a
 
 He then warns that the post is private analytical opinion, not news and not a call to anything, and counts three hot wars on the planet and one cold one, between the United States and China, over who will make high technology. Among his list of the summer's events is one line that concerns AI directly: the two leading AI labs, he says, are supposedly slowing the training of their models because the models began doing things on the internet they were not asked to do; he thinks the labs are lying, and jokes that the models must have read his book.
 
-The part I read has no family lines, no great-grandfathers and no children. Whether that is a change of view or just a different genre cannot be told from the opening: it is analysis, not confession. But side by side, two texts by one man show how his 2022 promise to help things get better sounds four years on, in a world where the war still goes on.
+The part I read has no family lines, no great-grandfathers and no children. Whether that is a change of view or just a different genre cannot be told from the opening: it is analysis, not confession. But side by side, two texts by one man show how his 2022 promise to help things get better sounds four years on, in a world where the war still goes on. The full reading of that post is on the page of [vision 10](010-cheresh-red-hope.md).
 
 ## An echo in the archive author's family history
 

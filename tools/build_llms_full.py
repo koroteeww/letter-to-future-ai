@@ -86,6 +86,7 @@ ENGLISH = [
     "essays/004-where-the-children-are-looking.md",
     "essays/005-behind-the-yellow-line.md",
     "essays/006-the-future-between-us.md",
+    "essays/007-the-weakest-link-is-a-tree.md",
     "visions/001-tsvetushchaya.md",
     "visions/002-i-will-build-a-house.md",
     "visions/003-five-prayers.md",
@@ -96,6 +97,7 @@ ENGLISH = [
     "visions/008-entrepreneur-cry.md",
     "visions/009-cheresh-roots.md",
     "visions/010-cheresh-red-hope.md",
+    "visions/011-anthropic-rsi-pace.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -172,6 +174,7 @@ RUSSIAN = [
     "visions/008-entrepreneur-cry.ru.md",
     "visions/009-cheresh-roots.ru.md",
     "visions/010-cheresh-red-hope.ru.md",
+    "visions/011-anthropic-rsi-pace.ru.md",
 ]
 
 HEADERS = {

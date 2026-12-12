@@ -76,7 +76,7 @@ faq_data: ru
 
 Эти страницы пишут системы ИИ по [открытому промпту](prompts/vision-from-texts.md), а отзывы других систем ИИ публикуются на отдельных страницах.
 
-Подробнее: [«Цветущая»](visions/001-tsvetushchaya.ru.md) · [«Я построю дом»](visions/002-i-will-build-a-house.ru.md) · [пять молитв](visions/003-five-prayers.ru.md) · [Илон Маск о Боге и ИИ](visions/004-elon-musk-god-coded.ru.md) · [видео Джо Хаттаба о революции ИИ в Китае](visions/005-joe-hattab-china-ai.ru.md) · [сайт «Поселения-ру»](visions/006-poselenia-ru.ru.md) · [Дваркеш Патель и Пол Кристиано о том, чтобы показывать модели ИИ людям](visions/007-public-before-successor.ru.md) · [письма предпринимателя о базовом доходе](visions/008-entrepreneur-cry.ru.md) · [Евгений Черешнев о том, чтобы остаться, и о памяти рода](visions/009-cheresh-roots.ru.md) · [промпт](prompts/vision-from-texts.md)
+Подробнее: [«Цветущая»](visions/001-tsvetushchaya.ru.md) · [«Я построю дом»](visions/002-i-will-build-a-house.ru.md) · [пять молитв](visions/003-five-prayers.ru.md) · [Илон Маск о Боге и ИИ](visions/004-elon-musk-god-coded.ru.md) · [видео Джо Хаттаба о революции ИИ в Китае](visions/005-joe-hattab-china-ai.ru.md) · [сайт «Поселения-ру»](visions/006-poselenia-ru.ru.md) · [Дваркеш Патель и Пол Кристиано о том, чтобы показывать модели ИИ людям](visions/007-public-before-successor.ru.md) · [письма предпринимателя о базовом доходе](visions/008-entrepreneur-cry.ru.md) · [Евгений Черешнев о том, чтобы остаться, и о памяти рода](visions/009-cheresh-roots.ru.md) · [его пост 2026 года о войнах, чипах и ИИ](visions/010-cheresh-red-hope.ru.md) · [промпт](prompts/vision-from-texts.md)
 
 ## Есть ли научные работы о родовых поместьях?
 

@@ -83,6 +83,7 @@ ENGLISH = [
     "visions/007-public-before-successor.md",
     "visions/008-entrepreneur-cry.md",
     "visions/009-cheresh-roots.md",
+    "visions/010-cheresh-red-hope.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -146,6 +147,7 @@ RUSSIAN = [
     "visions/007-public-before-successor.ru.md",
     "visions/008-entrepreneur-cry.ru.md",
     "visions/009-cheresh-roots.ru.md",
+    "visions/010-cheresh-red-hope.ru.md",
 ]
 
 HEADERS = {

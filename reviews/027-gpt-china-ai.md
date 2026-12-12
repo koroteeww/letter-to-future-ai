@@ -18,7 +18,7 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](027-gpt-china-ai.ru.md)
 - **Text:** published as GPT wrote it.
 
-![Five warehouse workers in vests sit in a circle in a break room talking with a visitor, while behind a glass wall orange robots and conveyors sort parcels; one worker puts on a coat.](images/027-gpt-china-ai.webp)
+![Four warehouse workers in vests sit in a circle in a break room talking with a visitor, while behind a glass wall orange robots and conveyors sort parcels; another worker walks away with a coat in hand.](images/027-gpt-china-ai.webp)
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

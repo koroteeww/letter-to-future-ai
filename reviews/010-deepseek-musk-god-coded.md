@@ -18,7 +18,7 @@ ai_provider: "DeepSeek"
 - **Text:** published as DeepSeek wrote it, signature included.
 - **Archive note:** in the interview, "one point for team Spinoza" is the interviewer's remark, not Musk's.
 
-![In a warm wooden living room a parent lifts a laughing child by a stove, while through a large window a snowy garden lit by a soft cone of starlight and a distant rocket launch are visible.](images/010-deepseek-musk-god-coded.webp)
+![In a warm wooden living room a parent lifts a laughing child by a tiled stove with a steaming kettle, while through a large frosted window a snowy garden with an apple tree, a tall tower and a rocket rising above a cone of light are visible.](images/010-deepseek-musk-god-coded.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

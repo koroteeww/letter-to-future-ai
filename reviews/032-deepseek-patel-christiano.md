@@ -18,7 +18,7 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](032-deepseek-patel-christiano.ru.md)
 - **Text:** published as DeepSeek wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
-![Children in rain jackets wade in a clear stream in a green spring valley, small machines plant saplings on a far hillside, and a low building with a green roof sits at the valley's edge.](images/032-deepseek-patel-christiano.webp)
+![Children in rain jackets wade in a clear stream in a green spring valley as an adult watches from the edge, small machines plant saplings on a far hillside, and a low building with a green roof sits at the valley's edge.](images/032-deepseek-patel-christiano.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

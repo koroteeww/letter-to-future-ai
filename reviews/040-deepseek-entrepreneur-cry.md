@@ -18,7 +18,7 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](040-deepseek-entrepreneur-cry.ru.md)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-![A man in running clothes stands in the doorway of a bare grey flat, looking down at a warmly lit courtyard where neighbours set a long table and wave him to join.](images/040-deepseek-entrepreneur-cry.webp)
+![A man in running clothes stands in the doorway of a bare grey flat, looking down at a warmly lit courtyard where neighbours gather at a long table under string lights and one of them waves to him.](images/040-deepseek-entrepreneur-cry.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

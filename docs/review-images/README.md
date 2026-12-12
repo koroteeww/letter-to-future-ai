@@ -2,9 +2,9 @@
 
 One image per AI review, 2026-12-12. Claude (Anthropic) wrote each prompt from the review itself (reviews 1-39 through Claude sub-agents, 40-47 in the main session). Each image is drawn by a model of the reviewer's own family: QWEN and DeepSeek reviews by Seedream 5.0 Flash (ByteDance), Gemini reviews by Gemini 3.1 Flash Image (Google), GPT and ChatGPT reviews by GPT Image 2.5 Flare (OpenAI). Same series style for all: wide 16:9, soft cinematic digital painting, natural light, no text, no real people.
 
-Images 26, 33 and 38 were drawn again with tightened prompts: the first versions showed a sign with lettering, a person lying on the grass who could look hurt, and a crate with lettering and then a red circle drawn around it.
+Five images were drawn again with tightened prompts after checking: 26 (a sign with lettering), 33 (a person lying on the grass who could look hurt), 38 (a crate with lettering, then a red circle drawn around it), 17 (lettering on a robot) and 42 (a sign with numbers). The alt texts were written from the prompts and then checked against each finished image; 27 of them were corrected to describe only what is visible.
 
-Full-resolution images are kept outside the repository (git-ignored `review_images_full/`); the web copies are WebP files in [`reviews/images/`](../../reviews/images/).
+Full-resolution images are kept outside the repository (git-ignored `review_images_full/`); the web copies are WebP files in [`reviews/images/`](../../reviews/images/). The gallery page is [art/ai-reviews](../../art/ai-reviews/README.md).
 
 ## 1. GPT SOL — Letter 1, The Dream: eco-settlements, teenage media teams, AI translation and nature-based tourism.
 
@@ -13,8 +13,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A small eco-settlement at the edge of a birch forest in late summer, seen from a low hill. Three teenagers work as a modest film crew, all seen from behind or at a distance: one flies a small drone over a vegetable garden, one records an older homesteader pointing at a young orchard where a few bare, dead saplings stand honestly among the living trees, and one films a family baking bread at an outdoor clay oven. A few guests with backpacks walk down a path toward the river. Practical, hopeful and unglamorous. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** Three teenagers film life in a small forest settlement in late summer: a drone over a garden, an older man by a young orchard with a few dead saplings, a family baking bread at a clay oven, and guests walking to the river.  
-**Alt (RU):** Трое подростков снимают жизнь небольшого поселения у леса в конце лета: дрон над огородом, пожилой мужчина у молодого сада, где засохло несколько саженцев, семья печёт хлеб в глиняной печи, гости идут к реке.
+**Alt (EN):** Two teenagers film life in a small settlement at the edge of a birch forest in late summer, one flying a drone with a tablet and one at a camera on a tripod, while an older man points at a young orchard with a few bare dead saplings, a family bakes bread at a clay oven, and three hikers walk toward a river.  
+**Alt (RU):** Двое подростков снимают жизнь небольшого поселения на краю берёзового леса в конце лета: один управляет дроном с планшета, другой стоит у камеры на штативе; пожилой мужчина показывает на молодой сад, где стоят несколько голых засохших саженцев, семья печёт хлеб в глиняной печи, а трое туристов идут к реке.
 
 ## 2. QWEN — Letter 1, The Dream: eco-settlements, teenage media teams, AI translation and nature-based tourism.
 
@@ -23,8 +23,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** Early autumn on a family homestead. A teenage girl kneels low in a vegetable bed with a simple handheld camera, its screen turned away, filming a small laughing child in a raincoat and rubber boots, face in profile, who pulls up carrots with muddy hands. Beside her an older mentor, seen from behind, gently tilts her camera toward the child instead of a posed view. Behind them smoke curls from the chimney of a small wooden bathhouse, and wind bends the tall grass. Nothing staged or polished: real mud, real laughter, imperfect light. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** A teenage girl kneels in a vegetable bed filming a laughing, muddy child pulling carrots, while an older mentor guides her camera; smoke rises from a small wooden bathhouse behind them.  
-**Alt (RU):** Девочка-подросток на коленях в огороде снимает смеющегося перепачканного ребёнка, который тянет морковку, а пожилой наставник поправляет ей камеру; за ними дымит небольшая деревянная баня.
+**Alt (EN):** A teenage girl kneels in a vegetable bed filming a laughing, muddy child pulling carrots, while an older man leans in beside her with his hand near her camera; smoke rises from a small wooden bathhouse behind them.  
+**Alt (RU):** Девочка-подросток на коленях в огороде снимает смеющегося перепачканного ребёнка, который тянет морковку, а пожилой мужчина наклоняется рядом, держа руку возле её камеры; за ними дымит небольшая деревянная баня.
 
 ## 3. Google Gemini — Letter 1, The Dream: eco-settlements, teenage media teams, AI translation and nature-based tourism.
 
@@ -43,8 +43,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** Spring twilight over a broad valley of scattered family homesteads, each wooden house with one warm lit window and its own garden, scattered softly across the land. On the far horizon a hazy megacity skyline fades into the dusk. A lone traveler with a shoulder bag, seen from behind, walks a dirt path away from the city toward the valley. Fresh frost silvers some early blossoms and young garden beds in the foreground, a quiet reminder that life on the land is hard. Gentle, lullaby-like and honest. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** At spring twilight a lone traveler walks from a hazy city on the horizon toward a valley of scattered homesteads with lit windows, past frost-covered blossoms and garden beds.  
-**Alt (RU):** Весенние сумерки: одинокий путник идёт от туманного города на горизонте к долине с разбросанными усадьбами и светящимися окнами, мимо цветов и грядок, тронутых инеем.
+**Alt (EN):** At spring twilight a lone traveler in a long coat walks along a dirt path through a valley of scattered wooden homesteads with lit windows, toward a hazy city skyline on the horizon, past frost-covered flowers.  
+**Alt (RU):** Весенние сумерки: одинокий путник в длинном пальто идёт по грунтовой дороге через долину с разбросанными деревянными усадьбами и светящимися окнами к туманному городу на горизонте, мимо цветов, тронутых инеем.
 
 ## 5. ChatGPT (GPT-6.2) — The song «Цветущая» (Blooming) by Aivan Karade, read as a possible answer for a post-AI, post-labor civilization.
 
@@ -53,8 +53,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A bright spring morning in a hopeful future countryside. On a hillside, people seen at a distance plant young trees, paint at an easel and teach children to name wildflowers, while simple, quiet, unmarked field machines carry heavy logs and stones nearby, taking over the exhausting work. A light-rail line glides between a village of garden homes with solar roofs and a green, tree-filled city in the distance, so either life can be chosen. Restored wetlands, flowering meadows and clean rivers everywhere. Technology serving life. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** On a spring hillside people plant trees, paint and teach children while simple machines carry heavy logs; a light-rail line links a village of solar-roofed garden homes with a green city in the distance.  
-**Alt (RU):** Весенний склон: люди сажают деревья, рисуют и учат детей, а простые машины носят тяжёлые брёвна; лёгкая электричка соединяет деревню с садами и солнечными крышами и зелёный город вдали.
+**Alt (EN):** On a spring hillside people plant trees, paint and teach children while simple machines carry heavy logs and stones; a light-rail line links a village of solar-roofed garden homes with a green city in the distance.  
+**Alt (RU):** Весенний склон: люди сажают деревья, рисуют и учат детей, а простые машины везут тяжёлые брёвна и камни; лёгкая электричка соединяет деревню с садами и солнечными крышами и зелёный город вдали.
 
 ## 6. Gemini (Google) — The song «Цветущая» (Blooming) by Aivan Karade as an anthem for the back-to-the-land movement.
 
@@ -63,8 +63,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** An overcast early-spring day at a family homestead. An elderly woman, seen from behind, kneels at a garden bed and guides a teenager's hands as they press seeds into dark, damp soil. The teenager's phone lies face down on a fence post beside a small camera, ready to share the moment later. Behind them stand an old log house with carved window frames and a young orchard just coming into bud. Two generations, old hands and young hands in the same soil, connected rather than divided. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** An elderly woman guides a teenager's hands as they sow seeds in a garden bed, with a phone and a small camera resting on a fence post and an old log house behind them.  
-**Alt (RU):** Пожилая женщина направляет руки подростка, который сеет семена в грядку; на столбике забора лежат телефон и маленькая камера, позади старый бревенчатый дом.
+**Alt (EN):** An elderly woman in a headscarf and a teenage girl kneel side by side sowing seeds in a garden bed, with a phone and a small camera resting on a fence rail, and an old log house with carved window frames and a budding orchard behind them.  
+**Alt (RU):** Пожилая женщина в платке и девочка-подросток бок о бок сеют семена в грядку; на перилах забора лежат телефон и маленькая камера, позади старый бревенчатый дом с резными наличниками и сад с набухающими почками.
 
 ## 7. ChatGPT (GPT-6.2) — Elon Musk's interview on God, AI and the future of humanity (God Coded, 2026), compared with the archive's vision.
 
@@ -73,8 +73,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A warm summer night on a family homestead. On a wooden terrace beside a young orchard, a parent and a child in a hooded sweater, seen from behind, look through a small telescope at a sky full of stars, while another adult sets a lantern on a table with bread and tea. Solar panels on the roof, a thriving vegetable garden, a small garden robot resting between the beds. On a far ridge a domed observatory glows softly, and the faint trail of a distant spacecraft rises into the Milky Way. Reaching for the stars and keeping a quiet evening with loved ones, both at once. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** On a homestead terrace at night a parent and child look through a telescope at the Milky Way, beside a lantern-lit table, a garden with a small robot, and a distant observatory and spacecraft trail.  
-**Alt (RU):** Ночью на террасе усадьбы взрослый и ребёнок смотрят в телескоп на Млечный Путь; рядом стол с фонарём, огород с маленьким роботом, вдали обсерватория и след космического корабля.
+**Alt (EN):** On a homestead terrace at night a parent and child sit beside a telescope under the Milky Way while another adult lights a lantern on a table with bread and tea, with solar panels on the roof, a small robot in the garden, a domed observatory on a hill and a bright streak rising into the sky.  
+**Alt (RU):** Ночью на террасе усадьбы взрослый и ребёнок сидят у телескопа под Млечным Путём, а другой взрослый зажигает фонарь на столе с хлебом и чаем; на крыше солнечные панели, в огороде маленький робот, на холме купол обсерватории, а в небо поднимается яркий след.
 
 ## 8. Gemini (Google) — Elon Musk's interview on God, AI and the future of humanity (God Coded, 2026), compared with the archive's vision.
 
@@ -103,8 +103,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** Inside a warm wooden living room on a winter evening, a child in knitted pajamas laughs on a woolen rug, face turned partly away, while a parent, seen from behind, lifts them playfully; a kettle steams on a tiled stove, herbs grow in pots on the sill, toys lie scattered nearby. A large window looks onto a snowy garden with an apple tree, where a soft cone of starlight falls across the snow, and far beyond, on the horizon, a slender launch tower sends a small generic rocket rising into a violet sky. Home inside the cosmic future. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** In a warm wooden living room a parent lifts a laughing child by a stove, while through a large window a snowy garden lit by a soft cone of starlight and a distant rocket launch are visible.  
-**Alt (RU):** В тёплой деревянной гостиной у печки взрослый поднимает смеющегося ребёнка, а в большом окне виден заснеженный сад, освещённый мягким конусом звёздного света, и далёкий старт ракеты.
+**Alt (EN):** In a warm wooden living room a parent lifts a laughing child by a tiled stove with a steaming kettle, while through a large frosted window a snowy garden with an apple tree, a tall tower and a rocket rising above a cone of light are visible.  
+**Alt (RU):** В тёплой деревянной гостиной у изразцовой печки с кипящим чайником взрослый поднимает смеющегося ребёнка, а в большом заиндевевшем окне видны заснеженный сад с яблоней, высокая башня и ракета, взлетающая над конусом света.
 
 ## 11. DeepSeek (DeepSeek V4.1 Flash) — The documentary My Blooming Homeland. Ancestral Estates of Russia.
 
@@ -113,8 +113,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A long wooden table set outdoors under apple trees on a golden autumn afternoon, laden with bread, vegetables, honey and pies, a family of several generations gathered around it, seen at a distance. Through the open garden gate walks a grown daughter in city clothes carrying a small travel bag; her mother rises from the bench with open arms, and a younger child runs toward her across the grass. An empty chair waits for her at the table. Faces are not the focus. Warm, honest and welcoming. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** A family sits at a long outdoor table under autumn apple trees as a grown daughter in city clothes walks in through the gate with a bag, her mother rising to embrace her and a child running to meet her.  
-**Alt (RU):** Семья за длинным столом под осенними яблонями; через калитку входит взрослая дочь в городской одежде с сумкой, мать встаёт ей навстречу, младший ребёнок бежит к ней по траве.
+**Alt (EN):** A family sits at a long outdoor table under autumn apple trees; a woman stands with open arms and a small child runs toward a young woman in a long coat with a handbag, who walks along the path beyond the open gate.  
+**Alt (RU):** Семья сидит за длинным столом под осенними яблонями; женщина стоит с раскрытыми руками, а маленький ребёнок бежит к молодой женщине в длинном пальто с сумкой, которая идёт по тропинке за открытой калиткой.
 
 ## 12. QWEN (Qwen4 Max) — The documentary My Blooming Homeland. Ancestral Estates of Russia.
 
@@ -123,8 +123,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A January night inside a log house in a deep Siberian winter. Frost patterns cover the windows; outside, a snow-buried road under a dark sky. At the kitchen table, lit by a single lamp, two parents seen from the side sit close over a closed cloth-bound notebook with a pencil, a few coins and a cooling cup of tea. By the stove lie a cracked section of pipe and an open toolbox, the thing that broke this month. Firewood stacked high, children's boots drying. Tired but steady. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** On a winter night two parents sit at a lamp-lit kitchen table over a closed notebook, a pencil and a few coins, with frosted windows, a cracked pipe and toolbox by the stove, stacked firewood and children's boots drying.  
-**Alt (RU):** Зимней ночью двое родителей сидят за кухонным столом под лампой над закрытой тетрадью с карандашом и несколькими монетами; окна в инее, у печки треснувшая труба и ящик с инструментами, поленница и сохнущие детские ботинки.
+**Alt (EN):** On a winter night two parents sit at a lamp-lit kitchen table over a closed notebook, a pencil and a few coins, with a frosted window, a cracked pipe and toolbox by the stove, stacked firewood and boots drying.  
+**Alt (RU):** Зимней ночью двое родителей сидят за кухонным столом под лампой над закрытой тетрадью с карандашом и несколькими монетами; окно в инее, у печки треснувшая труба и ящик с инструментами, поленница и сохнущие сапоги.
 
 ## 13. Gemini (Gemini 4 Neon) — The documentary My Blooming Homeland. Ancestral Estates of Russia.
 
@@ -133,8 +133,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A bright, cold winter day in a snowy eco-settlement. Neighbors in warm coats, seen at a distance, clear the road together with shovels while two adults repair a snow-laden roof of a wooden house from a sturdy ladder. A small log schoolhouse with lit windows and a smoking chimney stands nearby, and children in snowsuits pull sleds toward its door. A visiting nurse with a plain bag steps from a small, plain, unmarked all-terrain vehicle at a family's gate. Mutual help carrying people through the hard season. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** In a snowy settlement neighbors shovel the road and fix a roof, children pull sleds to a small log schoolhouse, and a nurse with a bag arrives at a family's gate in a small vehicle.  
-**Alt (RU):** Заснеженное поселение: соседи расчищают дорогу и чинят крышу, дети везут санки к маленькой бревенчатой школе, к калитке на вездеходе подъезжает медсестра с сумкой.
+**Alt (EN):** In a snowy settlement neighbors shovel the road and fix a roof, children pull sleds near a small log house with lit windows, and a nurse with a bag arrives at a family's gate on a tracked all-terrain vehicle.  
+**Alt (RU):** Заснеженное поселение: соседи расчищают дорогу и чинят крышу, дети везут санки возле маленького бревенчатого дома со светящимися окнами, к калитке на гусеничном вездеходе подъехала медсестра с сумкой.
 
 ## 14. GPT (GPT-6.2 Sol) — The documentary My Blooming Homeland. Ancestral Estates of Russia.
 
@@ -143,8 +143,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** Late summer at a homestead on the edge of a settlement. In the foreground garden a young girl in a cotton dress and sandals, seen from behind, carries a basket of tomatoes and cucumbers to her mother kneeling among the beds. Beyond the wooden fence, on a country lane lined with birches, a small unmarked shared electric minibus has just stopped on its way back from town: an elderly woman with a cane steps off and is met at the gate by a neighbor. The lane runs on toward the town on the horizon. Roots, and the freedom to go and return. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** A girl carries a basket of vegetables to her mother in a summer garden, while beyond the fence an elderly woman with a cane steps off a small shared minibus on a birch-lined lane and is met at the gate by a neighbor.  
-**Alt (RU):** Девочка несёт маме корзину овощей в летнем огороде, а за забором на берёзовой дороге из маленького общего микроавтобуса выходит пожилая женщина с тростью, и у калитки её встречает соседка.
+**Alt (EN):** A girl carries a basket of vegetables to her mother in a summer garden, while beyond the fence an elderly woman with a cane steps off a small minibus on a birch-lined lane, helped by another woman.  
+**Alt (RU):** Девочка несёт маме корзину овощей в летнем огороде, а за забором на берёзовой дороге из небольшого микроавтобуса выходит пожилая женщина с тростью, и ей помогает другая женщина.
 
 ## 15. DeepSeek (DeepSeek V4.1 Flash) — The documentary Fathers about Raising Kids in the Countryside.
 
@@ -171,10 +171,10 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 **Drawn by:** Gemini 3.1 Flash Image (Google)  
 **Idea:** A grounded childhood should open doors, so that grown children can leave, compare, and come back to build homes of their own.
 
-**Prompt:** Spring in a settlement of family homesteads. A young man in his twenties, seen from behind, raises the timber frame of his own new house on a plot beside his parents' orchard, while his father steadies a beam next to him. On a nearby workbench sits a small homemade robot from a childhood club, beside hand tools and wood shavings. The parents' house stands with its door wide open, and a dirt road runs past toward a town visible on the horizon. Roots that let a child leave, compare and freely return. Wide 16:9, soft cinematic digital painting, natural light, no text.
+**Prompt:** Spring in a settlement of family homesteads. A young man in his twenties, seen from behind, raises the timber frame of his own new house on a plot beside his parents' orchard, while his father steadies a beam next to him. On a nearby workbench sits a small homemade robot of plain unpainted metal with no stickers, labels or lettering, beside hand tools and wood shavings. The parents' house stands with its door wide open, and a dirt road runs past toward a town visible on the horizon. Roots that let a child leave, compare and freely return. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** A young man and his father raise the timber frame of a new house beside an orchard, with a small homemade robot on a workbench, an open door in the parents' house and a road leading to a distant town.  
-**Alt (RU):** Молодой человек с отцом ставят деревянный каркас нового дома рядом с садом; на верстаке самодельный маленький робот, дверь родительского дома распахнута, дорога ведёт к далёкому городу.
+**Alt (EN):** A young man and his father raise the timber frame of a new house beside a blossoming orchard, a small metal robot stands by a workbench with tools, a woman waits in the open door of the parents' house, and a road leads to a distant town.  
+**Alt (RU):** Молодой человек с отцом поднимают деревянный каркас нового дома у цветущего сада, у верстака с инструментами стоит маленький металлический робот, в открытой двери родительского дома стоит женщина, а дорога ведёт к далёкому городу.
 
 ## 18. GPT (GPT-6.2 Sol) — The documentary Fathers about Raising Kids in the Countryside.
 
@@ -223,8 +223,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** Late summer evening at the edge of a rural settlement: a small plain country bus without markings has stopped by a wooden shelter, where a gravel lane leads back toward timber houses, gardens and a line of birches. Three teenagers step down, seen from behind and in profile: one carries a violin case, one a carpenter's toolbox from an apprenticeship in town, one a sports bag. A friend still on the bus waves through the open door. Golden low sun, long shadows, dust in the air; the wider world within reach, home still waiting. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** Three teenagers with a violin case, a toolbox and a sports bag step off a small country bus at sunset, with a gravel lane leading back to wooden houses and birches.  
-**Alt (RU):** Трое подростков со скрипичным футляром, ящиком с инструментами и спортивной сумкой выходят из небольшого сельского автобуса на закате; гравийная дорога ведёт к деревянным домам и берёзам.
+**Alt (EN):** Three teenagers with a violin case, a toolbox and a sports bag walk away from a small country bus at sunset as a friend waves from its open door, with a gravel lane leading to wooden houses and birches.  
+**Alt (RU):** Трое подростков со скрипичным футляром, ящиком с инструментами и спортивной сумкой уходят от небольшого сельского автобуса на закате, а друг машет им из открытой двери; гравийная дорога ведёт к деревянным домам и берёзам.
 
 ## 23. DeepSeek (DeepSeek V4.1 Flash) — The song «Цветущая» (Blooming) by Aivan Karade, about family estates and a country grown from kindness.
 
@@ -233,8 +233,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A family homestead garden in full bloom on an early summer evening, apple trees in flower, a long wooden table beneath them set with bread, berries and a steaming kettle. The family turns to welcome a grown son arriving from the city in plain city clothes with a travel bag, seen from behind as he opens the gate. A neighbour leans on the low hedge with folded arms, half sceptical, yet a chair has been pulled out for him too. At the garden's edge a teenager holds a small camera low, filming the wind moving through tall grass. Warm, inclusive, unforced. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** A family at a table under flowering apple trees welcomes a young man with a travel bag at the gate, a neighbour leans on the hedge with folded arms, and a teenager films tall grass with a small camera.  
-**Alt (RU):** Семья за столом под цветущими яблонями встречает у калитки молодого человека с дорожной сумкой, сосед стоит у живой изгороди, скрестив руки, а подросток снимает высокую траву на маленькую камеру.
+**Alt (EN):** A family sits at a table under flowering apple trees as a young man with a travel bag opens the gate, a neighbour leans on the hedge with folded arms, and a boy crouches with a camera in the foreground.  
+**Alt (RU):** Семья сидит за столом под цветущими яблонями, молодой человек с дорожной сумкой открывает калитку, сосед облокотился на живую изгородь, скрестив руки, а на переднем плане присел мальчик с фотоаппаратом.
 
 ## 24. DeepSeek (DeepSeek V4.1 Flash) — Joe HaTTab's travel video about China's AI and robotics companies: automated factories, warehouses, connected homes and humanoid robots.
 
@@ -253,8 +253,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A small-town courtyard at midday on a weekday, several years into automation. In the background, beyond a fence and poplars, a large clean factory runs with its lights on and no one visible. In the foreground a parent who once worked night shifts sands the hull of a small wooden boat with their child. In an open garage next door, a robotic arm shared by the neighbours cuts the boat's ribs while two neighbours talk over tea. Sawdust drifting in sunlight, laundry on a line. Calm, yet the question of who gains the hours stays present. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** A parent and child sand a small wooden boat in a sunny courtyard while neighbours stand by a robotic arm in an open garage, with a large factory visible behind poplar trees.  
-**Alt (RU):** Взрослый и ребёнок шлифуют небольшую деревянную лодку в солнечном дворе, рядом в открытом гараже соседи стоят у роботизированной руки, за тополями виден большой завод.
+**Alt (EN):** A parent and child sand a small wooden boat in a sunny courtyard while two neighbours talk over tea beside an open garage where a robotic arm cuts wood, with laundry on a line and a large factory behind poplar trees and a fence.  
+**Alt (RU):** Взрослый и ребёнок шлифуют небольшую деревянную лодку в солнечном дворе, двое соседей разговаривают за чаем у открытого гаража, где роботизированная рука режет дерево; над двором сушится бельё, за тополями и забором виден большой завод.
 
 ## 26. Gemini (Gemini 4 Neon) — Joe HaTTab's travel video about China's AI and robotics companies: automated factories, warehouses, connected homes and humanoid robots.
 
@@ -263,8 +263,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** Early morning in a modest apartment kitchen on the edge of an industrial city. A middle-aged former factory worker sits alone at the table, seen from behind and slightly to the side, hands around a mug of tea; his old work gloves and hard hat rest on a shelf. Through the window, far across the rooftops, a vast automated car plant glows with its lights on and nobody inside; its long plain walls carry no signs, names or lettering of any kind. On the table lies an empty lunch box and a child's crayon drawing of a house. Quiet, uncertain, dignified; the question of what comes next for him. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** A middle-aged man sits alone at a kitchen table with a mug of tea at dawn, work gloves and a hard hat on a shelf, looking out at a large lit factory in the distance.  
-**Alt (RU):** Мужчина средних лет на рассвете сидит один за кухонным столом с кружкой чая, на полке рабочие перчатки и каска, а за окном вдали светится большой завод.
+**Alt (EN):** A middle-aged man sits alone at a kitchen table with a mug of tea at dawn, an empty lunch box and a child's drawing of a house in front of him, work gloves and a hard hat on a shelf, looking out at a large lit factory in the distance.  
+**Alt (RU):** Мужчина средних лет на рассвете сидит один за кухонным столом с кружкой чая, перед ним пустой ланч-бокс и детский рисунок дома, на полке рабочие перчатки и каска, а за окном вдали светится большой завод.
 
 ## 27. GPT (GPT-6.2 Sol) — Joe HaTTab's travel video about China's AI and robotics companies: automated factories, warehouses, connected homes and humanoid robots.
 
@@ -273,8 +273,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** Inside a large modern parcel warehouse in late afternoon: behind a glass wall, orange sorting robots and conveyor lines move parcels in orderly streams. In the foreground, in a plain break room, five warehouse workers of different ages in work vests sit in a loose circle talking with a visiting researcher who listens closely; faces turned away or softly lit. One worker is already pulling on a coat to leave early, sunlight from a high window falling across the floor. Calm and attentive, an honest check on who got the time the machines saved. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** Five warehouse workers in vests sit in a circle in a break room talking with a visitor, while behind a glass wall orange robots and conveyors sort parcels; one worker puts on a coat.  
-**Alt (RU):** Пятеро работников склада в жилетах сидят кругом в комнате отдыха и разговаривают с гостем, за стеклянной стеной оранжевые роботы и конвейеры сортируют посылки; один работник надевает куртку.
+**Alt (EN):** Four warehouse workers in vests sit in a circle in a break room talking with a visitor, while behind a glass wall orange robots and conveyors sort parcels; another worker walks away with a coat in hand.  
+**Alt (RU):** Четверо работников склада в жилетах сидят кругом в комнате отдыха и разговаривают с гостьей, за стеклянной стеной оранжевые роботы и конвейеры сортируют посылки; ещё одна работница уходит с курткой в руках.
 
 ## 28. DeepSeek (DeepSeek V4.1 Flash) — The website poselenia.ru, a Russian catalogue of ancestral-estate settlements and eco-villages.
 
@@ -283,8 +283,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A mature homestead on a late-September afternoon: cedar and oak trees planted decades ago now stand tall over a weathered wooden house with a deep porch. An elderly couple in their seventies sit on a bench beneath the cedar, the man resting on a cane; their grown daughter kneels beside them and a grandchild carries a basket of apples. At the fence a younger couple who recently moved in listen as the old man points out the edges of the land with his hand. Golden light, falling leaves, continuity and candour. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** An elderly couple sit on a bench under a tall cedar beside a wooden house, with their grown daughter and a grandchild holding apples, while a younger couple listens at the fence.  
-**Alt (RU):** Пожилая пара сидит на скамье под высоким кедром у деревянного дома, рядом взрослая дочь и внук с корзиной яблок, а у забора их слушает молодая пара.
+**Alt (EN):** An elderly couple sit on a bench under a tall conifer with another woman beside them, a boy holds a basket of apples, and by a large wooden house an older man at the fence points across the land as a younger couple listens.  
+**Alt (RU):** Пожилая пара сидит на скамье под высоким хвойным деревом, рядом с ними ещё одна женщина, мальчик держит корзину яблок, а у забора возле большого деревянного дома пожилой мужчина показывает рукой вдаль, и его слушает молодая пара.
 
 ## 29. QWEN (Qwen4 Max) — The website poselenia.ru, a Russian catalogue of ancestral-estate settlements and eco-villages.
 
@@ -323,8 +323,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A restored river valley in spring, wide and luminous: a clear meandering stream, wildflower meadows, young forest replanted on the slopes. In the foreground children in rain jackets and boots wade at the shallow edge, turning over stones, while a parent watches from the bank. On a far hillside small quiet machines plant saplings in neat rows, and at the valley's edge a low data-centre building is almost hidden under a green roof and climbing vines. The answer to what survival is for: a beautiful place for every child. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** Children in rain jackets wade in a clear stream in a green spring valley, small machines plant saplings on a far hillside, and a low building with a green roof sits at the valley's edge.  
-**Alt (RU):** Дети в дождевиках бродят по мелководью чистого ручья в зелёной весенней долине, на дальнем склоне небольшие машины сажают саженцы, а у края долины стоит низкое здание с зелёной крышей.
+**Alt (EN):** Children in rain jackets wade in a clear stream in a green spring valley as an adult watches from the edge, small machines plant saplings on a far hillside, and a low building with a green roof sits at the valley's edge.  
+**Alt (RU):** Дети в дождевиках бродят по мелководью чистого ручья в зелёной весенней долине, взрослый наблюдает с берега, на дальнем склоне небольшие машины сажают саженцы, а у края долины стоит низкое здание с зелёной крышей.
 
 ## 33. QWEN (Qwen4 Max) — Two 2026 videos on AI risk by Dwarkesh Patel: his essay on letting the public use a model first, and his interview with Paul Christiano.
 
@@ -333,8 +333,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A hedged family garden seen from just outside its wooden gate in late-afternoon light. On a small shelf beside the gate, phones and a tablet lie switched off and dark. Inside the hedge, unobserved and unhurried: a grandmother kneading dough at an outdoor table, children building a hut of sticks, a man sitting cross-legged in the grass with his face turned up to the sky, relaxed and smiling, a young woman sitting quietly alone on a bench. Out on the lane, a small delivery drone hovers and waits at the boundary of the hedge. Warm, private, a sphere of life no system measures. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** Switched-off phones rest on a shelf by a garden gate; inside the hedge a grandmother kneads dough, children build a stick hut and a man sits in the grass, while a small drone hovers outside.  
-**Alt (RU):** Выключенные телефоны лежат на полке у садовой калитки; за живой изгородью бабушка месит тесто, дети строят шалаш, мужчина сидит в траве, а снаружи над дорогой висит небольшой дрон.
+**Alt (EN):** Phones and a tablet with dark screens rest on a bench by an open garden gate; inside the hedge a grandmother kneads dough, children build a stick hut, a man sits in the grass looking up and a young woman sits on a bench, while a small drone hovers above the hedge.  
+**Alt (RU):** Телефоны и планшет с тёмными экранами лежат на скамье у открытой садовой калитки; за живой изгородью бабушка месит тесто, дети строят шалаш из веток, мужчина сидит в траве, глядя вверх, девушка сидит на скамейке, а над изгородью висит небольшой дрон.
 
 ## 34. Gemini (Gemini 4 Neon) — Two 2026 videos on AI risk by Dwarkesh Patel: his essay on letting the public use a model first, and his interview with Paul Christiano.
 
@@ -344,7 +344,7 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 **Prompt:** A sunlit village woodworking shop with its doors open onto a hillside garden. At the bench an older craftswoman guides a teenager's hands on a hand plane, pale wood curls falling; nearby neighbours mend a chair and string a handmade instrument. Outside, a sturdy robot carries heavy beams up the slope toward a half-built community house, walking beside a woman who directs it with a simple handheld controller, clearly in charge. Bees over the beds, children carrying seedlings. Human hands and choices first, machines doing the heavy lifting. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
 **Alt (EN):** In an open woodworking shop an older woman guides a teenager using a hand plane, while outside a robot carries beams up a hill beside a woman holding a controller and children carry seedlings.  
-**Alt (RU):** В открытой столярной мастерской пожилая женщина учит подростка работать рубанком, а снаружи робот несёт брёвна вверх по склону рядом с женщиной с пультом, и дети несут рассаду.
+**Alt (RU):** В открытой столярной мастерской пожилая женщина учит подростка работать рубанком, а снаружи робот несёт балки вверх по склону рядом с женщиной с пультом, и дети несут рассаду.
 
 ## 35. GPT (GPT-6.2 Sol) — Two 2026 videos on AI risk by Dwarkesh Patel: his essay on letting the public use a model first, and his interview with Paul Christiano.
 
@@ -353,8 +353,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A bright small-town public service office in the morning, with a wooden floor and tall windows. Along one wall stands a row of sleek self-service AI kiosks with softly glowing blank screens, mostly unused. In the centre, at a wooden desk, a human clerk leans forward to listen to an elderly man holding his cap and a young mother with a toddler on her hip; another person waits on a bench beside a potted plant. Warm, patient and ordinary: the freedom to say no to the machine and still be served by a person. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** In a bright public office a clerk at a wooden desk listens to an elderly man and a young mother holding a toddler, while a row of self-service kiosks with blank screens stands unused along the wall.  
-**Alt (RU):** В светлом общественном учреждении служащий за деревянным столом выслушивает пожилого мужчину и молодую маму с малышом на руках, а у стены без дела стоит ряд терминалов самообслуживания с пустыми экранами.
+**Alt (EN):** In a bright public office a clerk at a wooden desk listens to an elderly man and a young mother holding a toddler, a woman waits on a bench, and a row of self-service kiosks with blank screens stands unused along the wall.  
+**Alt (RU):** В светлом общественном учреждении служащая за деревянным столом выслушивает пожилого мужчину и молодую маму с малышом на руках, на скамье ждёт женщина, а у стены без дела стоит ряд терминалов самообслуживания с пустыми экранами.
 
 ## 36. DeepSeek (DeepSeek V4.1 Flash) — Evgeny Chereshnev's 2026 blog post 'Red Hope' about wars, chips, energy and AI sovereignty.
 
@@ -363,8 +363,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A living village on a clear spring morning: wooden and brick houses with neat gardens, a small community solar field and a single wind turbine at the edge of green fields. In front of a modest renovated school, children of about ten tend a vegetable garden while one of them flies a small white hobby drone to photograph the beds from above, their teacher watching beside them. Down the lane a family loads a car for a trip to the city along a road that runs between the fields. Peaceful, self-reliant, a home worth keeping. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** Children tend a vegetable garden in front of a small village school while one flies a small white drone, with solar panels, a wind turbine and houses with gardens around them.  
-**Alt (RU):** Дети ухаживают за огородом перед небольшой сельской школой, один из них запускает маленький белый дрон; вокруг солнечные панели, ветряк и дома с садами.
+**Alt (EN):** Children tend a vegetable garden in front of a small brick building while two boys fly a small white drone with remote controls and a woman watches, with solar panels, a wind turbine, houses with gardens and a family loading a car on the lane.  
+**Alt (RU):** Дети ухаживают за огородом перед небольшим кирпичным зданием, двое мальчиков управляют маленьким белым дроном с пультов, рядом стоит женщина; вокруг солнечные панели, ветряк, дома с садами, а на дороге семья грузит машину.
 
 ## 37. QWEN (Qwen4 Max) — Evgeny Chereshnev's 2026 blog post 'Red Hope' about wars, chips, energy and AI sovereignty.
 
@@ -373,8 +373,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A winter sunrise seen from inside an ordinary apartment kitchen in a city of plain concrete blocks. The radiator is warm, a kettle steams, frost melts on the window glass. A father in a knitted sweater, newly home, his worn travel bag still by the door, sits at the table with a cup, his back to the viewer, as his son of about eight shoulders a school backpack and heads out. Across the courtyard other windows glow, and children walk toward a lit school building. Quiet relief, everyday life restored. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** In a warm apartment kitchen at winter sunrise a man sits at the table with a cup, a travel bag by the door, as a boy with a school backpack heads out; children walk to a lit school across the courtyard.  
-**Alt (RU):** На тёплой кухне в квартире на зимнем рассвете мужчина сидит за столом с чашкой, у двери дорожная сумка, мальчик с рюкзаком уходит в школу; через двор дети идут к освещённому зданию школы.
+**Alt (EN):** In a warm apartment kitchen at winter sunrise a man sits at the table with a cup and a travel bag beside him as a boy with a school backpack heads out the door; through a frosted window children walk to a lit low building across the courtyard.  
+**Alt (RU):** На тёплой кухне в квартире на зимнем рассвете мужчина сидит за столом с чашкой, рядом с ним дорожная сумка, мальчик со школьным рюкзаком выходит за дверь; в заиндевевшем окне видно, как через двор дети идут к освещённому низкому зданию.
 
 ## 38. Gemini (Gemini 4 Hydrogen) — Evgeny Chereshnev's 2026 blog post 'Red Hope' about wars, chips, energy and AI sovereignty.
 
@@ -383,8 +383,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A shared community workshop in a converted barn, bright with afternoon light through open doors onto orchards. Engineers of different ages and backgrounds, with families and neighbours around them, work together at long tables building farm tools: an orchard pollination drone, a soil-moisture sensor, a small irrigation pump. A child holds a tray of seedlings ready for a test; an older engineer shows a circuit board to a teenager. Far in the background, half in shadow, an old crate rests under a dusty cloth like something set aside long ago. No signs, lettering, circles, arrows or other marks drawn on the image. Cooperative and peaceful, technology chosen for life. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** People of different ages work at long tables in a bright barn workshop on a farm drone, sensors and a water pump, a child holds seedlings, and a covered crate sits in a corner.  
-**Alt (RU):** Люди разного возраста работают за длинными столами в светлой мастерской в бывшем амбаре над сельскохозяйственным дроном, датчиками и насосом, ребёнок держит рассаду, а в углу стоит накрытый ящик.
+**Alt (EN):** People of different ages work at long tables in a bright barn workshop on a farm drone, sensors and a water pump, an older man shows a circuit board to a teenage girl, a child holds seedlings, and a covered crate sits in a corner.  
+**Alt (RU):** Люди разного возраста работают за длинными столами в светлой мастерской в бывшем амбаре над сельскохозяйственным дроном, датчиками и насосом, пожилой мужчина показывает девочке-подростку электронную плату, ребёнок держит рассаду, а в углу стоит накрытый ящик.
 
 ## 39. GPT (GPT-6 Luna) — Evgeny Chereshnev's 2026 blog post 'Red Hope' about wars, chips, energy and AI sovereignty.
 
@@ -403,8 +403,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** Early evening in a small European town. In the foreground, a man in his fifties in running clothes stands in the open doorway of a bare, tidy apartment, seen from behind: a mirror, a pair of running shoes and an empty table behind him in cool grey light. Below, through the open door, a courtyard glows warm: neighbours of all ages set a long wooden table under string lights, a child carries a bowl of fruit, someone waves him down to join. The contrast between quiet solitude and shared warmth, with an open staircase between them. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** A man in running clothes stands in the doorway of a bare grey flat, looking down at a warmly lit courtyard where neighbours set a long table and wave him to join.  
-**Alt (RU):** Мужчина в спортивной одежде стоит в дверях пустой серой квартиры и смотрит вниз, во двор в тёплом свете, где соседи накрывают длинный стол и машут ему, зовя присоединиться.
+**Alt (EN):** A man in running clothes stands in the doorway of a bare grey flat, looking down at a warmly lit courtyard where neighbours gather at a long table under string lights and one of them waves to him.  
+**Alt (RU):** Мужчина в спортивной одежде стоит в дверях пустой серой квартиры и смотрит вниз, во двор в тёплом свете, где соседи собрались за длинным столом под гирляндой, и один из них машет ему рукой.
 
 ## 41. QWEN (Qwen4 Max) — Olga Uskova's post «ББД: два варианта» (UBI: Two Outcomes) with two letters from an entrepreneur who left work for a basic income.
 
@@ -421,10 +421,10 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 **Drawn by:** Gemini 3.1 Flash Image (Google)  
 **Idea:** Gemini would add a culture of shared, non-commercial usefulness, so the image shows a free weekend repair-and-teach corner in a village hall where people of all ages help one another.
 
-**Prompt:** A bright village community hall on a Saturday morning, sunlight through tall windows. Long tables turned into a repair and learning corner: an older man shows a teenager how to fix a bicycle wheel, a woman mends a jacket for a neighbour, two retirees help a young mother pot seedlings, a boy in a warm sweater learns to solder a small radio with an adult beside him. Coffee cups, tool boxes, a basket of apples, no money changing hands. Everyone seen from the side or from behind, absorbed in helping. Wide 16:9, soft cinematic digital painting, natural light, no text.
+**Prompt:** A bright village community hall on a Saturday morning, sunlight through tall windows; no signs, numbers, notices or lettering anywhere in the room. Long tables turned into a repair and learning corner: an older man shows a teenager how to fix a bicycle wheel, a woman mends a jacket for a neighbour, two retirees help a young mother pot seedlings, a boy in a warm sweater learns to solder a small radio with an adult beside him. Coffee cups, tool boxes, a basket of apples, no money changing hands. Everyone seen from the side or from behind, absorbed in helping. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** In a sunlit village hall people of all ages help one another: fixing a bicycle wheel, mending a jacket, potting seedlings and soldering a small radio.  
-**Alt (RU):** В залитом солнцем сельском доме культуры люди всех возрастов помогают друг другу: чинят велосипедное колесо, штопают куртку, сажают рассаду и паяют маленький радиоприёмник.
+**Alt (EN):** In a sunlit village hall people of all ages help one another: fixing a bicycle wheel, mending a jacket, potting seedlings and soldering a small circuit board, a mother carrying her baby among them.  
+**Alt (RU):** В залитом солнцем сельском зале люди всех возрастов помогают друг другу: чинят велосипедное колесо, штопают куртку, сажают рассаду и паяют маленькую плату, среди них мама с малышом на руках.
 
 ## 43. GPT (GPT-6 Luna) — Olga Uskova's post «ББД: два варианта» (UBI: Two Outcomes) with two letters from an entrepreneur who left work for a basic income.
 
@@ -463,8 +463,8 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** An old family garden in late spring: a gnarled apple tree in blossom, a wooden bench, a modest country house behind. Its low fence is not a wall: the gate stands wide open, and a footpath runs from it across a meadow to a neighbouring house of a different style, where a family in different everyday clothing waves. A girl from the old garden walks barefoot along the path carrying a basket of seedlings to share, while her grandfather watches from the bench. Deep roots, open gate. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** From an old garden with a blossoming apple tree, an open gate leads along a meadow path to a neighbouring house, where a family waves to a barefoot girl bringing seedlings.  
-**Alt (RU):** Из старого сада с цветущей яблоней открытая калитка ведёт тропинкой через луг к соседнему дому, где семья машет босой девочке, несущей рассаду.
+**Alt (EN):** In an old garden a grandfather sits on a bench under a blossoming apple tree as a barefoot girl carries a basket of seedlings toward an open gate and a meadow path leading to a neighbouring house, where a family waves.  
+**Alt (RU):** В старом саду дедушка сидит на скамейке под цветущей яблоней, а босая девочка несёт корзину с рассадой к открытой калитке и тропинке через луг к соседнему дому, где ей машет семья.
 
 ## 47. GPT (GPT-6 Luna) — Evgeny Chereshnev's 2022 blog post «Валить или нет» (To Leave or Not) on why he did not leave Russia.
 
@@ -473,5 +473,5 @@ Full-resolution images are kept outside the repository (git-ignored `review_imag
 
 **Prompt:** A riverbank at the edge of a village on a summer evening, tall grass, a wooden fishing pier, the far bank glowing gold. A grandfather and his teenage granddaughter sit side by side on the pier, seen from behind: he gestures as he tells a story, she answers with her own gesture, clearly disagreeing and smiling at the same time. Between them lie a worn book with a plain cover and a thermos. Behind them on the hill stand an old wooden house and a newer one built beside it. Inheritance passed on with room for questions. Wide 16:9, soft cinematic digital painting, natural light, no text.
 
-**Alt (EN):** On a wooden pier at sunset a grandfather and his teenage granddaughter talk and gently argue, a book and a thermos between them, an old house and a new one on the hill behind.  
-**Alt (RU):** На деревянных мостках на закате дед и внучка-подросток разговаривают и мягко спорят, между ними книга и термос, а на холме позади — старый дом и рядом новый.
+**Alt (EN):** On a wooden pier at sunset a grandfather and his teenage granddaughter talk with lively gestures, the girl smiling, a book and a thermos between them, an old house and a new one on the hill behind.  
+**Alt (RU):** На деревянных мостках на закате дед и внучка-подросток оживлённо разговаривают, жестикулируя, девочка улыбается; между ними книга и термос, а на холме позади — старый дом и рядом новый.

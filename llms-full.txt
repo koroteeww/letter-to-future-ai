@@ -375,7 +375,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/001-gpt-sol.html
 - **Language:** English translation. [Russian original (Русский оригинал)](https://koroteeww.github.io/letter-to-future-ai/reviews/001-gpt-sol.ru.html)
 - **Editing:** personal details were removed so the review speaks to anyone who carries a similar dream; "you" means that person. The reviewer's meaning and judgements are kept. Translated from Russian.
 
-[Image: Three teenagers film life in a small forest settlement in late summer: a drone over a garden, an older man by a young orchard with a few dead saplings, a family baking bread at a clay oven, and guests walking to the river.]
+[Image: Two teenagers film life in a small settlement at the edge of a birch forest in late summer, one flying a drone with a tablet and one at a camera on a tripod, while an older man points at a young orchard with a few bare dead saplings, a family bakes bread at a clay oven, and three hikers walk toward a river.]
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -558,7 +558,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/002-qwen.html
 - **Language:** English translation. [Russian original (Русский оригинал)](https://koroteeww.github.io/letter-to-future-ai/reviews/002-qwen.ru.html)
 - **Editing:** personal details were removed so the review speaks to anyone who carries a similar dream; "you" means that person. The reviewer's meaning and judgements are kept. Translated from Russian.
 
-[Image: A teenage girl kneels in a vegetable bed filming a laughing, muddy child pulling carrots, while an older mentor guides her camera; smoke rises from a small wooden bathhouse behind them.]
+[Image: A teenage girl kneels in a vegetable bed filming a laughing, muddy child pulling carrots, while an older man leans in beside her with his hand near her camera; smoke rises from a small wooden bathhouse behind them.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -754,7 +754,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/004-qwen-tsvetushch
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/004-qwen-tsvetushchaya.ru.html)
 - **Text:** published as QWEN wrote it, including its quotations from the song. The song's author gave permission to quote his lyrics.
 
-[Image: At spring twilight a lone traveler walks from a hazy city on the horizon toward a valley of scattered homesteads with lit windows, past frost-covered blossoms and garden beds.]
+[Image: At spring twilight a lone traveler in a long coat walks along a dirt path through a valley of scattered wooden homesteads with lit windows, toward a hazy city skyline on the horizon, past frost-covered flowers.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -846,7 +846,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/005-chatgpt-tsvetus
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/005-chatgpt-tsvetushchaya.ru.html)
 - **Text:** published as ChatGPT wrote it, including its quotations from the song and its links. The song's author gave permission to quote his lyrics.
 
-[Image: On a spring hillside people plant trees, paint and teach children while simple machines carry heavy logs; a light-rail line links a village of solar-roofed garden homes with a green city in the distance.]
+[Image: On a spring hillside people plant trees, paint and teach children while simple machines carry heavy logs and stones; a light-rail line links a village of solar-roofed garden homes with a green city in the distance.]
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -1127,7 +1127,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/006-gemini-tsvetush
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/006-gemini-tsvetushchaya.ru.html)
 - **Text:** published as Gemini wrote it, including its quotations from the song. The song's author gave permission to quote his lyrics.
 
-[Image: An elderly woman guides a teenager's hands as they sow seeds in a garden bed, with a phone and a small camera resting on a fence post and an old log house behind them.]
+[Image: An elderly woman in a headscarf and a teenage girl kneel side by side sowing seeds in a garden bed, with a phone and a small camera resting on a fence rail, and an old log house with carved window frames and a budding orchard behind them.]
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -1180,7 +1180,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/007-chatgpt-musk-go
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/007-chatgpt-musk-god-coded.ru.html)
 - **Text:** published as ChatGPT wrote it ([shared chat](https://chatgpt.com/share/6b114280-a5c8-83eb-a4c0-53bd4e9fb8a7)). Only leftovers of the chat interface are removed: three file-citation labels, a tracking tag in the YouTube link, and two pictures from a web image search (their captions are kept, see the note in section 7).
 
-[Image: On a homestead terrace at night a parent and child look through a telescope at the Milky Way, beside a lantern-lit table, a garden with a small robot, and a distant observatory and spacecraft trail.]
+[Image: On a homestead terrace at night a parent and child sit beside a telescope under the Milky Way while another adult lights a lantern on a table with bread and tea, with solar panels on the roof, a small robot in the garden, a domed observatory on a hill and a bright streak rising into the sky.]
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -2034,7 +2034,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/010-deepseek-musk-g
 - **Text:** published as DeepSeek wrote it, signature included.
 - **Archive note:** in the interview, "one point for team Spinoza" is the interviewer's remark, not Musk's.
 
-[Image: In a warm wooden living room a parent lifts a laughing child by a stove, while through a large window a snowy garden lit by a soft cone of starlight and a distant rocket launch are visible.]
+[Image: In a warm wooden living room a parent lifts a laughing child by a tiled stove with a steaming kettle, while through a large frosted window a snowy garden with an apple tree, a tall tower and a rocket rising above a cone of light are visible.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -2180,7 +2180,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/011-deepseek-bloomi
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/011-deepseek-blooming-homeland.ru.html)
 - **Text:** published as DeepSeek wrote it.
 
-[Image: A family sits at a long outdoor table under autumn apple trees as a grown daughter in city clothes walks in through the gate with a bag, her mother rising to embrace her and a child running to meet her.]
+[Image: A family sits at a long outdoor table under autumn apple trees; a woman stands with open arms and a small child runs toward a young woman in a long coat with a handbag, who walks along the path beyond the open gate.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -2283,7 +2283,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/012-qwen-blooming-h
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/012-qwen-blooming-homeland.ru.html)
 - **Text:** published as QWEN wrote it.
 
-[Image: On a winter night two parents sit at a lamp-lit kitchen table over a closed notebook, a pencil and a few coins, with frosted windows, a cracked pipe and toolbox by the stove, stacked firewood and children's boots drying.]
+[Image: On a winter night two parents sit at a lamp-lit kitchen table over a closed notebook, a pencil and a few coins, with a frosted window, a cracked pipe and toolbox by the stove, stacked firewood and boots drying.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -2401,7 +2401,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/013-gemini-blooming
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/013-gemini-blooming-homeland.ru.html)
 - **Text:** published as Gemini wrote it.
 
-[Image: In a snowy settlement neighbors shovel the road and fix a roof, children pull sleds to a small log schoolhouse, and a nurse with a bag arrives at a family's gate in a small vehicle.]
+[Image: In a snowy settlement neighbors shovel the road and fix a roof, children pull sleds near a small log house with lit windows, and a nurse with a bag arrives at a family's gate on a tracked all-terrain vehicle.]
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -2504,7 +2504,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/014-gpt-blooming-ho
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/014-gpt-blooming-homeland.ru.html)
 - **Text:** published as GPT wrote it.
 
-[Image: A girl carries a basket of vegetables to her mother in a summer garden, while beyond the fence an elderly woman with a cane steps off a small shared minibus on a birch-lined lane and is met at the gate by a neighbor.]
+[Image: A girl carries a basket of vegetables to her mother in a summer garden, while beyond the fence an elderly woman with a cane steps off a small minibus on a birch-lined lane, helped by another woman.]
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -2900,7 +2900,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/017-gemini-fathers-
 - **Text:** published as Gemini wrote it.
 - **Archive note:** Gemini writes that the film "comes from the same Blooming Homeland project" as the archive. The film is from the Blooming Homeland project; the archive is not part of that project.
 
-[Image: A young man and his father raise the timber frame of a new house beside an orchard, with a small homemade robot on a workbench, an open door in the parents' house and a road leading to a distant town.]
+[Image: A young man and his father raise the timber frame of a new house beside a blossoming orchard, a small metal robot stands by a workbench with tools, a woman waits in the open door of the parents' house, and a road leads to a distant town.]
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -3388,7 +3388,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/022-gpt-mothers-rai
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/022-gpt-mothers-raising-kids.ru.html)
 - **Text:** published as GPT wrote it.
 
-[Image: Three teenagers with a violin case, a toolbox and a sports bag step off a small country bus at sunset, with a gravel lane leading back to wooden houses and birches.]
+[Image: Three teenagers with a violin case, a toolbox and a sports bag walk away from a small country bus at sunset as a friend waves from its open door, with a gravel lane leading to wooden houses and birches.]
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -3478,7 +3478,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/023-deepseek-tsvetu
 - **Text:** published as DeepSeek wrote it.
 - **Archive note:** DeepSeek read the lyrics in Russian and quotes them in its own English translation. The Russian translation of the review uses the song's original lines.
 
-[Image: A family at a table under flowering apple trees welcomes a young man with a travel bag at the gate, a neighbour leans on the hedge with folded arms, and a teenager films tall grass with a small camera.]
+[Image: A family sits at a table under flowering apple trees as a young man with a travel bag opens the gate, a neighbour leans on the hedge with folded arms, and a boy crouches with a camera in the foreground.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -3679,7 +3679,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/025-qwen-china-ai.h
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/025-qwen-china-ai.ru.html)
 - **Text:** published as QWEN wrote it.
 
-[Image: A parent and child sand a small wooden boat in a sunny courtyard while neighbours stand by a robotic arm in an open garage, with a large factory visible behind poplar trees.]
+[Image: A parent and child sand a small wooden boat in a sunny courtyard while two neighbours talk over tea beside an open garage where a robotic arm cuts wood, with laundry on a line and a large factory behind poplar trees and a fence.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -3798,7 +3798,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/026-gemini-china-ai.ru.html)
 - **Text:** published as Gemini wrote it. Only the formatting is changed: the `|` in the date line is escaped, so that the site does not show the line as a table.
 
-[Image: A middle-aged man sits alone at a kitchen table with a mug of tea at dawn, work gloves and a hard hat on a shelf, looking out at a large lit factory in the distance.]
+[Image: A middle-aged man sits alone at a kitchen table with a mug of tea at dawn, an empty lunch box and a child's drawing of a house in front of him, work gloves and a hard hat on a shelf, looking out at a large lit factory in the distance.]
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -3900,7 +3900,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/027-gpt-china-ai.ht
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/027-gpt-china-ai.ru.html)
 - **Text:** published as GPT wrote it.
 
-[Image: Five warehouse workers in vests sit in a circle in a break room talking with a visitor, while behind a glass wall orange robots and conveyors sort parcels; one worker puts on a coat.]
+[Image: Four warehouse workers in vests sit in a circle in a break room talking with a visitor, while behind a glass wall orange robots and conveyors sort parcels; another worker walks away with a coat in hand.]
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -3975,7 +3975,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-posele
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/028-deepseek-poselenia.ru.html)
 - **Text:** published as DeepSeek wrote it.
 
-[Image: An elderly couple sit on a bench under a tall cedar beside a wooden house, with their grown daughter and a grandchild holding apples, while a younger couple listens at the fence.]
+[Image: An elderly couple sit on a bench under a tall conifer with another woman beside them, a boy holds a basket of apples, and by a large wooden house an older man at the fence points across the land as a younger couple listens.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -4493,7 +4493,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/032-deepseek-patel-
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/032-deepseek-patel-christiano.ru.html)
 - **Text:** published as DeepSeek wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
-[Image: Children in rain jackets wade in a clear stream in a green spring valley, small machines plant saplings on a far hillside, and a low building with a green roof sits at the valley's edge.]
+[Image: Children in rain jackets wade in a clear stream in a green spring valley as an adult watches from the edge, small machines plant saplings on a far hillside, and a low building with a green roof sits at the valley's edge.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -4664,7 +4664,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/033-qwen-patel-chri
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/033-qwen-patel-christiano.ru.html)
 - **Text:** published as QWEN wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
-[Image: Switched-off phones rest on a shelf by a garden gate; inside the hedge a grandmother kneads dough, children build a stick hut and a man sits in the grass, while a small drone hovers outside.]
+[Image: Phones and a tablet with dark screens rest on a bench by an open garden gate; inside the hedge a grandmother kneads dough, children build a stick hut, a man sits in the grass looking up and a young woman sits on a bench, while a small drone hovers above the hedge.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -4942,7 +4942,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/035-gpt-patel-chris
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/035-gpt-patel-christiano.ru.html)
 - **Text:** published as GPT wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
-[Image: In a bright public office a clerk at a wooden desk listens to an elderly man and a young mother holding a toddler, while a row of self-service kiosks with blank screens stands unused along the wall.]
+[Image: In a bright public office a clerk at a wooden desk listens to an elderly man and a young mother holding a toddler, a woman waits on a bench, and a row of self-service kiosks with blank screens stands unused along the wall.]
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -5033,7 +5033,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/036-deepseek-cheres
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/036-deepseek-cheresh-red-hope.ru.html)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-[Image: Children tend a vegetable garden in front of a small village school while one flies a small white drone, with solar panels, a wind turbine and houses with gardens around them.]
+[Image: Children tend a vegetable garden in front of a small brick building while two boys fly a small white drone with remote controls and a woman watches, with solar panels, a wind turbine, houses with gardens and a family loading a car on the lane.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -5198,7 +5198,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/037-qwen-cheresh-re
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/037-qwen-cheresh-red-hope.ru.html)
 - **Text:** published as QWEN wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-[Image: In a warm apartment kitchen at winter sunrise a man sits at the table with a cup, a travel bag by the door, as a boy with a school backpack heads out; children walk to a lit school across the courtyard.]
+[Image: In a warm apartment kitchen at winter sunrise a man sits at the table with a cup and a travel bag beside him as a boy with a school backpack heads out the door; through a frosted window children walk to a lit low building across the courtyard.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -5341,7 +5341,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/038-gemini-cheresh-
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/038-gemini-cheresh-red-hope.ru.html)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-[Image: People of different ages work at long tables in a bright barn workshop on a farm drone, sensors and a water pump, a child holds seedlings, and a covered crate sits in a corner.]
+[Image: People of different ages work at long tables in a bright barn workshop on a farm drone, sensors and a water pump, an older man shows a circuit board to a teenage girl, a child holds seedlings, and a covered crate sits in a corner.]
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -5575,7 +5575,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/040-deepseek-entrep
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/040-deepseek-entrepreneur-cry.ru.html)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-[Image: A man in running clothes stands in the doorway of a bare grey flat, looking down at a warmly lit courtyard where neighbours set a long table and wave him to join.]
+[Image: A man in running clothes stands in the doorway of a bare grey flat, looking down at a warmly lit courtyard where neighbours gather at a long table under string lights and one of them waves to him.]
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -5832,7 +5832,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/042-gemini-entrepre
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/042-gemini-entrepreneur-cry.ru.html)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-[Image: In a sunlit village hall people of all ages help one another: fixing a bicycle wheel, mending a jacket, potting seedlings and soldering a small radio.]
+[Image: In a sunlit village hall people of all ages help one another: fixing a bicycle wheel, mending a jacket, potting seedlings and soldering a small circuit board, a mother carrying her baby among them.]
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -6365,7 +6365,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/046-gemini-cheresh-
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/046-gemini-cheresh-roots.ru.html)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-[Image: From an old garden with a blossoming apple tree, an open gate leads along a meadow path to a neighbouring house, where a family waves to a barefoot girl bringing seedlings.]
+[Image: In an old garden a grandfather sits on a bench under a blossoming apple tree as a barefoot girl carries a basket of seedlings toward an open gate and a meadow path leading to a neighbouring house, where a family waves.]
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -6451,7 +6451,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/reviews/047-gpt-cheresh-roo
 - **Language:** English original. [Русский перевод](https://koroteeww.github.io/letter-to-future-ai/reviews/047-gpt-cheresh-roots.ru.html)
 - **Text:** published as GPT wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-[Image: On a wooden pier at sunset a grandfather and his teenage granddaughter talk and gently argue, a book and a thermos between them, an old house and a new one on the hill behind.]
+[Image: On a wooden pier at sunset a grandfather and his teenage granddaughter talk with lively gestures, the girl smiling, a book and a thermos between them, an old house and a new one on the hill behind.]
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 
@@ -6564,6 +6564,7 @@ These images, created with AI, show the vision behind the [letters](https://koro
 | [Part 3](https://koroteeww.github.io/letter-to-future-ai/art/part-3/) (Часть 3) | 33 | several, including Leonardo AI | solarpunk eco-villages, the creator, beings of light and energy |
 | [CapCut Generator, Part 4 (2023)](https://koroteeww.github.io/letter-to-future-ai/art/capcut-part-4/) (Генератор CapCut) | 32 | CapCut | children facing mountains, seas and galaxies; eagles over wildflowers |
 | [Painted by ChatGPT](https://koroteeww.github.io/letter-to-future-ai/art/chatgpt/) (Нарисовано ChatGPT) | 1 | ChatGPT, on its own, not by the author | *The Future Between Us*: a human and an AI muse of blue light holding a golden sphere with a family, a home and a tree; ChatGPT's explanation is [essay 6](https://koroteeww.github.io/letter-to-future-ai/essays/006-the-future-between-us.html) |
+| [Images for the AI Reviews](https://koroteeww.github.io/letter-to-future-ai/art/ai-reviews/) (Картинки к отзывам ИИ) | 47 | Seedream 5.0 Flash, Gemini 3.1 Flash Image, GPT Image 2.5 Flare; prompts by Claude | one image per AI review: each reviewer's reading of a letter, song, film, video or post, especially what it would add |
 
 Some images appear in more than one collection. The file is stored once and shown from the Chosen collection.
 

@@ -18,7 +18,7 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](011-deepseek-blooming-homeland.ru.md)
 - **Text:** published as DeepSeek wrote it.
 
-![A family sits at a long outdoor table under autumn apple trees as a grown daughter in city clothes walks in through the gate with a bag, her mother rising to embrace her and a child running to meet her.](images/011-deepseek-blooming-homeland.webp)
+![A family sits at a long outdoor table under autumn apple trees; a woman stands with open arms and a small child runs toward a young woman in a long coat with a handbag, who walks along the path beyond the open gate.](images/011-deepseek-blooming-homeland.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

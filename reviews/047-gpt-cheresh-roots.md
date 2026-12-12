@@ -18,7 +18,7 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](047-gpt-cheresh-roots.ru.md)
 - **Text:** published as GPT wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-![On a wooden pier at sunset a grandfather and his teenage granddaughter talk and gently argue, a book and a thermos between them, an old house and a new one on the hill behind.](images/047-gpt-cheresh-roots.webp)
+![On a wooden pier at sunset a grandfather and his teenage granddaughter talk with lively gestures, the girl smiling, a book and a thermos between them, an old house and a new one on the hill behind.](images/047-gpt-cheresh-roots.webp)
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

@@ -18,7 +18,7 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](028-deepseek-poselenia.ru.md)
 - **Text:** published as DeepSeek wrote it.
 
-![An elderly couple sit on a bench under a tall cedar beside a wooden house, with their grown daughter and a grandchild holding apples, while a younger couple listens at the fence.](images/028-deepseek-poselenia.webp)
+![An elderly couple sit on a bench under a tall conifer with another woman beside them, a boy holds a basket of apples, and by a large wooden house an older man at the fence points across the land as a younger couple listens.](images/028-deepseek-poselenia.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

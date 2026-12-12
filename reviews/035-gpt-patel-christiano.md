@@ -18,7 +18,7 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](035-gpt-patel-christiano.ru.md)
 - **Text:** published as GPT wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
-![In a bright public office a clerk at a wooden desk listens to an elderly man and a young mother holding a toddler, while a row of self-service kiosks with blank screens stands unused along the wall.](images/035-gpt-patel-christiano.webp)
+![In a bright public office a clerk at a wooden desk listens to an elderly man and a young mother holding a toddler, a woman waits on a bench, and a row of self-service kiosks with blank screens stands unused along the wall.](images/035-gpt-patel-christiano.webp)
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

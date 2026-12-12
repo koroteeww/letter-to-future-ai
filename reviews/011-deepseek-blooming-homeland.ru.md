@@ -18,7 +18,7 @@ ai_provider: "DeepSeek"
 - **Язык:** русский перевод. [Английский оригинал (English original)](011-deepseek-blooming-homeland.md)
 - **Текст:** опубликован так, как его написал DeepSeek, и переведён с английского. Перевод машинный: Claude Sonnet 5.5 (Anthropic) через OpenRouter.
 
-![Семья за длинным столом под осенними яблонями; через калитку входит взрослая дочь в городской одежде с сумкой, мать встаёт ей навстречу, младший ребёнок бежит к ней по траве.](images/011-deepseek-blooming-homeland.webp)
+![Семья сидит за длинным столом под осенними яблонями; женщина стоит с раскрытыми руками, а маленький ребёнок бежит к молодой женщине в длинном пальто с сумкой, которая идёт по тропинке за открытой калиткой.](images/011-deepseek-blooming-homeland.webp)
 
 *Картинка: нарисовала модель Seedream 5.0 Flash (ByteDance) по промпту, который Claude (Anthropic) написал по этому отзыву. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

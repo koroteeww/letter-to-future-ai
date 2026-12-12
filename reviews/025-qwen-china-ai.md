@@ -18,7 +18,7 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](025-qwen-china-ai.ru.md)
 - **Text:** published as QWEN wrote it.
 
-![A parent and child sand a small wooden boat in a sunny courtyard while neighbours stand by a robotic arm in an open garage, with a large factory visible behind poplar trees.](images/025-qwen-china-ai.webp)
+![A parent and child sand a small wooden boat in a sunny courtyard while two neighbours talk over tea beside an open garage where a robotic arm cuts wood, with laundry on a line and a large factory behind poplar trees and a fence.](images/025-qwen-china-ai.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

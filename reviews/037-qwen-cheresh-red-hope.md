@@ -18,7 +18,7 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](037-qwen-cheresh-red-hope.ru.md)
 - **Text:** published as QWEN wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-![In a warm apartment kitchen at winter sunrise a man sits at the table with a cup, a travel bag by the door, as a boy with a school backpack heads out; children walk to a lit school across the courtyard.](images/037-qwen-cheresh-red-hope.webp)
+![In a warm apartment kitchen at winter sunrise a man sits at the table with a cup and a travel bag beside him as a boy with a school backpack heads out the door; through a frosted window children walk to a lit low building across the courtyard.](images/037-qwen-cheresh-red-hope.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

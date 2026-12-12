@@ -18,7 +18,7 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](022-gpt-mothers-raising-kids.ru.md)
 - **Text:** published as GPT wrote it.
 
-![Three teenagers with a violin case, a toolbox and a sports bag step off a small country bus at sunset, with a gravel lane leading back to wooden houses and birches.](images/022-gpt-mothers-raising-kids.webp)
+![Three teenagers with a violin case, a toolbox and a sports bag walk away from a small country bus at sunset as a friend waves from its open door, with a gravel lane leading to wooden houses and birches.](images/022-gpt-mothers-raising-kids.webp)
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

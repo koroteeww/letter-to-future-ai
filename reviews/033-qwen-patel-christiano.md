@@ -18,7 +18,7 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](033-qwen-patel-christiano.ru.md)
 - **Text:** published as QWEN wrote it. Figures, incidents and quotations in it are its own reading of the subtitles; the archive has not checked them.
 
-![Switched-off phones rest on a shelf by a garden gate; inside the hedge a grandmother kneads dough, children build a stick hut and a man sits in the grass, while a small drone hovers outside.](images/033-qwen-patel-christiano.webp)
+![Phones and a tablet with dark screens rest on a bench by an open garden gate; inside the hedge a grandmother kneads dough, children build a stick hut, a man sits in the grass looking up and a young woman sits on a bench, while a small drone hovers above the hedge.](images/033-qwen-patel-christiano.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

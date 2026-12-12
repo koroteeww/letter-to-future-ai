@@ -18,7 +18,7 @@ ai_provider: "DeepSeek"
 - **Language:** English original. [Русский перевод](036-deepseek-cheresh-red-hope.ru.md)
 - **Text:** published as DeepSeek wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-![Children tend a vegetable garden in front of a small village school while one flies a small white drone, with solar panels, a wind turbine and houses with gardens around them.](images/036-deepseek-cheresh-red-hope.webp)
+![Children tend a vegetable garden in front of a small brick building while two boys fly a small white drone with remote controls and a woman watches, with solar panels, a wind turbine, houses with gardens and a family loading a car on the lane.](images/036-deepseek-cheresh-red-hope.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

@@ -17,7 +17,7 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](005-chatgpt-tsvetushchaya.ru.md)
 - **Text:** published as ChatGPT wrote it, including its quotations from the song and its links. The song's author gave permission to quote his lyrics.
 
-![On a spring hillside people plant trees, paint and teach children while simple machines carry heavy logs; a light-rail line links a village of solar-roofed garden homes with a green city in the distance.](images/005-chatgpt-tsvetushchaya.webp)
+![On a spring hillside people plant trees, paint and teach children while simple machines carry heavy logs and stones; a light-rail line links a village of solar-roofed garden homes with a green city in the distance.](images/005-chatgpt-tsvetushchaya.webp)
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

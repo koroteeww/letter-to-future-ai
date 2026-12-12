@@ -18,7 +18,7 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](038-gemini-cheresh-red-hope.ru.md)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-![People of different ages work at long tables in a bright barn workshop on a farm drone, sensors and a water pump, a child holds seedlings, and a covered crate sits in a corner.](images/038-gemini-cheresh-red-hope.webp)
+![People of different ages work at long tables in a bright barn workshop on a farm drone, sensors and a water pump, an older man shows a circuit board to a teenage girl, a child holds seedlings, and a covered crate sits in a corner.](images/038-gemini-cheresh-red-hope.webp)
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

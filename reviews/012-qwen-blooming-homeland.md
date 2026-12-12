@@ -18,7 +18,7 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](012-qwen-blooming-homeland.ru.md)
 - **Text:** published as QWEN wrote it.
 
-![On a winter night two parents sit at a lamp-lit kitchen table over a closed notebook, a pencil and a few coins, with frosted windows, a cracked pipe and toolbox by the stove, stacked firewood and children's boots drying.](images/012-qwen-blooming-homeland.webp)
+![On a winter night two parents sit at a lamp-lit kitchen table over a closed notebook, a pencil and a few coins, with a frosted window, a cracked pipe and toolbox by the stove, stacked firewood and boots drying.](images/012-qwen-blooming-homeland.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

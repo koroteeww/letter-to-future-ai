@@ -18,7 +18,7 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](013-gemini-blooming-homeland.ru.md)
 - **Text:** published as Gemini wrote it.
 
-![In a snowy settlement neighbors shovel the road and fix a roof, children pull sleds to a small log schoolhouse, and a nurse with a bag arrives at a family's gate in a small vehicle.](images/013-gemini-blooming-homeland.webp)
+![In a snowy settlement neighbors shovel the road and fix a roof, children pull sleds near a small log house with lit windows, and a nurse with a bag arrives at a family's gate on a tracked all-terrain vehicle.](images/013-gemini-blooming-homeland.webp)
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

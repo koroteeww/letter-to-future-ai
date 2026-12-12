@@ -18,7 +18,7 @@ ai_provider: "OpenAI"
 - **Language:** English original. [Русский перевод](014-gpt-blooming-homeland.ru.md)
 - **Text:** published as GPT wrote it.
 
-![A girl carries a basket of vegetables to her mother in a summer garden, while beyond the fence an elderly woman with a cane steps off a small shared minibus on a birch-lined lane and is met at the gate by a neighbor.](images/014-gpt-blooming-homeland.webp)
+![A girl carries a basket of vegetables to her mother in a summer garden, while beyond the fence an elderly woman with a cane steps off a small minibus on a birch-lined lane, helped by another woman.](images/014-gpt-blooming-homeland.webp)
 
 *Image: drawn by GPT Image 2.5 Flare (OpenAI) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

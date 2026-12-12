@@ -33,7 +33,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | | |
 |---|---|
 | **Author** | Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker |
-| **Contents** | 2 letters · 47 AI reviews · about 150 AI images in 6 collections · 1 AI music video · 1 documentary and 5 translated interviews · 5 AI essays · 10 vision pages |
+| **Contents** | 2 letters · 47 AI reviews · about 200 AI images in 8 collections · 1 AI music video · 1 documentary and 5 translated interviews · 5 AI essays · 10 vision pages |
 | **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's first essay also in German, Hindi and Arabic; the China essay and its vision page also in Arabic, the language of the video |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> · WordPress edition: [lifewithmachines.com](https://lifewithmachines.com/) (*Life With Machines*) |
@@ -118,6 +118,7 @@ The archive is meant to be read in this order, from an imagined future to a real
 | [Part 3](art/part-3/README.md) | 33 | solarpunk eco-villages, the creator, beings of light and energy |
 | [CapCut Generator, Part 4 (2023)](art/capcut-part-4/README.md) | 32 | children facing mountains, seas and galaxies |
 | [Painted by ChatGPT](art/chatgpt/README.md) (Нарисовано ChatGPT) | 1 | made by ChatGPT itself, not the author: *The Future Between Us*, a human and an AI muse holding a family, a home and a tree; its own words are [essay 6](essays/006-the-future-between-us.md) |
+| [Images for the AI Reviews](art/ai-reviews/README.md) (Картинки к отзывам ИИ) | 47 | one image per AI review, drawn by a model of the reviewer's own family (Seedream, Gemini, GPT Image) from a prompt Claude wrote from that review |
 
 The [AI art index](art/README.md) also compares the same themes drawn in 2023 and in 2026.
 

@@ -18,7 +18,7 @@ ai_provider: "Google"
 - **Language:** English original. [Русский перевод](046-gemini-cheresh-roots.ru.md)
 - **Text:** published as Gemini wrote it. Figures, events and quotations in it are its own reading of the post; the archive has not checked them.
 
-![From an old garden with a blossoming apple tree, an open gate leads along a meadow path to a neighbouring house, where a family waves to a barefoot girl bringing seedlings.](images/046-gemini-cheresh-roots.webp)
+![In an old garden a grandfather sits on a bench under a blossoming apple tree as a barefoot girl carries a basket of seedlings toward an open gate and a meadow path leading to a neighbouring house, where a family waves.](images/046-gemini-cheresh-roots.webp)
 
 *Image: drawn by Gemini 3.1 Flash Image (Google) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

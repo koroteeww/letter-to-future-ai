@@ -17,7 +17,7 @@ ai_provider: "Alibaba Cloud"
 - **Language:** English original. [Русский перевод](004-qwen-tsvetushchaya.ru.md)
 - **Text:** published as QWEN wrote it, including its quotations from the song. The song's author gave permission to quote his lyrics.
 
-![At spring twilight a lone traveler walks from a hazy city on the horizon toward a valley of scattered homesteads with lit windows, past frost-covered blossoms and garden beds.](images/004-qwen-tsvetushchaya.webp)
+![At spring twilight a lone traveler in a long coat walks along a dirt path through a valley of scattered wooden homesteads with lit windows, toward a hazy city skyline on the horizon, past frost-covered flowers.](images/004-qwen-tsvetushchaya.webp)
 
 *Image: drawn by Seedream 5.0 Flash (ByteDance) from a prompt that Claude (Anthropic) wrote from this review. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/review-images/README.md)*
 

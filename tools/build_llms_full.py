@@ -81,6 +81,7 @@ ENGLISH = [
     "visions/005-joe-hattab-china-ai.md",
     "visions/006-poselenia-ru.md",
     "visions/007-public-before-successor.md",
+    "visions/008-entrepreneur-cry.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -142,6 +143,7 @@ RUSSIAN = [
     "visions/005-joe-hattab-china-ai.ru.md",
     "visions/006-poselenia-ru.ru.md",
     "visions/007-public-before-successor.ru.md",
+    "visions/008-entrepreneur-cry.ru.md",
 ]
 
 HEADERS = {

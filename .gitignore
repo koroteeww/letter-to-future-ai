@@ -6,3 +6,6 @@ interviews/
 # Full-resolution AI images (web copies go to reviews/images/ as WebP)
 review_images_full/
 letter_images_full/
+
+# Private working notes (outreach plans, contacts): never published
+private/

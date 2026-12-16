@@ -98,6 +98,8 @@ ENGLISH = [
     "visions/009-cheresh-roots.md",
     "visions/010-cheresh-red-hope.md",
     "visions/011-anthropic-rsi-pace.md",
+    "visions/012-anthropic-risk-updates.md",
+    "visions/013-ai-2027-checked.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -175,6 +177,8 @@ RUSSIAN = [
     "visions/009-cheresh-roots.ru.md",
     "visions/010-cheresh-red-hope.ru.md",
     "visions/011-anthropic-rsi-pace.ru.md",
+    "visions/012-anthropic-risk-updates.ru.md",
+    "visions/013-ai-2027-checked.ru.md",
 ]
 
 HEADERS = {

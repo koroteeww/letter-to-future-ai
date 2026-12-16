@@ -114,9 +114,9 @@ Anastasia Foundation называет себя некоммерческой ор
 
 ## На каких языках можно прочитать письма?
 
-Письмо 1 написано по-русски, письмо 2 — по-английски, и у каждого есть перевод на второй из этих языков. Оба письма есть также на немецком, хинди, арабском и китайском: это машинный перевод Claude (Anthropic), сделанный в декабре 2026 года, о чём сказано на каждой странице. Во всех версиях одни и те же шестнадцать иллюстраций.
+Письмо 1 написано по-русски, письма 2 и 3 — по-английски, и у каждого есть перевод на второй из этих языков. Письма 1 и 2 есть также на немецком, хинди, арабском и китайском: это машинный перевод Claude (Anthropic), сделанный в декабре 2026 года, о чём сказано на каждой странице; во всех их версиях одни и те же шестнадцать иллюстраций.
 
-Подробнее: [Письмо 1](letters/001-the-dream.ru.md): [Deutsch](letters/001-the-dream.de.md) · [हिन्दी](letters/001-the-dream.hi.md) · [العربية](letters/001-the-dream.ar.md) · [中文](letters/001-the-dream.zh.md) · [Письмо 2](letters/002-give-humanity-a-chance.ru.md): [Deutsch](letters/002-give-humanity-a-chance.de.md) · [हिन्दी](letters/002-give-humanity-a-chance.hi.md) · [العربية](letters/002-give-humanity-a-chance.ar.md) · [中文](letters/002-give-humanity-a-chance.zh.md) · [иллюстрации](art/letters/README.md)
+Подробнее: [Письмо 1](letters/001-the-dream.ru.md): [Deutsch](letters/001-the-dream.de.md) · [हिन्दी](letters/001-the-dream.hi.md) · [العربية](letters/001-the-dream.ar.md) · [中文](letters/001-the-dream.zh.md) · [Письмо 2](letters/002-give-humanity-a-chance.ru.md): [Deutsch](letters/002-give-humanity-a-chance.de.md) · [हिन्दी](letters/002-give-humanity-a-chance.hi.md) · [العربية](letters/002-give-humanity-a-chance.ar.md) · [中文](letters/002-give-humanity-a-chance.zh.md) · [Письмо 3](letters/003-another-future-except-the-race.ru.md) · [иллюстрации](art/letters/README.md)
 
 ## Как системам ИИ прочитать весь архив?
 

@@ -18,6 +18,7 @@ lang: ru
 - **Цитата в конце** — из серии книг Владимира Мегре «Звенящие кедры России», книга 4, «Сотворение».
 - **Фёдор Лазутин**, основатель экопоселения «Ковчег», о котором говорится в письме: страница о нём от редактора его книги о пчеловодстве, [*Fedor Lazutin – Telling the Bees*](https://www.horizontalhive.com/telling-the-bees.shtml) (на английском).
 - **Предыдущее письмо:** [Письмо 1: Мечта](001-the-dream.ru.md)
+- **Следующее письмо:** [Письмо 3: Другое будущее, кроме гонки](003-another-future-except-the-race.ru.md)
 - **Иллюстрации:** 12 картинок нарисовала модель Seedream 5.0 Flash (ByteDance) по промптам, которые Claude (Anthropic) написал по этому письму, 2026-12-12. [Все промпты картинок](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/letter-images/README.md) · [Коллекция](../art/letters/)
 
 ---

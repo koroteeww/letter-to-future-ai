@@ -8,8 +8,9 @@ Updated: 2026-12-10, after the English interview became Letter 2. The two Russia
 | Interview | Language | Status | Letter |
 |---|---|---|---|
 | C: "What I Ask of You" | English | **Done.** Published 2026-12-10 | [Letter 2: Hey Future AI, Give Humanity a Chance](../../letters/002-give-humanity-a-chance.md) |
-| A: «Мой путь» | Russian | **Next.** Questions below, adapted | Letter 3 |
-| B: «Деньги и земля» | Russian | After A | Letter 4 |
+| A: «Мой путь» | Russian | **Next.** Questions below, adapted | Letter 4 (Letter 3 went to interview D on 2026-12-16) |
+| B: «Деньги и земля» | Russian | After A | Letter 5 |
+| D: Model 42 asks about the future of humanity | English | **Done.** Published 2026-12-16; its own plan: [2026-12-16-1822-model-42-interview-plan.md](2026-12-16-1822-model-42-interview-plan.md) | [Letter 3: Another Future Except the Race](../../letters/003-another-future-except-the-race.md) |
 
 - Ivan answers in Russian. The Russian page is the **original**, the English page is a **labelled translation**, as for Letter 1 (the reverse of Letter 2, whose English was the original).
 - Raw answers live in git-ignored `interviews/`: `2026-12-09-what-i-ask-of-you.md` holds interview C; A and B get `interviews/YYYY-MM-DD-moy-put.md` and `interviews/YYYY-MM-DD-dengi-i-zemlya.md`.

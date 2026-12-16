@@ -18,6 +18,7 @@ lang: en
 - **The closing quotation** is from Vladimir Megre's book series *The Ringing Cedars of Russia*, Book 4, «Сотворение» (*Co-Creation*). In English, roughly: "My son, you are infinite, you are eternal. Your creating dreams are within you. Whatever you feel yourself to be, that is what will be born from you."
 - **Fedor Lazutin**, the founder of the eco-village Kovcheg whom the letter mentions: a page about him by the editor of his beekeeping book, [*Fedor Lazutin – Telling the Bees*](https://www.horizontalhive.com/telling-the-bees.shtml).
 - **Earlier letter:** [Letter 1: The Dream](001-the-dream.md)
+- **Next letter:** [Letter 3: Another Future Except the Race](003-another-future-except-the-race.md)
 - **Illustrations:** 12 images drawn by Seedream 5.0 Flash (ByteDance) from prompts that Claude (Anthropic) wrote from this letter, 2026-12-12. [All image prompts](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/letter-images/README.md) · [The collection](../art/letters/)
 
 ---

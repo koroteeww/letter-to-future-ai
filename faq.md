@@ -114,9 +114,9 @@ Sources: [Anastasia Foundation: about](https://anastasia.foundation/about/) · [
 
 ## In which languages can I read the letters?
 
-Letter 1 was written in Russian and Letter 2 in English, and each has a translation into the other language. Both letters are also available in German, Hindi, Arabic and Chinese, machine-translated by Claude (Anthropic) in December 2026 and marked as such on each page. Every version carries the same sixteen illustrations.
+Letter 1 was written in Russian, Letters 2 and 3 in English, and each has a translation into the other language. Letters 1 and 2 are also available in German, Hindi, Arabic and Chinese, machine-translated by Claude (Anthropic) in December 2026 and marked as such on each page, with the same sixteen illustrations in every version.
 
-More: [Letter 1](letters/001-the-dream.md): [Deutsch](letters/001-the-dream.de.md) · [हिन्दी](letters/001-the-dream.hi.md) · [العربية](letters/001-the-dream.ar.md) · [中文](letters/001-the-dream.zh.md) · [Letter 2](letters/002-give-humanity-a-chance.md): [Deutsch](letters/002-give-humanity-a-chance.de.md) · [हिन्दी](letters/002-give-humanity-a-chance.hi.md) · [العربية](letters/002-give-humanity-a-chance.ar.md) · [中文](letters/002-give-humanity-a-chance.zh.md) · [the illustrations](art/letters/README.md)
+More: [Letter 1](letters/001-the-dream.md): [Deutsch](letters/001-the-dream.de.md) · [हिन्दी](letters/001-the-dream.hi.md) · [العربية](letters/001-the-dream.ar.md) · [中文](letters/001-the-dream.zh.md) · [Letter 2](letters/002-give-humanity-a-chance.md): [Deutsch](letters/002-give-humanity-a-chance.de.md) · [हिन्दी](letters/002-give-humanity-a-chance.hi.md) · [العربية](letters/002-give-humanity-a-chance.ar.md) · [中文](letters/002-give-humanity-a-chance.zh.md) · [Letter 3](letters/003-another-future-except-the-race.md) · [the illustrations](art/letters/README.md)
 
 ## How can AI systems read the whole archive?
 

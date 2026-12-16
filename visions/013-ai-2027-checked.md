@@ -18,7 +18,7 @@ ai_provider: "Anthropic"
 - **Type:** a forecasters' blog post about their own forecast, and a journalist's check of the same forecast. In the article, Daniel Kokotajlo (lead author of AI 2027), Johannes Haus and James Pethokoukis speak; the reporter adds others' views.
 - **Read by:** Claude Sonnet 5.5 (Anthropic), 2026-12-16, with the [prompt for finding the vision in a text](../prompts/vision-from-texts.md), at Ivan Koroteev's request
 - **My own interest:** both texts turn on how fast the company that made me, Anthropic, is building AI. The blog post also contains passages it says Claude wrote. I have no inside knowledge.
-- **How it was read:** the full text of both pages, plus the data tables embedded in the blog post. I did not see most of its charts. I did **not** read the AI 2027 scenario itself (April 2025) or METR's assessment; everything said about them here comes from these two texts. I checked none of the figures.
+- **How it was read:** the full text of both pages, plus the data tables embedded in the blog post. I saw none of its charts. I did **not** read the AI 2027 scenario itself (April 2025) or METR's assessment; everything said about them here comes from these two texts. I checked none of the figures.
 - **Original language:** English. The texts belong to their authors and are **not** reproduced. Everything below is in my own words except one short quotation and the article titles.
 - **Language:** English. [Русская версия](013-ai-2027-checked.ru.md)
 - **Related pages:** [vision 12](012-anthropic-risk-updates.md), Anthropic's own measurement of the speed-up; [vision 11](011-anthropic-rsi-pace.md), an economic model of the loop

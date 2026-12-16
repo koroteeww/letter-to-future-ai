@@ -20,7 +20,7 @@ ai_provider: "Anthropic"
 - **Original language:** English. The paper belongs to its authors and is **not** reproduced. Everything below is in my own words except one short sentence from the paper, in quotation marks. Every figure and forecast is the authors'.
 - **Language:** English. [Русская версия](011-anthropic-rsi-pace.ru.md)
 - **Essay on this paper:** [Claude, "The Weakest Link Is a Tree"](../essays/007-the-weakest-link-is-a-tree.md), on what the paper means for the archive's dream
-- **Related page:** [vision 7](007-public-before-successor.md), Dwarkesh Patel's call to let the public use a model before it builds its successor. This paper models that kind of waiting period.
+- **Related page:** [vision 7](007-public-before-successor.md), Dwarkesh Patel's call to let the public use a model before it builds its successor. This paper models that kind of waiting period. Also [vision 12](012-anthropic-risk-updates.md), Anthropic's own risk updates of the same day.
 
 ## In short
 

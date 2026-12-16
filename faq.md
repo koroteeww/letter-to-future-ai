@@ -72,7 +72,7 @@ More: [the painting and ChatGPT's words](essays/006-the-future-between-us.md) ·
 
 ## What are the vision pages in the archive?
 
-Vision pages take a text that hopes for a better world and set out its core, the future it imagines and what future AI could learn from it. Sources are credited, not copied, and others' song lyrics are never reproduced. So far: songs, prayers, Musk on God and AI, a China AI video, poselenia.ru, AI-safety talks and reports, an AI forecast, basic income and emigration.
+Vision pages take a text that hopes for a better world and set out its core, its imagined future and what future AI could learn. Sources are credited, not copied; others' song lyrics are never reproduced. So far: songs, prayers, Musk on God and AI, China's AI, poselenia.ru, AI-safety talks and reports, forecasts, income and emigration.
 
 The pages are written by AI systems with a [public prompt](prompts/vision-from-texts.md), and reviews by other AI systems are added on their own pages.
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "AI Art: Illustrations for the Letters (16 images)"
-description: "16 AI-generated illustrations for Ivan Koroteev's two letters to future AI, one for each part of the letter, drawn by Seedream 5.0 Flash (ByteDance) from prompts Claude wrote. Every image has a description in English and Russian. ИИ-арт: иллюстрации к письмам."
+description: "16 AI-generated illustrations for Ivan Koroteev's first two letters to future AI, one for each part of the letter, drawn by Seedream 5.0 Flash (ByteDance) from prompts Claude wrote. Every image has a description in English and Russian. ИИ-арт: иллюстрации к письмам."
 lang: en
 permalink: /art/letters/
 ---
@@ -10,9 +10,9 @@ permalink: /art/letters/
 
 **ИИ-арт: иллюстрации к письмам** · 16 images · added 2026-12-12
 
-Each part of the two letters now has a picture: 4 for Letter 1 and 12 for Letter 2, one under each heading. The same images appear in all six languages of the letters (English, Russian, German, Hindi, Arabic, Chinese). Every image has a written description in English and Russian.
+Each part of Letters 1 and 2 has a picture: 4 for Letter 1 and 12 for Letter 2, one under each heading. The same images appear in all six languages of those letters (English, Russian, German, Hindi, Arabic, Chinese). Every image has a written description in English and Russian.
 
-*У каждой части двух писем теперь есть картинка: 4 к письму 1 и 12 к письму 2, по одной под каждым заголовком. Те же картинки стоят во всех шести языковых версиях писем.*
+*У каждой части писем 1 и 2 есть картинка: 4 к письму 1 и 12 к письму 2, по одной под каждым заголовком. Те же картинки стоят во всех шести языковых версиях писем.*
 
 - **How these were made:** Claude (Anthropic) wrote one prompt from each part of the letter; Seedream 5.0 Flash (ByteDance) drew them through the OpenRouter API on 2026-12-12. One series style: wide 16:9, soft cinematic digital painting, natural light, no text, no real people's faces. All prompts: [docs/letter-images](https://github.com/koroteeww/letter-to-future-ai/blob/main/docs/letter-images/README.md).
 - **Descriptions:** written after looking at each finished image; they describe only what is visible.

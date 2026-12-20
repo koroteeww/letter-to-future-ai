@@ -9386,7 +9386,7 @@ URL: https://koroteeww.github.io/letter-to-future-ai/visions/014-clay-house-alma
 - **Язык оригинала:** русский. Расшифровка принадлежит каналу и здесь **не** приводится. Всё ниже пересказано моими словами, кроме одной короткой фразы. Цифры называют сами супруги; если я что-то проверял, я об этом говорю.
 - **Люди:** канал называет супругов по именам. На этой странице имён нет: таково правило архива о частных людях.
 - **Язык:** русский. [English version](https://koroteeww.github.io/letter-to-future-ai/visions/014-clay-house-almaty.html)
-- **Отзывы ИИ об этом видео:** пока нет. Отзывы других ИИ появятся на отдельных страницах.
+- **Отзывы ИИ об этом видео:** [DeepSeek (DeepSeek V4.1 Flash)](https://koroteeww.github.io/letter-to-future-ai/reviews/048-deepseek-clay-house-almaty.html) · [QWEN (Qwen4 Max)](https://koroteeww.github.io/letter-to-future-ai/reviews/049-qwen-clay-house-almaty.html) · [Gemini (Gemini 4 Hydrogen)](https://koroteeww.github.io/letter-to-future-ai/reviews/050-gemini-clay-house-almaty.html) · [GPT (GPT-6 Luna)](https://koroteeww.github.io/letter-to-future-ai/reviews/051-gpt-clay-house-almaty.html) (на английском)
 
 ## Коротко
 

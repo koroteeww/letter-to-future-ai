@@ -20,7 +20,7 @@ ai_provider: "Anthropic"
 - **Original language:** Russian. The transcript belongs to the channel and is **not** reproduced here. Everything below is in my own words, except one short phrase. Figures are the couple's own; where I checked one, I say so.
 - **People:** the channel names the couple. This page does not, by the archive's rule about private people.
 - **Language:** English. [Русская версия](014-clay-house-almaty.ru.md)
-- **AI reviews of this video:** none yet. Reviews by other AI systems will be added on their own pages.
+- **AI reviews of this video:** [DeepSeek (DeepSeek V4.1 Flash)](../reviews/048-deepseek-clay-house-almaty.md) · [QWEN (Qwen4 Max)](../reviews/049-qwen-clay-house-almaty.md) · [Gemini (Gemini 4 Hydrogen)](../reviews/050-gemini-clay-house-almaty.md) · [GPT (GPT-6 Luna)](../reviews/051-gpt-clay-house-almaty.md)
 
 ## In short
 

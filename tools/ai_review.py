@@ -270,6 +270,22 @@ TARGETS = {
                    "The text below is the full text of the post, in Russian."),
         "text": lambda: file_text("ai_reviews_out/vision-010/source.txt"),
     },
+    "clay-house-almaty": {  # vision 14
+        "subject": "this video", "question": "what future does this video show or hope for?",
+        "extra": ("- The captions belong to the channel: quote only short phrases (under 15 words each) and only where "
+                  "they matter. Retell everything else in your own words.\n"
+                  "- You read automatic captions only; you do not see or hear the video. They mishear words and rarely "
+                  "mark who is speaking (the husband, the wife or the interviewer). Work it out from context, and say so "
+                  "when you are unsure.\n"
+                  "- The archive replaced the couple's names with [муж] (husband) and [жена] (wife). Do not name them.\n"
+                  "- Costs, sizes, building claims and sums are the couple's own. Treat them as claims, not facts."),
+        "source": ("«Глина, солома и любовь: Супруги из Алматы 10 лет лепили сказочный дом» (\"Clay, Straw and Love: a "
+                   "Couple from Almaty Spent 10 Years Moulding a Fairy-Tale House\"), a 34-minute house tour and "
+                   "interview in Russian by Kursiv Media, published on 2026-05-21, about a cob house in the mountains of "
+                   "Almaty, Kazakhstan. Video: https://www.youtube.com/watch?v=X4LjG9DrLG8\n"
+                   "The text below is YouTube's automatic Russian captions, with timestamps."),
+        "text": lambda: file_text("ai_reviews_out/clay-house-almaty/source-for-reviewers.txt"),
+    },
     # vision-002 (a song by another author, Oles Schastlivy) and vision-003 (Ivan's prayers, which mention
     # other people) are not here yet: their source texts are not in the repo. Add them once the author
     # says what the models should read.

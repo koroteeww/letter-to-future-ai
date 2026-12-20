@@ -114,7 +114,7 @@ The archive has two letters in Ivan's own words: Letter 1, "The Dream", and Lett
 ## Standing rules learned in interview C
 
 - **Soft wording on politics.** About Russia he wants only "internet restrictions". Lines on other countries' politics are kept, softened in his own words, or dropped: his call at assembly.
-- **Names check.** Voice typing mangles names ("Sonnet" for Suno, "Toymart", "Higgsfiled", "Hugging Space"). At assembly list every proper name and ask once whether to fix the spelling. In Letter 2 he said yes, and the header says the spelling of some names was corrected.
+- **Names check.** Voice typing mangles names ("Sonnet" for Suno, "Higgsfiled", "Hugging Space"). At assembly list every proper name and ask once whether to fix the spelling. In Letter 2 he said yes, and the header says the spelling of some names was corrected.
 - **Swearing and intimate lines**: keep or drop, his call, asked once at assembly.
 - **People who appear in answers** (Lazutin and others): add nothing to what he said, keep his hedges ("I think"), check the spelling of names with him, and add a source link in the header when one exists.
 - **Quotations** (Megre): credit author and book in the header; at most one short quote by a living author.

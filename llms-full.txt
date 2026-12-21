@@ -7449,6 +7449,8 @@ Video files are not stored here. Each film has a page with the video embedded, a
 
 Ivan Koroteev translates settlement interviews into other languages with AI and publishes them on his YouTube channel, *Aivan Kor | Ai, People, Culture, Creativity*. This is the plan from [Letter 1](https://koroteeww.github.io/letter-to-future-ai/letters/001-the-dream.html) in practice: life on the land, told to the world in its own languages.
 
+The English versions in this table carry the mark "Dubbed with ElevenLabs" (2025). Since then Ivan has built an open-source tool for the same job, [Freedom Clips AI](https://github.com/koroteeww/freedom-clips-ai) (MIT licence). It dubs a whole film into another language with a separate AI voice for each speaker, removes the original voices and keeps the music, and it stops for a human check after each stage. A 90-minute film (89:44) was dubbed into English for $1.92 in API calls. It also cuts long videos into vertical clips for Shorts, Reels and TikTok.
+
 | Language | Title on YouTube | Watch |
 |----------|------------------|-------|
 | English | Raising Happy, Independent Kids in the Countryside: A Mom's Honest Journey ([film page](https://koroteeww.github.io/letter-to-future-ai/films/003-mothers-raising-kids.html)) | [YouTube](https://www.youtube.com/watch?v=pCAaVuV52O4) |
@@ -7458,6 +7460,8 @@ Ivan Koroteev translates settlement interviews into other languages with AI and 
 | Deutsch (German) | Kinder im Grünen erziehen: Freiheit, Natur & Selbstständigkeit | [YouTube](https://www.youtube.com/watch?v=L7tVKdEy8tA) |
 
 *Интервью из поселений, переведённые автором с помощью ИИ на английский, хинди, арабский и немецкий.*
+
+*Английские версии в таблице помечены «Dubbed with ElevenLabs» (2025). С тех пор автор сделал для той же задачи открытый инструмент [Freedom Clips AI](https://github.com/koroteeww/freedom-clips-ai) (лицензия MIT): он озвучивает целый фильм на другом языке, у каждого спикера свой ИИ-голос, исходные голоса убираются, а музыка остаётся. 90-минутный фильм (89:44) озвучен на английский за $1.92 на запросах к API.*
 
 [← All letters](https://koroteeww.github.io/letter-to-future-ai/)
 

@@ -16,7 +16,6 @@ Every image has a written description in English and Russian, so that people usi
 
 *Новые ИИ-изображения автора, 2026 год. Они рассказывают историю сценами: сотворение мужчины и женщины, путь от разрушенных городов к цветущей земле, люди с сияющими сердцами вокруг Земли. На некоторых есть русские стихотворные строки. Сравните с [первыми опытами 2023 года](../2023-first-experiments/README.md).*
 
-- **How these were made:** tools and prompts will be added here.
 - **License:** [CC BY 4.0](../../LICENSE), credit Ivan Koroteev.
 
 ---

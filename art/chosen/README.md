@@ -16,7 +16,6 @@ Every image has a written description in English and Russian, so that people usi
 
 *Двадцать пять изображений, отобранных автором из его ИИ-арта. Каждое сопровождается описанием на английском и русском, чтобы его «увидели» и люди с экранными чтецами, и поисковики, и ИИ, читающие только текст.*
 
-- **How these were made:** tools and prompts will be added here.
 - **License:** [CC BY 4.0](../../LICENSE), credit Ivan Koroteev.
 
 ## Contents

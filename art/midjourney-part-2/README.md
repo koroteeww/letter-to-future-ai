@@ -16,7 +16,6 @@ Every image has a written description in English and Russian, so that people usi
 
 *Изображения, созданные автором в Midjourney (его ник там — MUSTANG): сотворение, человек перед космосом, родители и дети под звёздами, матери и дети, держащие Землю.*
 
-- **How these were made:** tools and prompts will be added here.
 - **License:** [CC BY 4.0](../../LICENSE), credit Ivan Koroteev.
 - **Also in [Chosen](../chosen/README.md):** 8 of these images were also picked for the Chosen collection; they are shown here from there.
 

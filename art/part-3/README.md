@@ -16,7 +16,6 @@ Every image has a written description in English and Russian, so that people usi
 
 *Ещё ИИ-изображения автора: солнечные экопоселения, Творец и сотворение, человек из света и энергии, Земля в золотом свете. В названиях нескольких исходных файлов указаны модели Leonardo AI (Phoenix, Absolute Reality).*
 
-- **How these were made:** tools and prompts will be added here.
 - **License:** [CC BY 4.0](../../LICENSE), credit Ivan Koroteev.
 - **Also in [Chosen](../chosen/README.md):** 6 of these images were also picked for the Chosen collection; they are shown here from there.
 

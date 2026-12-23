@@ -16,7 +16,6 @@ Every image has a written description in English and Russian, so that people usi
 
 *Изображения, созданные автором в ИИ-генераторе CapCut; в названиях исходных файлов — отметки времени от 20 декабря 2023 года. Часто это ребёнок перед горами, морем или галактикой, а также Земля в свете и орлы над полевыми цветами.*
 
-- **How these were made:** tools and prompts will be added here.
 - **License:** [CC BY 4.0](../../LICENSE), credit Ivan Koroteev.
 
 ---

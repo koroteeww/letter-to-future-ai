@@ -16,7 +16,6 @@ Every image has a written description in English and Russian, so that people usi
 
 *Первые опыты автора с ИИ-артом на тему мечты, 2023 год, по воспоминанию автора — в Midjourney. Сравните с [новыми изображениями 2026 года](../2026-new-images/README.md).*
 
-- **How these were made:** tools and prompts will be added here.
 - **License:** [CC BY 4.0](../../LICENSE), credit Ivan Koroteev.
 - **Also in [Chosen](../chosen/README.md):** 8 of these images were also picked for the Chosen collection; they are shown here from there.
 

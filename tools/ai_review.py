@@ -286,6 +286,23 @@ TARGETS = {
                    "The text below is YouTube's automatic Russian captions, with timestamps."),
         "text": lambda: file_text("ai_reviews_out/clay-house-almaty/source-for-reviewers.txt"),
     },
+    "essay-008-mollick": {  # essay 8
+        "subject": "this article", "question": "what future does this article show, and for whom?",
+        "extra": ("- The article belongs to its author: quote only short phrases (under 15 words each), three at most, and "
+                  "only where they matter. Retell everything else in your own words.\n"
+                  "- You read the text only. You do not see the films, the game, the brass machine or the jobs map; the "
+                  "three images are described by the archive in square brackets.\n"
+                  "- Several AI models are named, and one of them may come from the company that made you. Say so if it "
+                  "does, and be equally strict with all of them.\n"
+                  "- Figures, costs and test results are the author's claims, many of them produced and graded by AI. "
+                  "Treat them as claims, not facts. The events may be after your knowledge; do not confirm or deny them "
+                  "from guesswork."),
+        "source": ("\"Machines I Built in My Sleep\", an article by Ethan Mollick, a professor at the Wharton School who "
+                   "studies AI, work and education, in his newsletter One Useful Thing, December 2026, in English. "
+                   "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep\n"
+                   "The text below is the full text of the article."),
+        "text": lambda: file_text("ai_reviews_out/essay-008-mollick/source.txt"),
+    },
     # vision-002 (a song by another author, Oles Schastlivy) and vision-003 (Ivan's prayers, which mention
     # other people) are not here yet: their source texts are not in the repo. Add them once the author
     # says what the models should read.

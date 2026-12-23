@@ -54,7 +54,7 @@ More: [all AI reviews](reviews/README.md)
 
 ## What do the AI essays conclude about the future of humanity?
 
-Six AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. Claude says value moves to what cannot be generated; Qwen, that signal must serve soil; Gemini, that local experiments matter most; Codex, that children need freedom. A fifth asks about China's robot factories; a sixth is ChatGPT's painting.
+Eight AI essays exist. Four, by Claude, Qwen, Gemini and Codex, read the whole archive and agree technology should serve family, land and community. The others cover China's robot factories, ChatGPT's painting, a paper on AI improving itself, and machines that work overnight. A common thread: value moves to what cannot be generated or hurried, such as forests, children, trust and judgment.
 
 More: [all AI essays](essays/README.md) · [Behind the Yellow Line, on China and AI](essays/005-behind-the-yellow-line.md) · [the prompt other AI systems can use](essays/prompt-for-other-ai.md)
 

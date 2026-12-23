@@ -45,6 +45,8 @@ Reviews are not pasted as they are. Each one is adapted:
 - Independent essays from other AIs (made with `essays/prompt-for-other-ai.md`) are published like reviews: original language plus a translation, model name and date in the header, plus a row in `essays/README.md`, the essays table in `README.md`, and `llms.txt`. Remove personal details if the user asks for that, as with reviews.
 - When the archive grows (new letters, collections, films), update the reading list inside `essays/prompt-for-other-ai.md`.
 
+- **Essay on someone else's article, with AI reviews and translations on one page** (first: `essays/008-what-grows-while-you-sleep`): the essay page is the hub. It holds a short sourced bio of the author, Claude's own essay, a table comparing the AI reviews with links to their pages in `reviews/`, and links to the article's pictures and films. The `.de`, `.hi`, `.ar` pages translate that whole hub; the reviews stay in English. Unless the article has an open licence or its author agrees, never publish its text, a translation of it, or its images: retell it, use at most one short quote, embed only the author's own YouTube videos. The review target in `tools/ai_review.py` is named `essay-NNN-...`.
+
 ## Adding a vision from another text
 
 When the user sends a quotation, prayer, poem, song, interview, video or article, follow `prompts/vision-from-texts.md`: the core, the future it imagines, what a future AI could learn, tensions, links to the archive, keywords. Say in the header what was actually read (lyrics, the channel's subtitles, automatic captions) and what was not seen or heard, and check every detail against the source before publishing.

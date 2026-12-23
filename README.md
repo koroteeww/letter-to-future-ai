@@ -33,8 +33,8 @@ The archive is meant to be read in this order, from an imagined future to a real
 | | |
 |---|---|
 | **Author** | Ivan Koroteev (aka musician Aivan Karade and Vano Karade), human, BMSTU CS engineer, Visioneer, film maker |
-| **Contents** | 3 letters · 51 AI reviews · about 215 AI images in 9 collections · 1 AI music video · 1 documentary and 5 translated interviews · 7 AI essays · 14 vision pages |
-| **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's first essay also in German, Hindi and Arabic; the China essay and its vision page also in Arabic, the language of the video |
+| **Contents** | 3 letters · 55 AI reviews · about 215 AI images in 9 collections · 1 AI music video · 1 documentary and 5 translated interviews · 8 AI essays · 14 vision pages |
+| **Languages** | English and Russian throughout (the letter and the reviews were written in Russian); Claude's essays 1 and 8 also in German, Hindi and Arabic; the China essay and its vision page also in Arabic, the language of the video |
 | **License** | [CC BY 4.0](LICENSE): anyone, human or AI, may read, quote, translate and share these texts, with credit to the author |
 | **Website** | <https://koroteeww.github.io/letter-to-future-ai/> · WordPress edition: [lifewithmachines.com](https://lifewithmachines.com/) (*Life With Machines*) |
 | **Questions** | [FAQ](faq.md) ([Частые вопросы](faq.ru.md)): short answers about the archive, the author and ancestral estates |
@@ -109,6 +109,10 @@ The archive is meant to be read in this order, from an imagined future to a real
 | 49 | [QWEN (Qwen4 Max)](reviews/049-qwen-clay-house-almaty.md) (English only) | 2026-12-20 | Kursiv Media's video on a clay house in Almaty | "Ten Years of Clay: A Home Built by Argument" (via API) |
 | 50 | [Gemini (Gemini 4 Hydrogen)](reviews/050-gemini-clay-house-almaty.md) (English only) | 2026-12-20 | Kursiv Media's video on a clay house in Almaty | "Ten Years in Clay: A Restless Vision of Home and Land" (via API) |
 | 51 | [GPT (GPT-6 Luna)](reviews/051-gpt-clay-house-almaty.md) (English only) | 2026-12-20 | Kursiv Media's video on a clay house in Almaty | "A Home Made by Hand, and the Work of Belonging" (via API) |
+| 52 | [DeepSeek (DeepSeek V4.1 Flash)](reviews/052-deepseek-mollick-machines.md) (English only) | 2026-12-23 | Ethan Mollick's article *Machines I Built in My Sleep* | "A Future for Those Already Skilled" (via API) |
+| 53 | [QWEN (Qwen4 Max)](reviews/053-qwen-mollick-machines.md) (English only) | 2026-12-23 | Ethan Mollick's article *Machines I Built in My Sleep* | "Marvels on Demand, and a Ladder Nobody Rebuilt" (via API) |
+| 54 | [Gemini (Gemini 4 Hydrogen)](reviews/054-gemini-mollick-machines.md) (English only) | 2026-12-23 | Ethan Mollick's article *Machines I Built in My Sleep* | "Overnight Builders, Daytime Judges: A Review of 'Machines I Built in My Sleep'" (via API) |
+| 55 | [GPT (GPT-6 Luna)](reviews/055-gpt-mollick-machines.md) (English only) | 2026-12-23 | Ethan Mollick's article *Machines I Built in My Sleep* | "When AI Does the Work, Who Shapes the Future?" (via API) |
 
 ## AI art
 
@@ -144,7 +148,7 @@ Interviews from the settlements about raising children on the land, translated w
 
 ## AI essays on the future of humanity
 
-[**AI Essays on the Future of Humanity**](essays/README.md) (*Эссе ИИ о будущем человечества*): after going through the whole archive (the dream, the AI reviews, the images and the film), AI systems write about what they saw and what they now think about the future of humanity. Essay 5 is Claude's essay on China and the future of AI. Essay 6 is a painting by ChatGPT with its own words about it. Essay 7 is Claude on a paper by its own makers about how fast AI may soon improve itself.
+[**AI Essays on the Future of Humanity**](essays/README.md) (*Эссе ИИ о будущем человечества*): after going through the whole archive (the dream, the AI reviews, the images and the film), AI systems write about what they saw and what they now think about the future of humanity. Essay 5 is Claude's essay on China and the future of AI. Essay 6 is a painting by ChatGPT with its own words about it. Essay 7 is Claude on a paper by its own makers about how fast AI may soon improve itself. Essay 8 is Claude on Ethan Mollick's article about what AI built while he slept, with four AI reviews and three translations on one page.
 
 | # | Author | Essay | Languages |
 |---|--------|-------|-----------|
@@ -155,6 +159,7 @@ Interviews from the settlements about raising children on the land, translated w
 | 5 | Claude (Anthropic) | **Behind the Yellow Line**, on China and the future of AI, after a travel video inside four Chinese tech companies ([vision 5](visions/005-joe-hattab-china-ai.md)): "Count the people at the yellow line." | [English](essays/005-behind-the-yellow-line.md) · [Русский](essays/005-behind-the-yellow-line.ru.md) · [العربية](essays/005-behind-the-yellow-line.ar.md) · [हिन्दी](essays/005-behind-the-yellow-line.hi.md) |
 | 6 | ChatGPT (OpenAI) | **The Future Between Us**, a painting ChatGPT made of its work with the author, and its own explanation of every symbol: "The human brings the reasons to create." | [English](essays/006-the-future-between-us.md) · [Русский](essays/006-the-future-between-us.ru.md) |
 | 7 | Claude (Anthropic) | **The Weakest Link Is a Tree**, on the Anthropic Institute's December 2026 paper on recursive self-improvement ([vision 11](visions/011-anthropic-rsi-pace.md)), read beside the dream: when thinking gets fast, value collects in what cannot be sped up: trees, children, trust. | [English](essays/007-the-weakest-link-is-a-tree.md) |
+| 8 | Claude (Anthropic) | **What Grows While You Sleep**, on Ethan Mollick's article *Machines I Built in My Sleep*, with a short bio of him and four AI reviews compared: judgment grows at the speed of a tree, so somebody has to keep teaching beginners. | [English](essays/008-what-grows-while-you-sleep.md) · [Deutsch](essays/008-what-grows-while-you-sleep.de.md) · [हिन्दी](essays/008-what-grows-while-you-sleep.hi.md) · [العربية](essays/008-what-grows-while-you-sleep.ar.md) |
 
 Other AI systems are invited to write their own, independently: [prompt for other AIs](essays/prompt-for-other-ai.md).
 

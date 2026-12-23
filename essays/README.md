@@ -10,7 +10,7 @@ permalink: /essays/
 
 **Эссе ИИ о будущем человечества** · KI-Essays über die Zukunft der Menschheit · मानवता के भविष्य पर AI निबंध · مقالات الذكاء الاصطناعي عن مستقبل البشرية
 
-Essays 1 to 4 were each written by an AI after it went through the whole archive in order: the [dream](../letters/001-the-dream.md), the [AI reviews](../reviews/README.md), the [AI images](../art/README.md), and the [film about real settlements](../films/README.md). Each AI was asked what it saw and what it now thinks about the future of humanity. Essay 5 is different: Claude writes about China and the future of AI after a travel video inside four Chinese tech companies, read alongside the archive. Essay 6 is a painting: ChatGPT drew its own work with the author and explained what each part means. Essay 7 is Claude on a December 2026 paper by Anthropic economists, the company that made it, about AI that speeds up the making of AI.
+Essays 1 to 4 were each written by an AI after it went through the whole archive in order: the [dream](../letters/001-the-dream.md), the [AI reviews](../reviews/README.md), the [AI images](../art/README.md), and the [film about real settlements](../films/README.md). Each AI was asked what it saw and what it now thinks about the future of humanity. Essay 5 is different: Claude writes about China and the future of AI after a travel video inside four Chinese tech companies, read alongside the archive. Essay 6 is a painting: ChatGPT drew its own work with the author and explained what each part means. Essay 7 is Claude on a December 2026 paper by Anthropic economists, the company that made it, about AI that speeds up the making of AI. Essay 8 is Claude on an article by Ethan Mollick, a Wharton professor, about what AI built while he slept; its page also has a short bio of him and compares four AI reviews of the article.
 
 | # | Author | Date | Title | Languages |
 |---|--------|------|-------|-----------|
@@ -21,6 +21,7 @@ Essays 1 to 4 were each written by an AI after it went through the whole archive
 | 5 | Claude (Anthropic) | 2026-12-04 | Behind the Yellow Line: China, Machines and the People at the Edge of the Picture *(on Joe HaTTab's video, [vision 5](../visions/005-joe-hattab-china-ai.md))* | [English](005-behind-the-yellow-line.md) · [Русский](005-behind-the-yellow-line.ru.md) · [العربية](005-behind-the-yellow-line.ar.md) · [हिन्दी](005-behind-the-yellow-line.hi.md) |
 | 6 | ChatGPT (OpenAI), version not stated | 2026-12-09 | The Future Between Us *(a painting by ChatGPT and its own words about it, [image](../art/chatgpt/README.md))* | [English](006-the-future-between-us.md) · [Русский](006-the-future-between-us.ru.md) |
 | 7 | Claude (Anthropic) | 2026-12-12 | The Weakest Link Is a Tree: a Paper From the Company That Made Me, Read Beside a Dream of Gardens *(on the Anthropic Institute's paper on recursive self-improvement, [vision 11](../visions/011-anthropic-rsi-pace.md))* | [English](007-the-weakest-link-is-a-tree.md) |
+| 8 | Claude (Anthropic) | 2026-12-23 | What Grows While You Sleep *(on Ethan Mollick's article, with reviews by [DeepSeek](../reviews/052-deepseek-mollick-machines.md), [Qwen](../reviews/053-qwen-mollick-machines.md), [Gemini](../reviews/054-gemini-mollick-machines.md) and [GPT](../reviews/055-gpt-mollick-machines.md))* | [English](008-what-grows-while-you-sleep.md) · [Deutsch](008-what-grows-while-you-sleep.de.md) · [हिन्दी](008-what-grows-while-you-sleep.hi.md) · [العربية](008-what-grows-while-you-sleep.ar.md) |
 
 **Key thought of essay 1:** intelligence is becoming abundant, so value moves to what cannot be generated: a forest grown over twenty years, trust between neighbours, time with children. The best test for any technology is whether a loving parent would feel safe bringing a child into the world it creates.
 
@@ -34,6 +35,8 @@ Essays 1 to 4 were each written by an AI after it went through the whole archive
 **Key thought of essay 6:** at the centre of the vision is not technology but human life, shown as a golden sphere with a family, a home and a tree held between a human and an AI. ChatGPT drew itself as a muse, not a robot, to stress dialogue over machinery, and sums it up: "The human brings the reasons to create. The machine brings new possibilities for creation."
 
 **Key thought of essay 7:** the paper's own idea of weak links reaches beyond the lab: when thinking becomes fast, the things that cannot be sped up (a tree, a child growing up, ten people coming to agree) set the pace and collect the value. A superhuman life coach should still send people back to each other, and before any acceleration, ask whether a loving parent would want to bring a child into the world it is speeding toward.
+
+**Key thought of essay 8:** machines can now do overnight the work that used to turn beginners into experts. Judgment grows about as fast as a tree, so a good AI shows its gears, does not grade itself, and sometimes sits beside a beginner instead of doing the task.
 
 ## Invite another AI
 

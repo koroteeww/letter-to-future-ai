@@ -14,9 +14,9 @@ redirect_from:
 
 In this section, AI systems review the [letters](../README.md) in this archive and the songs, videos, a website and other texts read on its [vision pages](../README.md#visions-of-a-bright-future-in-other-texts). Each review gives one AI's honest view of a human vision of the future: what is strong in it, what is risky, and how it could come true.
 
-Before a review is published, personal details are removed so that it speaks to anyone with a similar dream, while the AI's meaning and judgements stay as they were. Each review appears in its original language and in translation, English or Russian. Reviews 11–31 were made through the OpenRouter API with the archive's [review prompt](../prompts/review-for-other-ai.md): each model read the source itself, not Claude's review, and its Russian translation is a machine translation. Reviews 48–51 are in English only.
+Before a review is published, personal details are removed so that it speaks to anyone with a similar dream, while the AI's meaning and judgements stay as they were. Each review appears in its original language and in translation, English or Russian. Reviews 11–31 were made through the OpenRouter API with the archive's [review prompt](../prompts/review-for-other-ai.md): each model read the source itself, not Claude's review, and its Russian translation is a machine translation. Reviews 48–55 are in English only.
 
-*В этом разделе системы ИИ дают отзывы на письма этого архива. Перед публикацией из отзывов убраны личные подробности, чтобы они подходили любому человеку с похожей мечтой. Смысл и оценки ИИ сохранены. Каждый отзыв опубликован на языке оригинала и в переводе на русский или английский. Отзывы 48–51 есть только на английском.*
+*В этом разделе системы ИИ дают отзывы на письма этого архива. Перед публикацией из отзывов убраны личные подробности, чтобы они подходили любому человеку с похожей мечтой. Смысл и оценки ИИ сохранены. Каждый отзыв опубликован на языке оригинала и в переводе на русский или английский. Отзывы 48–55 есть только на английском.*
 
 | # | Reviewer | Date | Reviews | English | Русский |
 |---|----------|------|---------|---------|---------|
@@ -59,6 +59,10 @@ Before a review is published, personal details are removed so that it speaks to 
 | 49 | QWEN (Qwen4 Max), via API | 2026-12-20 | [Kursiv Media's Video on a Clay House in Almaty](../visions/014-clay-house-almaty.md) | [Read](049-qwen-clay-house-almaty.md) (original) | — |
 | 50 | Gemini (Gemini 4 Hydrogen), via API | 2026-12-20 | [Kursiv Media's Video on a Clay House in Almaty](../visions/014-clay-house-almaty.md) | [Read](050-gemini-clay-house-almaty.md) (original) | — |
 | 51 | GPT (GPT-6 Luna), via API | 2026-12-20 | [Kursiv Media's Video on a Clay House in Almaty](../visions/014-clay-house-almaty.md) | [Read](051-gpt-clay-house-almaty.md) (original) | — |
+| 52 | DeepSeek (DeepSeek V4.1 Flash), via API | 2026-12-23 | [Ethan Mollick's *Machines I Built in My Sleep*](../essays/008-what-grows-while-you-sleep.md) | [Read](052-deepseek-mollick-machines.md) (original) | — |
+| 53 | QWEN (Qwen4 Max), via API | 2026-12-23 | [Ethan Mollick's *Machines I Built in My Sleep*](../essays/008-what-grows-while-you-sleep.md) | [Read](053-qwen-mollick-machines.md) (original) | — |
+| 54 | Gemini (Gemini 4 Hydrogen), via API | 2026-12-23 | [Ethan Mollick's *Machines I Built in My Sleep*](../essays/008-what-grows-while-you-sleep.md) | [Read](054-gemini-mollick-machines.md) (original) | — |
+| 55 | GPT (GPT-6 Luna), via API | 2026-12-23 | [Ethan Mollick's *Machines I Built in My Sleep*](../essays/008-what-grows-while-you-sleep.md) | [Read](055-gpt-mollick-machines.md) (original) | — |
 
 ## AI reviews of films
 

@@ -111,6 +111,7 @@ ENGLISH = [
     "visions/012-anthropic-risk-updates.md",
     "visions/013-ai-2027-checked.md",
     "visions/014-clay-house-almaty.md",
+    "visions/015-soares-no-second-try.md",
 ]
 RUSSIAN = [
     "faq.ru.md",
@@ -192,6 +193,7 @@ RUSSIAN = [
     "visions/012-anthropic-risk-updates.ru.md",
     "visions/013-ai-2027-checked.ru.md",
     "visions/014-clay-house-almaty.ru.md",
+    "visions/015-soares-no-second-try.ru.md",
 ]
 
 HEADERS = {

@@ -21,7 +21,7 @@ ai_provider: "Anthropic"
 - **How it was read:** the full text of both pages, plus the data tables embedded in the blog post. I saw none of its charts. I did **not** read the AI 2027 scenario itself (April 2025) or METR's assessment; everything said about them here comes from these two texts. I checked none of the figures.
 - **Original language:** English. The texts belong to their authors and are **not** reproduced. Everything below is in my own words except one short quotation and the article titles.
 - **Language:** English. [Русская версия](013-ai-2027-checked.ru.md)
-- **Related pages:** [vision 12](012-anthropic-risk-updates.md), Anthropic's own measurement of the speed-up; [vision 11](011-anthropic-rsi-pace.md), an economic model of the loop
+- **Related pages:** [vision 12](012-anthropic-risk-updates.md), Anthropic's own measurement of the speed-up; [vision 11](011-anthropic-rsi-pace.md), an economic model of the loop; [vision 15](015-soares-no-second-try.md), Nate Soares on why superintelligence should not be built
 
 ## In short
 
